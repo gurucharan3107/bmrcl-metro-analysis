@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Namma Metro Ridership Analytics</title>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            ink: '#09090b',
+            muted: '#52525b',
+            line: '#e4e4e7',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Exaggerated Minimalist Monochrome + Subtle Glassmorphism */
+    html, body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #fafafa;
+      color: #09090b;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(24, 24, 27, 0.035), transparent 36%),
+        radial-gradient(circle at 88% 85%, rgba(24, 24, 27, 0.03), transparent 40%),
+        linear-gradient(to right, rgba(24, 24, 27, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(24, 24, 27, 0.025) 1px, transparent 1px);
+      background-size: auto, auto, 48px 48px, 48px 48px;
+      pointer-events: none;
+    }
+
+    .glass-nav {
+      background: rgba(250, 250, 250, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(9, 9, 11, 0.08);
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(9, 9, 11, 0.09);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(9, 9, 11, 0.22);
+      box-shadow: 0 12px 32px -16px rgba(9, 9, 11, 0.14);
+    }
+
+    .tab-panel {
+      display: none;
+      animation: fadeUp 0.28s ease;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Clean subtle scrollbars */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(9, 9, 11, 0.18); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(9, 9, 11, 0.35); }
+
+    pre code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .sortable-th {
+      cursor: pointer;
+      user-select: none;
+    }
+    .sortable-th:hover {
+      color: #09090b;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ==================== STICKY HEADER & NAV ==================== -->
+  <header class="glass-nav sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between py-4 gap-3">
+        <!-- Brand -->
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-zinc-950 text-white flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4-4 4 4 8-8M4 20h16"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-sm sm:text-base font-semibold tracking-tight text-zinc-950 leading-none">
+              Namma Metro Ridership Analytics
+            </h1>
+            <p class="text-[11px] text-zinc-500 mt-1">FDE Mini-Project · Aug 1–18, 2025 · Static Edition</p>
+          </div>
+        </div>
+
+        <!-- 4 Navigation Tabs -->
+        <nav class="flex items-center gap-1 p-1 rounded-full bg-zinc-950/[0.04] border border-zinc-950/[0.08] overflow-x-auto max-w-full" role="tablist" aria-label="Dashboard sections">
+          <button data-tab="overview" role="tab" aria-selected="true"
+            class="tab-btn whitespace-nowrap px-4 py-1.5 text-xs font-medium rounded-full transition-all bg-zinc-950 text-white">
+            Overview
+          </button>
+          <button data-tab="visualizations" role="tab" aria-selected="false"
+            class="tab-btn whitespace-nowrap px-4 py-1.5 text-xs font-medium rounded-full transition-all text-zinc-600 hover:text-zinc-950">
+            Visualizations
+          </button>
+          <button data-tab="sql" role="tab" aria-selected="false"
+            class="tab-btn whitespace-nowrap px-4 py-1.5 text-xs font-medium rounded-full transition-all text-zinc-600 hover:text-zinc-950">
+            SQL Insights
+          </button>
+          <button data-tab="explorer" role="tab" aria-selected="false"
+            class="tab-btn whitespace-nowrap px-4 py-1.5 text-xs font-medium rounded-full transition-all text-zinc-600 hover:text-zinc-950">
+            Data Explorer
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-8">
+
+    <!-- ==================== TAB 1: OVERVIEW ==================== -->
+    <section id="tab-overview" class="tab-panel active space-y-8">
+      <!-- Hero Intro -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 border-b border-zinc-950/10 pb-8">
+        <div class="space-y-3 max-w-2xl">
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-[10px] font-semibold uppercase tracking-[0.18em] bg-white border border-zinc-950/10 text-zinc-600">
+            Bengaluru Metro · Empirical Summary
+          </span>
+          <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-zinc-950 leading-[1.05]">
+            12.1M journeys across 83 stations.
+          </h2>
+          <p class="text-sm sm:text-base text-zinc-500 leading-relaxed">
+            A purely static, self-contained analytical dashboard inspecting hourly ridership patterns across Namma Metro's Purple, Green, and Yellow lines from August 1 to August 18, 2025.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="switchTab('visualizations')" class="px-5 py-2.5 rounded-full bg-zinc-950 text-white text-xs font-medium hover:bg-zinc-800 transition-colors">
+            View Results Gallery
+          </button>
+          <button onclick="switchTab('explorer')" class="px-5 py-2.5 rounded-full bg-white text-zinc-950 border border-zinc-950/15 text-xs font-medium hover:border-zinc-950/40 transition-colors">
+            Explore Dataset
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero KPI Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between gap-4 sm:col-span-2 lg:col-span-1">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-500">Total Ridership</p>
+          <div>
+            <p class="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-950 tabular-nums">12,116,611</p>
+            <p class="text-xs text-zinc-500 mt-1">Verified entries recorded</p>
+          </div>
+        </article>
+
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between gap-4">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-500">Stations</p>
+          <div>
+            <p class="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-950 tabular-nums">83</p>
+            <p class="text-xs text-zinc-500 mt-1">Purple, Green, Yellow lines</p>
+          </div>
+        </article>
+
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between gap-4">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-500">Date Window</p>
+          <div>
+            <p class="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-950 tabular-nums">18 Days</p>
+            <p class="text-xs text-zinc-500 mt-1">Aug 1–18, 2025</p>
+          </div>
+        </article>
+
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between gap-4">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-500">Peak Hour</p>
+          <div>
+            <p class="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-950 tabular-nums">18:00–19:00</p>
+            <p class="text-xs text-zinc-500 mt-1 tabular-nums">1,152,486 riders</p>
+          </div>
+        </article>
+
+        <article class="glass-card rounded-2xl p-5 flex flex-col justify-between gap-4">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-500">Avg Daily / Station</p>
+          <div>
+            <p class="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-950 tabular-nums">8,942.1</p>
+            <p class="text-xs text-zinc-500 mt-1">Mean station-day volume</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Data Quality Card & Quick Summary -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <article class="glass-card rounded-2xl p-6 lg:col-span-2 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-500">Data Integrity Audit</p>
+              <h3 class="text-lg font-semibold tracking-tight text-zinc-950 mt-0.5">Data Quality Report</h3>
+            </div>
+            <span class="px-3 py-1 rounded-full text-[10px] font-semibold uppercase tracking-[0.14em] bg-zinc-950 text-white">
+              Clean &amp; Validated
+            </span>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2 border-t border-zinc-950/10">
+            <div class="space-y-1">
+              <p class="text-[11px] text-zinc-500">Total Records</p>
+              <p class="text-xl font-semibold tracking-tight text-zinc-950 tabular-nums">1,355</p>
+              <p class="text-[11px] text-zinc-400">Station-day rows</p>
+            </div>
+            <div class="space-y-1">
+              <p class="text-[11px] text-zinc-500">Missing Values</p>
+              <p class="text-xl font-semibold tracking-tight text-zinc-950 tabular-nums">0</p>
+              <p class="text-[11px] text-zinc-400">Zero nulls detected</p>
+            </div>
+            <div class="space-y-1">
+              <p class="text-[11px] text-zinc-500">Duplicate Rows</p>
+              <p class="text-xl font-semibold tracking-tight text-zinc-950 tabular-nums">0</p>
+              <p class="text-[11px] text-zinc-400">Unique keys verified</p>
+            </div>
+            <div class="space-y-1">
+              <p class="text-[11px] text-zinc-500">IQR Outliers</p>
+              <p class="text-xl font-semibold tracking-tight text-zinc-950 tabular-nums">58</p>
+              <p class="text-[11px] text-zinc-400">&gt; 21,458 riders/day</p>
+            </div>
+          </div>
+
+          <p class="text-xs text-zinc-500 leading-relaxed pt-2 border-t border-zinc-950/5">
+            The 58 IQR outliers are legitimate high-traffic station days concentrated at major interchange and CBD hubs (Kempegowda, Benniganahalli, Indiranagar, MG Road, Krishnarajapura, Chickpete, Yeshwanthpur, and Mahalakshmi). They were retained intentionally to preserve real peak-capacity insights.
+          </p>
+        </article>
+
+        <article class="glass-card rounded-2xl p-6 flex flex-col justify-between gap-5">
+          <div>
+            <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-500">Network Highlights</p>
+            <h3 class="text-lg font-semibold tracking-tight text-zinc-950 mt-0.5">Key Findings</h3>
+          </div>
+          <ul class="space-y-3 text-xs text-zinc-600">
+            <li class="flex items-start gap-2.5 pb-3 border-b border-zinc-950/5">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-950 mt-1.5 shrink-0"></span>
+              <span><strong class="text-zinc-950">Kempegowda</strong> leads all stations with <strong class="tabular-nums">629,071</strong> total riders (~34,948/day).</span>
+            </li>
+            <li class="flex items-start gap-2.5 pb-3 border-b border-zinc-950/5">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-950 mt-1.5 shrink-0"></span>
+              <span><strong class="text-zinc-950">August 14 (Thu)</strong> recorded the single busiest day with <strong class="tabular-nums">843,684</strong> riders.</span>
+            </li>
+            <li class="flex items-start gap-2.5 pb-3 border-b border-zinc-950/5">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-950 mt-1.5 shrink-0"></span>
+              <span><strong class="text-zinc-950">Dual Weekday Peaks</strong> occur sharply at 09:00–10:00 and 18:00–19:00.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-zinc-950 mt-1.5 shrink-0"></span>
+              <span><strong class="text-zinc-950">Yellow Line</strong> entered service during the window (8–12 days active per station).</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: VISUALIZATIONS ==================== -->
+    <section id="tab-visualizations" class="tab-panel space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-zinc-950/10 pb-6">
+        <div class="space-y-2">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-zinc-500">Results &amp; Graphs</p>
+          <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-950">Matplotlib &amp; Seaborn Gallery</h2>
+          <p class="text-sm text-zinc-500">Six static analytical plots generated from the Python pipeline. Click any card to open a full-screen lightbox.</p>
+        </div>
+        <span class="inline-flex items-center self-start sm:self-auto px-3 py-1.5 rounded-full text-[11px] font-medium bg-white border border-zinc-950/10 text-zinc-700">
+          6 Output Figures · Click to Zoom
+        </span>
+      </div>
+
+      <!-- Responsive 2-Column Gallery -->
+      <div id="results-gallery" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Populated dynamically from RESULTS_GALLERY -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: SQL INSIGHTS ==================== -->
+    <section id="tab-sql" class="tab-panel space-y-8">
+      <div class="border-b border-zinc-950/10 pb-6 space-y-2">
+        <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-zinc-500">Database Layer</p>
+        <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-950">SQLite Analytical Queries</h2>
+        <p class="text-sm text-zinc-500">Five copyable SQLite queries executed against the cleaned <code class="text-zinc-900 bg-zinc-950/5 px-1.5 py-0.5 rounded text-xs">metro_ridership</code> table with concise result tables.</p>
+      </div>
+
+      <div id="sql-container" class="space-y-6">
+        <!-- Populated dynamically from SQL_INSIGHTS -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: DATA EXPLORER ==================== -->
+    <section id="tab-explorer" class="tab-panel space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-zinc-950/10 pb-6">
+        <div class="space-y-2">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-zinc-500">Interactive Table</p>
+          <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-950">Data Explorer</h2>
+          <p class="text-sm text-zinc-500" id="explorer-subtitle">Showing all 83 verified Namma Metro stations. Search, sort columns, or preview a custom local CSV.</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Client-side CSV Uploader -->
+          <label class="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-full bg-zinc-950 text-white text-xs font-medium hover:bg-zinc-800 transition-colors">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5-5 5 5M12 5v10"/>
+            </svg>
+            Upload CSV
+            <input type="file" id="csv-upload" accept=".csv,text/csv" class="hidden" />
+          </label>
+          <button id="reset-dataset-btn" class="hidden px-4 py-2 rounded-full bg-white border border-zinc-950/15 text-zinc-900 text-xs font-medium hover:border-zinc-950/40 transition-colors">
+            Reset to Metro Data
+          </button>
+        </div>
+      </div>
+
+      <!-- Search & Meta Bar -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="relative w-full sm:max-w-sm">
+          <svg class="w-4 h-4 text-zinc-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
+          </svg>
+          <input
+            type="text"
+            id="explorer-search"
+            placeholder="Search stations, peak hours, or values..."
+            class="w-full pl-10 pr-4 py-2.5 rounded-full bg-white border border-zinc-950/12 text-xs sm:text-sm text-zinc-950 placeholder:text-zinc-400 focus:outline-none focus:border-zinc-950/40 transition-colors"
+          />
+        </div>
+        <p class="text-xs text-zinc-500 tabular-nums" id="explorer-count">83 rows</p>
+      </div>
+
+      <!-- Table Card -->
+      <div class="glass-card rounded-2xl overflow-hidden">
+        <div class="overflow-x-auto max-h-[540px] overflow-y-auto">
+          <table class="w-full text-left border-collapse min-w-[680px]">
+            <thead class="sticky top-0 bg-zinc-50/95 backdrop-blur border-b border-zinc-950/10 z-10">
+              <tr id="explorer-thead-row"></tr>
+            </thead>
+            <tbody id="explorer-tbody" class="divide-y divide-zinc-950/5 text-xs sm:text-sm"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-zinc-950/8 py-6 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-zinc-500">
+      <p>Namma Metro Ridership Analytics · FDE Mini-Project</p>
+      <p>Static HTML/CSS/JS · Ready for GitHub Pages &amp; Netlify Drop</p>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-zinc-950/85 backdrop-blur-md p-4 sm:p-8" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="relative w-full max-w-5xl bg-white rounded-2xl shadow-2xl border border-zinc-950/10 overflow-hidden">
+      <div class="flex items-start justify-between gap-4 px-5 py-4 border-b border-zinc-950/8">
+        <div>
+          <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-500" id="lightbox-file">graph.png</p>
+          <h3 class="text-sm sm:text-base font-semibold text-zinc-950 mt-0.5" id="lightbox-title">Graph Title</h3>
+        </div>
+        <button id="lightbox-close" class="w-8 h-8 rounded-full border border-zinc-950/12 flex items-center justify-center text-zinc-600 hover:bg-zinc-950 hover:text-white transition-colors shrink-0" aria-label="Close modal">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="p-4 sm:p-6 bg-zinc-50 flex items-center justify-center max-h-[70vh] overflow-auto">
+        <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[60vh] w-auto h-auto rounded-lg object-contain bg-white border border-zinc-950/8" />
+        <div id="lightbox-fallback" class="hidden flex-col items-center justify-center text-center p-10 max-w-md space-y-2">
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-zinc-500">Image File Not Found</p>
+          <p class="text-xs text-zinc-500 leading-relaxed">Place <code id="lightbox-fallback-file" class="px-1.5 py-0.5 rounded bg-zinc-200 text-zinc-900"></code> in the same directory as <code class="px-1.5 py-0.5 rounded bg-zinc-200 text-zinc-900">index.html</code> to display the high-resolution figure.</p>
+        </div>
+      </div>
+      <div class="px-5 py-4 bg-white border-t border-zinc-950/8">
+        <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed" id="lightbox-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200">
+    <div class="bg-zinc-950 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg flex items-center gap-2">
+      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+      </svg>
+      <span id="toast-msg">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    // =========================================================================
+    // 1. EMBEDDED VERIFIED NAMMA METRO DATASET (83 STATIONS, AUG 1–18, 2025)
+    // =========================================================================
+    const STATIONS_DATA = [
+      { station: "110-Kempegowda", days: 18, total: 629071, avg: 34948.0, max: 46207, peak_hour: "19:00–20:00" },
+      { station: "125-Benniganahalli", days: 18, total: 464641, avg: 25813.0, max: 31994, peak_hour: "09:00–10:00" },
+      { station: "13-Indiranagar", days: 18, total: 382129, avg: 21229.0, max: 27095, peak_hour: "18:00–19:00" },
+      { station: "16-MG Road", days: 18, total: 375362, avg: 20853.0, max: 24573, peak_hour: "18:00–19:00" },
+      { station: "126-Krishnarajapura", days: 18, total: 330321, avg: 18351.0, max: 23251, peak_hour: "09:00–10:00" },
+      { station: "213-Mantri Square Sampige Road", days: 18, total: 296808, avg: 16489.0, max: 19627, peak_hour: "18:00–19:00" },
+      { station: "215-Chickpete", days: 18, total: 286617, avg: 15923.0, max: 24453, peak_hour: "17:00–18:00" },
+      { station: "27-Yeshwanthpur", days: 18, total: 253051, avg: 14058.0, max: 21823, peak_hour: "20:00–21:00" },
+      { station: "220-Jayanagar", days: 18, total: 238724, avg: 13262.0, max: 15834, peak_hour: "18:00–19:00" },
+      { station: "17-Cubbon Park", days: 18, total: 235781, avg: 13099.0, max: 16754, peak_hour: "18:00–19:00" },
+      { station: "11-Baiyappanahalli", days: 18, total: 232745, avg: 12930.0, max: 15927, peak_hour: "09:00–10:00" },
+      { station: "222-Banashankarl", days: 18, total: 229877, avg: 12771.0, max: 15184, peak_hour: "09:00–10:00" },
+      { station: "225-Konanakunte Cross", days: 18, total: 226259, avg: 12570.0, max: 14646, peak_hour: "09:00–10:00" },
+      { station: "111-Bangalore City Station", days: 18, total: 219394, avg: 12189.0, max: 16951, peak_hour: "09:00–10:00" },
+      { station: "28-Sandal Soap Factory", days: 18, total: 214826, avg: 11935.0, max: 18016, peak_hour: "18:00–19:00" },
+      { station: "135-Kadugodi Tree Park", days: 18, total: 209638, avg: 11647.0, max: 15358, peak_hour: "09:00–10:00" },
+      { station: "217-National College", days: 18, total: 204496, avg: 11361.0, max: 14185, peak_hour: "18:00–19:00" },
+      { station: "22-Dasarahalli", days: 18, total: 204223, avg: 11346.0, max: 13730, peak_hour: "09:00–10:00" },
+      { station: "18-Vidhana Soudha", days: 18, total: 203623, avg: 11312.0, max: 15995, peak_hour: "17:00–18:00" },
+      { station: "19-Sir.M. Visveshwaraya", days: 18, total: 201302, avg: 11183.0, max: 15538, peak_hour: "18:00–19:00" },
+      { station: "15-Trinity", days: 18, total: 198719, avg: 11040.0, max: 16355, peak_hour: "18:00–19:00" },
+      { station: "114-Vijayanagar", days: 18, total: 198184, avg: 11010.0, max: 13678, peak_hour: "09:00–10:00" },
+      { station: "21-Nagasandra", days: 18, total: 195039, avg: 10836.0, max: 12662, peak_hour: "09:00–10:00" },
+      { station: "29-Mahalakshmi", days: 18, total: 194623, avg: 10812.0, max: 24881, peak_hour: "09:00–10:00" },
+      { station: "210-Rajajinagar", days: 18, total: 188999, avg: 10500.0, max: 13072, peak_hour: "09:00–10:00" },
+      { station: "134-Pattandur Agrahara", days: 18, total: 180496, avg: 10028.0, max: 16738, peak_hour: "18:00–19:00" },
+      { station: "223-JP Nagar", days: 18, total: 178506, avg: 9917.0, max: 12492, peak_hour: "09:00–10:00" },
+      { station: "216-KR Market", days: 18, total: 168883, avg: 9382.0, max: 12893, peak_hour: "16:00–17:00" },
+      { station: "224-Puttenahalli", days: 18, total: 167033, avg: 9280.0, max: 11588, peak_hour: "09:00–10:00" },
+      { station: "113-Hosahalli", days: 18, total: 165989, avg: 9222.0, max: 12015, peak_hour: "09:00–10:00" },
+      { station: "14-Halasuru", days: 18, total: 158340, avg: 8797.0, max: 10951, peak_hour: "09:00–10:00" },
+      { station: "221-RV Road", days: 18, total: 153311, avg: 8517.0, max: 11319, peak_hour: "18:00–19:00" },
+      { station: "137-Whitefield (Kadugodi)", days: 18, total: 152354, avg: 8464.0, max: 10324, peak_hour: "09:00–10:00" },
+      { station: "12-SV Road", days: 18, total: 151454, avg: 8414.0, max: 11194, peak_hour: "17:00–18:00" },
+      { station: "130-Seetharampalya", days: 18, total: 150570, avg: 8365.0, max: 11670, peak_hour: "18:00–19:00" },
+      { station: "23-Jalahalli", days: 18, total: 147865, avg: 8215.0, max: 11037, peak_hour: "09:00–10:00" },
+      { station: "127-Singayyanapalya", days: 18, total: 147627, avg: 8202.0, max: 9495, peak_hour: "18:00–19:00" },
+      { station: "115-Attiguppe", days: 18, total: 143843, avg: 7991.0, max: 9950, peak_hour: "09:00–10:00" },
+      { station: "218-Lalbagh", days: 18, total: 140343, avg: 7797.0, max: 10521, peak_hour: "18:00–19:00" },
+      { station: "219-South End Circle", days: 18, total: 139585, avg: 7755.0, max: 9526, peak_hour: "18:00–19:00" },
+      { station: "133-Sri Sathya Sai Hospital", days: 18, total: 138209, avg: 7678.0, max: 13098, peak_hour: "18:00–19:00" },
+      { station: "132-Nallur Halli", days: 18, total: 137855, avg: 7659.0, max: 11252, peak_hour: "18:00–19:00" },
+      { station: "131-Kundalahalli", days: 18, total: 137566, avg: 7643.0, max: 11367, peak_hour: "17:00–18:00" },
+      { station: "26-Yeshwanthpur Industry", days: 18, total: 135273, avg: 7515.0, max: 10403, peak_hour: "18:00–19:00" },
+      { station: "232-Madavara", days: 18, total: 133721, avg: 7429.0, max: 10405, peak_hour: "09:00–10:00" },
+      { station: "112-Magadi Road", days: 18, total: 129629, avg: 7202.0, max: 8841, peak_hour: "09:00–10:00" },
+      { station: "128-Garudacharpalya", days: 18, total: 129160, avg: 7176.0, max: 9703, peak_hour: "18:00–19:00" },
+      { station: "122-Kengeri Bus Terminal", days: 18, total: 127940, avg: 7108.0, max: 8509, peak_hour: "09:00–10:00" },
+      { station: "129-Hoodi", days: 18, total: 125465, avg: 6970.0, max: 8557, peak_hour: "18:00–19:00" },
+      { station: "229-Silk Institute", days: 18, total: 124412, avg: 6912.0, max: 8226, peak_hour: "09:00–10:00" },
+      { station: "124-Challaghatta", days: 18, total: 115528, avg: 6418.0, max: 8250, peak_hour: "18:00–19:00" },
+      { station: "117-Mysuru Road", days: 18, total: 105313, avg: 5851.0, max: 8085, peak_hour: "09:00–10:00" },
+      { station: "123-Kengeri", days: 18, total: 104053, avg: 5781.0, max: 8242, peak_hour: "09:00–10:00" },
+      { station: "212-Srirampura", days: 18, total: 102363, avg: 5687.0, max: 6733, peak_hour: "09:00–10:00" },
+      { station: "119-Rajarajeshwari Nagar", days: 18, total: 101770, avg: 5654.0, max: 6813, peak_hour: "09:00–10:00" },
+      { station: "121-Pattangere", days: 18, total: 97158, avg: 5398.0, max: 7698, peak_hour: "16:00–17:00" },
+      { station: "211-Kuvempu Road", days: 18, total: 94806, avg: 5267.0, max: 6408, peak_hour: "09:00–10:00" },
+      { station: "227-Vajarahalli", days: 18, total: 91748, avg: 5097.0, max: 6095, peak_hour: "09:00–10:00" },
+      { station: "226-Doddakallasandra", days: 18, total: 90082, avg: 5005.0, max: 6020, peak_hour: "09:00–10:00" },
+      { station: "116-Deepanjali Nagar", days: 18, total: 77460, avg: 4303.0, max: 5388, peak_hour: "09:00–10:00" },
+      { station: "120-Jnanabharathi", days: 18, total: 73312, avg: 4073.0, max: 5159, peak_hour: "09:00–10:00" },
+      { station: "231-Chikkabidarakallu", days: 18, total: 72033, avg: 4002.0, max: 4817, peak_hour: "09:00–10:00" },
+      { station: "25-Peenya", days: 18, total: 68773, avg: 3821.0, max: 5052, peak_hour: "09:00–10:00" },
+      { station: "315-Delta Electronics Bommasandra", days: 8, total: 60788, avg: 7598.0, max: 11144, peak_hour: "18:00–19:00" },
+      { station: "312-Infosys Foundation Konappana Agrahara", days: 10, total: 52984, avg: 5298.0, max: 8329, peak_hour: "18:00–19:00" },
+      { station: "228-Thalghattapura", days: 18, total: 50388, avg: 2799.0, max: 3256, peak_hour: "09:00–10:00" },
+      { station: "136-Hopefarm Channasandra", days: 18, total: 45654, avg: 2536.0, max: 3341, peak_hour: "09:00–10:00" },
+      { station: "34-Central Silk Board", days: 8, total: 40120, avg: 5015.0, max: 5916, peak_hour: "18:00–19:00" },
+      { station: "118-Nayandahalli", days: 18, total: 39589, avg: 2199.0, max: 2559, peak_hour: "09:00–10:00" },
+      { station: "24-Peenya Industry", days: 18, total: 38617, avg: 2145.0, max: 2821, peak_hour: "18:00–19:00" },
+      { station: "32-Jayadeva Hospital", days: 10, total: 36753, avg: 3675.0, max: 5783, peak_hour: "18:00–19:00" },
+      { station: "35-Bommanahalli", days: 8, total: 36100, avg: 4512.0, max: 5525, peak_hour: "18:00–19:00" },
+      { station: "39-Hosa Road", days: 8, total: 31077, avg: 3885.0, max: 5313, peak_hour: "11:00–12:00" },
+      { station: "37-Kudlu Gate", days: 9, total: 30177, avg: 3353.0, max: 4350, peak_hour: "18:00–19:00" },
+      { station: "33-BTM Layout", days: 8, total: 30068, avg: 3758.0, max: 4530, peak_hour: "18:00–19:00" },
+      { station: "311-Electronic City", days: 8, total: 28976, avg: 3622.0, max: 4646, peak_hour: "16:00–17:00" },
+      { station: "31-Ragigudda", days: 12, total: 23401, avg: 1950.0, max: 3587, peak_hour: "18:00–19:00" },
+      { station: "36-Hongasandra", days: 9, total: 23343, avg: 2594.0, max: 3600, peak_hour: "18:00–19:00" },
+      { station: "230-Manjunatha Nagar", days: 18, total: 22775, avg: 1265.0, max: 1857, peak_hour: "08:00–09:00" },
+      { station: "313-Huskur Road", days: 9, total: 19273, avg: 2141.0, max: 3637, peak_hour: "18:00–19:00" },
+      { station: "314-Biocon Hebbagodi", days: 8, total: 14812, avg: 1852.0, max: 3300, peak_hour: "18:00–19:00" },
+      { station: "38-Singasandra", days: 8, total: 11965, avg: 1496.0, max: 2156, peak_hour: "11:00–12:00" },
+      { station: "310-Beratena Agrahara", days: 8, total: 5471, avg: 684.0, max: 752, peak_hour: "18:00–19:00" }
+    ];
+
+    // =========================================================================
+    // 2. STATIC MATPLOTLIB / SEABORN RESULTS GALLERY (6 EXACT LOCAL FILENAMES)
+    // =========================================================================
+    const RESULTS_GALLERY = [
+      {
+        title: "Daily Riders by Line, Aug 2025",
+        file: "daily_trend.png",
+        takeaway: "Stacked daily ridership across Purple, Green, and Yellow lines (01 Fri–18 Mon). Volume peaks on 14 Thu (843,684 riders) and dips on Sundays (03 Sun and 10 Sun)."
+      },
+      {
+        title: "Hourly Riders by Day Type",
+        file: "daytype_profile.png",
+        takeaway: "Weekdays show sharp dual commute spikes at 09:00 and 18:00. Weekends and the Independence Day holiday (15 Aug) maintain flatter midday plateaus."
+      },
+      {
+        title: "System Riders: Date × Hour Heatmap",
+        file: "heatmap_date_hour.png",
+        takeaway: "Intensity matrix revealing recurring weekday rush corridors at 08:00–09:00 and 17:00–19:00, peaking above 80,000 riders/hour from 11 Mon to 14 Thu."
+      },
+      {
+        title: "Average Riders per Hour, All Stations",
+        file: "hourly_profile.png",
+        takeaway: "Aggregate hourly curve highlighting weekday peak slots. The highest overall volume occurs during 18:00–19:00 (1,152,486 total riders), followed by 09:00–10:00 (1,060,768)."
+      },
+      {
+        title: "Daily Riders per Station by Line",
+        file: "line_distribution.png",
+        takeaway: "Box-plot comparison showing Purple Line holds the highest extreme outliers (>40k/day at Kempegowda). Green Line matches Purple's median closely, while Yellow Line ramps up at lower initial volumes."
+      },
+      {
+        title: "Top 10 Stations by Average Daily Riders",
+        file: "top_stations.png",
+        takeaway: "Kempegowda leads decisively at 34,948 riders/day, followed by Benniganahalli (25,813), Indiranagar (21,229), MG Road (20,853), and Krishnarajapura (18,351)."
+      }
+    ];
+
+    // =========================================================================
+    // 3. FIVE COPYABLE SQLITE QUERIES & RESULT TABLES
+    // =========================================================================
+    const SQL_INSIGHTS = [
+      {
+        id: "Q1",
+        title: "Top 10 Stations by Total Ridership",
+        summary: "Identifies the highest-volume hubs across the 18-day observation window.",
+        sql: `SELECT station,
+       COUNT(DISTINCT date) AS active_days,
+       SUM(total_riders) AS total_ridership,
+       ROUND(AVG(total_riders), 1) AS avg_daily_riders
+FROM metro_ridership
+GROUP BY station
+ORDER BY total_ridership DESC
+LIMIT 10;`,
+        columns: ["Station", "Active Days", "Total Ridership", "Avg Daily"],
+        rows: [
+          ["110-Kempegowda", "18", "629,071", "34,948.0"],
+          ["125-Benniganahalli", "18", "464,641", "25,813.0"],
+          ["13-Indiranagar", "18", "382,129", "21,229.0"],
+          ["16-MG Road", "18", "375,362", "20,853.0"],
+          ["126-Krishnarajapura", "18", "330,321", "18,351.0"],
+          ["213-Mantri Square Sampige Road", "18", "296,808", "16,489.0"],
+          ["215-Chickpete", "18", "286,617", "15,923.0"],
+          ["27-Yeshwanthpur", "18", "253,051", "14,058.0"],
+          ["220-Jayanagar", "18", "238,724", "13,262.0"],
+          ["17-Cubbon Park", "18", "235,781", "13,099.0"]
+        ]
+      },
+      {
+        id: "Q2",
+        title: "Peak Hour Ridership Distribution",
+        summary: "Ranks the busiest hourly intervals system-wide to support train frequency planning.",
+        sql: `SELECT time_slot,
+       SUM(riders) AS total_riders,
+       ROUND(SUM(riders) * 100.0 / (SELECT SUM(riders) FROM metro_ridership_hourly), 2) AS share_pct
+FROM metro_ridership_hourly
+GROUP BY time_slot
+ORDER BY total_riders DESC
+LIMIT 6;`,
+        columns: ["Time Slot", "Total Riders", "Share (%)"],
+        rows: [
+          ["18:00 Hrs To 19:00 Hrs", "1,152,486", "9.51%"],
+          ["09:00 Hrs To 10:00 Hrs", "1,060,768", "8.75%"],
+          ["17:00 Hrs To 18:00 Hrs", "1,017,895", "8.40%"],
+          ["19:00 Hrs To 20:00 Hrs", "975,276", "8.05%"],
+          ["08:00 Hrs To 09:00 Hrs", "872,890", "7.20%"],
+          ["16:00 Hrs To 17:00 Hrs", "837,380", "6.91%"]
+        ]
+      },
+      {
+        id: "Q3",
+        title: "Weekday vs Weekend Daily Trends",
+        summary: "Compares average daily system ridership across weekdays, weekends, and Independence Day (Aug 15).",
+        sql: `SELECT CASE
+         WHEN date = '2025-08-15' THEN 'Holiday (Aug 15)'
+         WHEN strftime('%w', date) IN ('0', '6') THEN 'Weekend'
+         ELSE 'Weekday'
+       END AS day_type,
+       COUNT(*) AS num_days,
+       ROUND(AVG(daily_total), 0) AS avg_daily_system_riders,
+       MIN(daily_total) AS min_day,
+       MAX(daily_total) AS max_day
+FROM daily_system_totals
+GROUP BY day_type
+ORDER BY avg_daily_system_riders DESC;`,
+        columns: ["Day Type", "Days", "Avg System Riders", "Min Day", "Max Day"],
+        rows: [
+          ["Weekday", "11", "732,956", "545,543", "843,684"],
+          ["Holiday (Aug 15)", "1", "668,554", "668,554", "668,554"],
+          ["Weekend", "6", "564,261", "482,205", "667,298"]
+        ]
+      },
+      {
+        id: "Q4",
+        title: "Yellow Line Ramp-Up & Lowest Volume Stations",
+        summary: "Highlights the 10 lowest total-volume stations, primarily reflecting newly active Yellow Line stations.",
+        sql: `SELECT station,
+       COUNT(DISTINCT date) AS active_days,
+       SUM(total_riders) AS total_ridership,
+       ROUND(AVG(total_riders), 1) AS avg_daily_riders
+FROM metro_ridership
+GROUP BY station
+ORDER BY total_ridership ASC
+LIMIT 10;`,
+        columns: ["Station", "Active Days", "Total Ridership", "Avg Daily"],
+        rows: [
+          ["310-Beratena Agrahara", "8", "5,471", "684.0"],
+          ["38-Singasandra", "8", "11,965", "1,496.0"],
+          ["314-Biocon Hebbagodi", "8", "14,812", "1,852.0"],
+          ["313-Huskur Road", "9", "19,273", "2,141.0"],
+          ["230-Manjunatha Nagar", "18", "22,775", "1,265.0"],
+          ["36-Hongasandra", "9", "23,343", "2,594.0"],
+          ["31-Ragigudda", "12", "23,401", "1,950.0"],
+          ["311-Electronic City", "8", "28,976", "3,622.0"],
+          ["33-BTM Layout", "8", "30,068", "3,758.0"],
+          ["37-Kudlu Gate", "9", "30,177", "3,353.0"]
+        ]
+      },
+      {
+        id: "Q5",
+        title: "IQR Outlier Records (> 21,458 Riders/Day)",
+        summary: "Surfaces the top stations recording station-days above the statistical upper IQR threshold of 21,458 riders.",
+        sql: `SELECT station,
+       MAX(total_riders) AS max_single_day,
+       ROUND(AVG(total_riders), 1) AS avg_daily,
+       SUM(CASE WHEN total_riders > 21458 THEN 1 ELSE 0 END) AS outlier_threshold_exceeded
+FROM metro_ridership
+GROUP BY station
+HAVING MAX(total_riders) > 21458
+ORDER BY max_single_day DESC;`,
+        columns: ["Station", "Max Single Day", "Avg Daily", "Exceeds 21,458"],
+        rows: [
+          ["110-Kempegowda", "46,207", "34,948.0", "Yes (58 total rows)"],
+          ["125-Benniganahalli", "31,994", "25,813.0", "Yes"],
+          ["13-Indiranagar", "27,095", "21,229.0", "Yes"],
+          ["29-Mahalakshmi", "24,881", "10,812.0", "Yes"],
+          ["16-MG Road", "24,573", "20,853.0", "Yes"],
+          ["215-Chickpete", "24,453", "15,923.0", "Yes"],
+          ["126-Krishnarajapura", "23,251", "18,351.0", "Yes"],
+          ["27-Yeshwanthpur", "21,823", "14,058.0", "Yes"]
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 4. UTILITIES: TOAST & CLIPBOARD (uses execCommand for iFrame compatibility)
+    // =========================================================================
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      const text = document.getElementById("toast-msg");
+      text.textContent = msg;
+      toast.classList.remove("opacity-0", "translate-y-2");
+      toast.classList.add("opacity-100", "translate-y-0");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add("opacity-0", "translate-y-2");
+        toast.classList.remove("opacity-100", "translate-y-0");
+      }, 2200);
+    }
+
+    function copyText(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("SQL copied to clipboard");
+      } catch (e) {
+        showToast("Unable to copy automatically");
+      }
+      document.body.removeChild(ta);
+    }
+
+    // =========================================================================
+    // 5. TAB NAVIGATION
+    // =========================================================================
+    function switchTab(tabId) {
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        const active = btn.dataset.tab === tabId;
+        btn.setAttribute("aria-selected", active ? "true" : "false");
+        btn.classList.toggle("bg-zinc-950", active);
+        btn.classList.toggle("text-white", active);
+        btn.classList.toggle("text-zinc-600", !active);
+        btn.classList.toggle("hover:text-zinc-950", !active);
+      });
+
+      document.querySelectorAll(".tab-panel").forEach(panel => {
+        panel.classList.toggle("active", panel.id === `tab-${tabId}`);
+      });
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // =========================================================================
+    // 6. RESULTS GALLERY & LIGHTBOX
+    // =========================================================================
+    function renderResultsGallery() {
+      const container = document.getElementById("results-gallery");
+      if (!container) return;
+
+      container.innerHTML = RESULTS_GALLERY.map((item, idx) => `
+        <article class="glass-card rounded-2xl overflow-hidden flex flex-col group cursor-pointer" data-gallery-idx="${idx}" tabindex="0" role="button" aria-label="Open ${item.title}">
+          <div class="relative bg-white border-b border-zinc-950/8 p-4 min-h-[240px] flex items-center justify-center">
+            <img
+              src="${item.file}"
+              alt="${item.title}"
+              loading="lazy"
+              class="w-full h-56 sm:h-64 object-contain rounded-lg transition-transform duration-300 group-hover:scale-[1.02]"
+              onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');"
+            />
+            <!-- Graceful fallback UI when local image is missing -->
+            <div class="hidden flex-col items-center justify-center text-center p-6 rounded-xl border border-dashed border-zinc-950/20 bg-zinc-50 w-full h-56 sm:h-64 space-y-2">
+              <svg class="w-6 h-6 text-zinc-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 16l5-5 4 4 5-6 4 5M4 5h16a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V6a1 1 0 011-1z"/>
+              </svg>
+              <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-zinc-600">Preview Unavailable</p>
+              <p class="text-xs text-zinc-500 max-w-xs leading-relaxed">Place <code class="px-1.5 py-0.5 rounded bg-zinc-200 text-zinc-900">${item.file}</code> in the same folder as <code class="px-1.5 py-0.5 rounded bg-zinc-200 text-zinc-900">index.html</code>.</p>
+            </div>
+            <span class="absolute top-5 right-5 opacity-0 group-hover:opacity-100 transition-opacity bg-zinc-950 text-white text-[10px] font-medium px-2.5 py-1 rounded-full">
+              Expand
+            </span>
+          </div>
+          <div class="p-5 space-y-2 flex-1">
+            <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-400">Figure 0${idx + 1} · ${item.file}</p>
+            <h3 class="text-sm sm:text-base font-semibold text-zinc-950 tracking-tight">${item.title}</h3>
+            <p class="text-xs text-zinc-500 leading-relaxed">${item.takeaway}</p>
+          </div>
+        </article>
+      `).join("");
+
+      const lightbox = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lightbox-img");
+      const lbFallback = document.getElementById("lightbox-fallback");
+      const lbFallbackFile = document.getElementById("lightbox-fallback-file");
+      const lbTitle = document.getElementById("lightbox-title");
+      const lbFile = document.getElementById("lightbox-file");
+      const lbCaption = document.getElementById("lightbox-caption");
+
+      function openLightbox(idx) {
+        const item = RESULTS_GALLERY[idx];
+        lbTitle.textContent = item.title;
+        lbFile.textContent = item.file;
+        lbCaption.textContent = item.takeaway;
+        lbFallbackFile.textContent = item.file;
+
+        lbImg.classList.remove("hidden");
+        lbFallback.classList.add("hidden");
+        lbFallback.classList.remove("flex");
+        lbImg.onerror = () => {
+          lbImg.classList.add("hidden");
+          lbFallback.classList.remove("hidden");
+          lbFallback.classList.add("flex");
+        };
+        lbImg.src = item.file;
+        lbImg.alt = item.title;
+
+        lightbox.classList.remove("hidden");
+        lightbox.classList.add("flex");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLightbox() {
+        lightbox.classList.add("hidden");
+        lightbox.classList.remove("flex");
+        document.body.style.overflow = "";
+      }
+
+      container.querySelectorAll("[data-gallery-idx]").forEach(card => {
+        const idx = Number(card.dataset.galleryIdx);
+        card.addEventListener("click", () => openLightbox(idx));
+        card.addEventListener("keydown", e => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openLightbox(idx);
+          }
+        });
+      });
+
+      document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", e => {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", e => {
+        if (e.key === "Escape" && !lightbox.classList.contains("hidden")) closeLightbox();
+      });
+    }
+
+    // =========================================================================
+    // 7. SQL INSIGHTS RENDERER
+    // =========================================================================
+    function renderSQLInsights() {
+      const container = document.getElementById("sql-container");
+      if (!container) return;
+
+      container.innerHTML = SQL_INSIGHTS.map((q, idx) => `
+        <article class="glass-card rounded-2xl overflow-hidden">
+          <div class="px-5 py-4 border-b border-zinc-950/8 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white/60">
+            <div>
+              <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-zinc-500">Query ${q.id}</p>
+              <h3 class="text-sm sm:text-base font-semibold text-zinc-950 mt-0.5">${q.title}</h3>
+              <p class="text-xs text-zinc-500 mt-0.5">${q.summary}</p>
+            </div>
+            <button data-copy-idx="${idx}" class="copy-sql-btn self-start sm:self-center inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-zinc-950/15 bg-white text-zinc-950 text-xs font-medium hover:bg-zinc-950 hover:text-white transition-colors shrink-0">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+              </svg>
+              Copy SQL
+            </button>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-zinc-950/8">
+            <div class="bg-zinc-950 text-zinc-100 p-5 overflow-x-auto">
+              <pre class="text-xs leading-relaxed"><code>${q.sql.replace(/</g, "&lt;").replace(/>/g, "&gt;")}</code></pre>
+            </div>
+            <div class="overflow-x-auto bg-white">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-zinc-950/8 bg-zinc-50/80">
+                    ${q.columns.map(c => `<th class="px-4 py-2.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-zinc-500 whitespace-nowrap">${c}</th>`).join("")}
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-zinc-950/5 text-xs">
+                  ${q.rows.map(row => `
+                    <tr class="hover:bg-zinc-950/[0.02]">
+                      ${row.map((cell, ci) => `<td class="px-4 py-2.5 whitespace-nowrap ${ci === 0 ? 'font-medium text-zinc-950' : 'text-zinc-600 tabular-nums'}">${cell}</td>`).join("")}
+                    </tr>
+                  `).join("")}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </article>
+      `).join("");
+
+      container.querySelectorAll(".copy-sql-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.dataset.copyIdx);
+          copyText(SQL_INSIGHTS[idx].sql);
+        });
+      });
+    }
+
+    // =========================================================================
+    // 8. DATA EXPLORER (SEARCH, SORT & CLIENT-SIDE CSV UPLOAD)
+    // =========================================================================
+    const DEFAULT_COLUMNS = [
+      { key: "station", label: "Station", align: "left", numeric: false },
+      { key: "days", label: "Days", align: "right", numeric: true },
+      { key: "total", label: "Total Ridership", align: "right", numeric: true },
+      { key: "avg", label: "Avg Daily", align: "right", numeric: true },
+      { key: "max", label: "Max Daily", align: "right", numeric: true },
+      { key: "peak_hour", label: "Peak Hour", align: "right", numeric: false }
+    ];
+
+    let explorerColumns = [...DEFAULT_COLUMNS];
+    let explorerRows = [...STATIONS_DATA];
+    let sortKey = "total";
+    let sortDir = "desc";
+    let isCustomCSV = false;
+
+    function formatCell(val, col) {
+      if (val === undefined || val === null || val === "") return "—";
+      if (!isCustomCSV && col.numeric) {
+        return col.key === "avg"
+          ? Number(val).toLocaleString("en-IN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })
+          : Number(val).toLocaleString("en-IN");
+      }
+      return String(val);
+    }
+
+    function renderExplorerHeader() {
+      const theadRow = document.getElementById("explorer-thead-row");
+      theadRow.innerHTML = explorerColumns.map(col => {
+        const isActive = sortKey === col.key;
+        const indicator = isActive ? (sortDir === "asc" ? "↑" : "↓") : "↕";
+        return `
+          <th data-sort-key="${col.key}" class="sortable-th px-4 py-3 text-[10px] font-semibold uppercase tracking-[0.14em] whitespace-nowrap ${col.align === 'right' ? 'text-right' : 'text-left'} ${isActive ? 'text-zinc-950' : 'text-zinc-500'}">
+            ${col.label} <span class="ml-1 opacity-60">${indicator}</span>
+          </th>
+        `;
+      }).join("");
+
+      theadRow.querySelectorAll("[data-sort-key]").forEach(th => {
+        th.addEventListener("click", () => {
+          const key = th.dataset.sortKey;
+          if (sortKey === key) {
+            sortDir = sortDir === "asc" ? "desc" : "asc";
+          } else {
+            sortKey = key;
+            const col = explorerColumns.find(c => c.key === key);
+            sortDir = col && col.numeric ? "desc" : "asc";
+          }
+          renderExplorerHeader();
+          renderExplorerBody();
+        });
+      });
+    }
+
+    function renderExplorerBody() {
+      const q = document.getElementById("explorer-search").value.trim().toLowerCase();
+      const tbody = document.getElementById("explorer-tbody");
+      const countEl = document.getElementById("explorer-count");
+
+      let filtered = explorerRows.filter(row => {
+        if (!q) return true;
+        return explorerColumns.some(col => String(row[col.key] ?? "").toLowerCase().includes(q));
+      });
+
+      const activeCol = explorerColumns.find(c => c.key === sortKey);
+      filtered.sort((a, b) => {
+        let va = a[sortKey];
+        let vb = b[sortKey];
+        if (activeCol && activeCol.numeric) {
+          va = Number(String(va).replace(/,/g, "")) || 0;
+          vb = Number(String(vb).replace(/,/g, "")) || 0;
+        } else {
+          va = String(va ?? "").toLowerCase();
+          vb = String(vb ?? "").toLowerCase();
+        }
+        if (va < vb) return sortDir === "asc" ? -1 : 1;
+        if (va > vb) return sortDir === "asc" ? 1 : -1;
+        return 0;
+      });
+
+      countEl.textContent = `${filtered.length.toLocaleString("en-IN")} row${filtered.length === 1 ? "" : "s"}`;
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="${explorerColumns.length}" class="px-4 py-12 text-center text-xs text-zinc-500">
+              No matching records found for "${q}".
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      tbody.innerHTML = filtered.slice(0, 500).map(row => `
+        <tr class="hover:bg-zinc-950/[0.025] transition-colors">
+          ${explorerColumns.map((col, ci) => `
+            <td class="px-4 py-3 whitespace-nowrap ${col.align === 'right' ? 'text-right tabular-nums' : 'text-left'} ${ci === 0 ? 'font-medium text-zinc-950' : 'text-zinc-600'}">
+              ${formatCell(row[col.key], col)}
+            </td>
+          `).join("")}
+        </tr>
+      `).join("");
+    }
+
+    function parseCSV(text) {
+      const lines = text.split(/\r?\n/).filter(l => l.trim().length > 0);
+      if (lines.length < 2) return null;
+
+      const splitLine = (line) => {
+        const result = [];
+        let cur = "";
+        let inQuotes = false;
+        for (let i = 0; i < line.length; i++) {
+          const ch = line[i];
+          if (ch === '"') {
+            if (inQuotes && line[i + 1] === '"') { cur += '"'; i++; }
+            else inQuotes = !inQuotes;
+          } else if (ch === "," && !inQuotes) {
+            result.push(cur.trim());
+            cur = "";
+          } else {
+            cur += ch;
+          }
+        }
+        result.push(cur.trim());
+        return result;
+      };
+
+      const headers = splitLine(lines[0]);
+      const rows = lines.slice(1).map(line => {
+        const vals = splitLine(line);
+        const obj = {};
+        headers.forEach((h, i) => { obj[h] = vals[i] ?? ""; });
+        return obj;
+      });
+      return { headers, rows };
+    }
+
+    function setupExplorer() {
+      renderExplorerHeader();
+      renderExplorerBody();
+
+      document.getElementById("explorer-search").addEventListener("input", renderExplorerBody);
+
+      const uploadInput = document.getElementById("csv-upload");
+      const resetBtn = document.getElementById("reset-dataset-btn");
+      const subtitle = document.getElementById("explorer-subtitle");
+
+      uploadInput.addEventListener("change", (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const parsed = parseCSV(String(ev.target.result || ""));
+          if (!parsed || parsed.headers.length === 0) {
+            showToast("Could not parse CSV file");
+            return;
+          }
+          isCustomCSV = true;
+          explorerColumns = parsed.headers.map((h, i) => {
+            const sample = parsed.rows.slice(0, 10).map(r => r[h]).filter(v => v !== "");
+            const isNum = sample.length > 0 && sample.every(v => !isNaN(Number(String(v).replace(/,/g, ""))));
+            return { key: h, label: h, align: isNum && i > 0 ? "right" : "left", numeric: isNum };
+          });
+          explorerRows = parsed.rows;
+          sortKey = explorerColumns[0].key;
+          sortDir = "asc";
+          subtitle.textContent = `Previewing local CSV: ${file.name} (${parsed.rows.length.toLocaleString("en-IN")} rows, client-side only).`;
+          resetBtn.classList.remove("hidden");
+          renderExplorerHeader();
+          renderExplorerBody();
+          showToast(`Loaded ${file.name}`);
+        };
+        reader.readAsText(file);
+        uploadInput.value = "";
+      });
+
+      resetBtn.addEventListener("click", () => {
+        isCustomCSV = false;
+        explorerColumns = [...DEFAULT_COLUMNS];
+        explorerRows = [...STATIONS_DATA];
+        sortKey = "total";
+        sortDir = "desc";
+        document.getElementById("explorer-search").value = "";
+        subtitle.textContent = "Showing all 83 verified Namma Metro stations. Search, sort columns, or preview a custom local CSV.";
+        resetBtn.classList.add("hidden");
+        renderExplorerHeader();
+        renderExplorerBody();
+        showToast("Restored Namma Metro dataset");
+      });
+    }
+
+    // =========================================================================
+    // 9. INITIALIZE ON DOM READY
+    // =========================================================================
+    window.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+      });
+      renderResultsGallery();
+      renderSQLInsights();
+      setupExplorer();
+    });
+  </script>
+</body>
+</html>

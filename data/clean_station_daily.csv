@@ -1,0 +1,1356 @@
+date,total_riders,station_code,station,line,day_name,is_weekend,is_holiday,day_type,morning_riders,evening_riders,peak_share_pct,is_outlier,line_code,line_Green,line_Purple,line_Yellow,day_type_code
+2025-08-01,13836,11,Baiyappanahalli,Purple,Friday,0,0,Weekday,5860,2745,62.2,0,1,0,1,0,1
+2025-08-01,9067,12,SV Road,Purple,Friday,0,0,Weekday,2016,3002,55.3,0,1,0,1,0,1
+2025-08-01,24471,13,Indiranagar,Purple,Friday,0,0,Weekday,4555,8741,54.3,0,1,0,1,0,1
+2025-08-01,9924,14,Halasuru,Purple,Friday,0,0,Weekday,3595,1982,56.2,0,1,0,1,0,1
+2025-08-01,13746,15,Trinity,Purple,Friday,0,0,Weekday,910,7875,63.9,0,1,0,1,0,1
+2025-08-01,22156,16,MG Road,Purple,Friday,0,0,Weekday,1018,9335,46.7,0,1,0,1,0,1
+2025-08-01,14229,17,Cubbon Park,Purple,Friday,0,0,Weekday,1194,7038,57.9,0,1,0,1,0,1
+2025-08-01,12493,18,Vidhana Soudha,Purple,Friday,0,0,Weekday,835,6382,57.8,0,1,0,1,0,1
+2025-08-01,13970,19,Sir.M. Visveshwaraya,Purple,Friday,0,0,Weekday,992,5771,48.4,0,1,0,1,0,1
+2025-08-01,28650,110,Kempegowda,Purple,Friday,0,0,Weekday,5608,6751,43.1,0,1,0,1,0,1
+2025-08-01,10430,111,Bangalore City Station,Purple,Friday,0,0,Weekday,3339,1678,48.1,0,1,0,1,0,1
+2025-08-01,7796,112,Magadi Road,Purple,Friday,0,0,Weekday,3527,1124,59.7,0,1,0,1,0,1
+2025-08-01,10683,113,Hosahalli,Purple,Friday,0,0,Weekday,5059,1462,61.0,0,1,0,1,0,1
+2025-08-01,12403,114,Vijayanagar,Purple,Friday,0,0,Weekday,5682,1549,58.3,0,1,0,1,0,1
+2025-08-01,9034,115,Attiguppe,Purple,Friday,0,0,Weekday,4195,1064,58.2,0,1,0,1,0,1
+2025-08-01,4224,116,Deepanjali Nagar,Purple,Friday,0,0,Weekday,1738,631,56.1,0,1,0,1,0,1
+2025-08-01,6364,117,Mysuru Road,Purple,Friday,0,0,Weekday,3145,786,61.8,0,1,0,1,0,1
+2025-08-01,2206,118,Nayandahalli,Purple,Friday,0,0,Weekday,631,437,48.4,0,1,0,1,0,1
+2025-08-01,6031,119,Rajarajeshwari Nagar,Purple,Friday,0,0,Weekday,2217,1022,53.7,0,1,0,1,0,1
+2025-08-01,4352,120,Jnanabharathi,Purple,Friday,0,0,Weekday,1956,536,57.3,0,1,0,1,0,1
+2025-08-01,5723,121,Pattangere,Purple,Friday,0,0,Weekday,1566,1294,50.0,0,1,0,1,0,1
+2025-08-01,6799,122,Kengeri Bus Terminal,Purple,Friday,0,0,Weekday,2268,1144,50.2,0,1,0,1,0,1
+2025-08-01,5564,123,Kengeri,Purple,Friday,0,0,Weekday,2159,1013,57.0,0,1,0,1,0,1
+2025-08-01,6146,124,Challaghatta,Purple,Friday,0,0,Weekday,1467,1664,50.9,0,1,0,1,0,1
+2025-08-01,26243,125,Benniganahalli,Purple,Friday,0,0,Weekday,9492,5356,56.6,0,1,0,1,0,1
+2025-08-01,19642,126,Krishnarajapura,Purple,Friday,0,0,Weekday,5845,4577,53.1,0,1,0,1,0,1
+2025-08-01,8475,127,Singayyanapalya,Purple,Friday,0,0,Weekday,1979,2356,51.2,0,1,0,1,0,1
+2025-08-01,8337,128,Garudacharpalya,Purple,Friday,0,0,Weekday,1360,3175,54.4,0,1,0,1,0,1
+2025-08-01,7588,129,Hoodi,Purple,Friday,0,0,Weekday,2006,2078,53.8,0,1,0,1,0,1
+2025-08-01,9733,130,Seetharampalya,Purple,Friday,0,0,Weekday,1385,3882,54.1,0,1,0,1,0,1
+2025-08-01,8955,131,Kundalahalli,Purple,Friday,0,0,Weekday,779,3670,49.7,0,1,0,1,0,1
+2025-08-01,9089,132,Nallur Halli,Purple,Friday,0,0,Weekday,958,3714,51.4,0,1,0,1,0,1
+2025-08-01,10099,133,Sri Sathya Sai Hospital,Purple,Friday,0,0,Weekday,407,4885,52.4,0,1,0,1,0,1
+2025-08-01,13301,134,Pattandur Agrahara,Purple,Friday,0,0,Weekday,765,5675,48.4,0,1,0,1,0,1
+2025-08-01,13191,135,Kadugodi Tree Park,Purple,Friday,0,0,Weekday,5395,2261,58.0,0,1,0,1,0,1
+2025-08-01,2735,136,Hopefarm Channasandra,Purple,Friday,0,0,Weekday,1225,538,64.5,0,1,0,1,0,1
+2025-08-01,8542,137,Whitefield (Kadugodi),Purple,Friday,0,0,Weekday,3730,1233,58.1,0,1,0,1,0,1
+2025-08-01,10020,21,Nagasandra,Green,Friday,0,0,Weekday,3797,2049,58.3,0,0,1,0,0,1
+2025-08-01,11095,22,Dasarahalli,Green,Friday,0,0,Weekday,4505,1676,55.7,0,0,1,0,0,1
+2025-08-01,7335,23,Jalahalli,Green,Friday,0,0,Weekday,2235,1808,55.1,0,0,1,0,0,1
+2025-08-01,2481,24,Peenya Industry,Green,Friday,0,0,Weekday,770,778,62.4,0,0,1,0,0,1
+2025-08-01,4208,25,Peenya,Green,Friday,0,0,Weekday,1497,1131,62.5,0,0,1,0,0,1
+2025-08-01,7290,26,Yeshwanthpur Industry,Green,Friday,0,0,Weekday,1780,2253,55.3,0,0,1,0,0,1
+2025-08-01,10643,27,Yeshwanthpur,Green,Friday,0,0,Weekday,2462,1937,41.3,0,0,1,0,0,1
+2025-08-01,10618,28,Sandal Soap Factory,Green,Friday,0,0,Weekday,1493,3759,49.5,0,0,1,0,0,1
+2025-08-01,8750,29,Mahalakshmi,Green,Friday,0,0,Weekday,3100,1736,55.3,0,0,1,0,0,1
+2025-08-01,11437,210,Rajajinagar,Green,Friday,0,0,Weekday,3771,2428,54.2,0,0,1,0,0,1
+2025-08-01,5613,211,Kuvempu Road,Green,Friday,0,0,Weekday,2367,899,58.2,0,0,1,0,0,1
+2025-08-01,5919,212,Srirampura,Green,Friday,0,0,Weekday,2285,1071,56.7,0,0,1,0,0,1
+2025-08-01,16602,213,Mantri Square Sampige Road,Green,Friday,0,0,Weekday,2771,5197,48.0,0,0,1,0,0,1
+2025-08-01,13005,215,Chickpete,Green,Friday,0,0,Weekday,865,4352,40.1,0,0,1,0,0,1
+2025-08-01,8794,216,KR Market,Green,Friday,0,0,Weekday,1288,2401,41.9,0,0,1,0,0,1
+2025-08-01,12123,217,National College,Green,Friday,0,0,Weekday,2530,3074,46.2,0,0,1,0,0,1
+2025-08-01,6087,218,Lalbagh,Green,Friday,0,0,Weekday,805,2610,56.1,0,0,1,0,0,1
+2025-08-01,8522,219,South End Circle,Green,Friday,0,0,Weekday,1025,3101,48.4,0,0,1,0,0,1
+2025-08-01,13961,220,Jayanagar,Green,Friday,0,0,Weekday,2096,4404,46.6,0,0,1,0,0,1
+2025-08-01,8787,221,RV Road,Green,Friday,0,0,Weekday,1824,2839,53.1,0,0,1,0,0,1
+2025-08-01,15184,222,Banashankari,Green,Friday,0,0,Weekday,3532,4053,50.0,0,0,1,0,0,1
+2025-08-01,10760,223,JP Nagar,Green,Friday,0,0,Weekday,3503,2540,56.2,0,0,1,0,0,1
+2025-08-01,10350,224,Puttenahalli,Green,Friday,0,0,Weekday,4239,1816,58.5,0,0,1,0,0,1
+2025-08-01,11859,225,Konanakunte Cross,Green,Friday,0,0,Weekday,3725,2354,51.3,0,0,1,0,0,1
+2025-08-01,5137,226,Doddakallasandra,Green,Friday,0,0,Weekday,2022,871,56.3,0,0,1,0,0,1
+2025-08-01,5625,227,Vajarahalli,Green,Friday,0,0,Weekday,1844,1032,51.1,0,0,1,0,0,1
+2025-08-01,2904,228,Thalghattapura,Green,Friday,0,0,Weekday,1187,444,56.2,0,0,1,0,0,1
+2025-08-01,6790,229,Silk Institute,Green,Friday,0,0,Weekday,2099,1465,52.5,0,0,1,0,0,1
+2025-08-01,1214,230,Manjunatha Nagar,Green,Friday,0,0,Weekday,402,276,55.8,0,0,1,0,0,1
+2025-08-01,4336,231,Chikkabidarakallu,Green,Friday,0,0,Weekday,1870,670,58.6,0,0,1,0,0,1
+2025-08-01,6872,232,Madavara,Green,Friday,0,0,Weekday,2260,1457,54.1,0,0,1,0,0,1
+2025-08-02,11730,11,Baiyappanahalli,Purple,Saturday,1,0,Weekend,3790,2008,49.4,0,1,0,1,0,2
+2025-08-02,6710,12,SV Road,Purple,Saturday,1,0,Weekend,1316,1398,40.4,0,1,0,1,0,2
+2025-08-02,20225,13,Indiranagar,Purple,Saturday,1,0,Weekend,2701,5715,41.6,0,1,0,1,0,2
+2025-08-02,8343,14,Halasuru,Purple,Saturday,1,0,Weekend,2167,1647,45.7,0,1,0,1,0,2
+2025-08-02,8489,15,Trinity,Purple,Saturday,1,0,Weekend,552,3635,49.3,0,1,0,1,0,2
+2025-08-02,24573,16,MG Road,Purple,Saturday,1,0,Weekend,861,8340,37.4,0,1,0,1,0,2
+2025-08-02,11786,17,Cubbon Park,Purple,Saturday,1,0,Weekend,822,4801,47.7,0,1,0,1,0,2
+2025-08-02,10424,18,Vidhana Soudha,Purple,Saturday,1,0,Weekend,660,4695,51.4,0,1,0,1,0,2
+2025-08-02,13605,19,Sir.M. Visveshwaraya,Purple,Saturday,1,0,Weekend,740,5694,47.3,0,1,0,1,0,2
+2025-08-02,32997,110,Kempegowda,Purple,Saturday,1,0,Weekend,5611,7556,39.9,0,1,0,1,0,2
+2025-08-02,11181,111,Bangalore City Station,Purple,Saturday,1,0,Weekend,2681,2036,42.2,0,1,0,1,0,2
+2025-08-02,7187,112,Magadi Road,Purple,Saturday,1,0,Weekend,2532,1194,51.8,0,1,0,1,0,2
+2025-08-02,8816,113,Hosahalli,Purple,Saturday,1,0,Weekend,3032,1584,52.4,0,1,0,1,0,2
+2025-08-02,10919,114,Vijayanagar,Purple,Saturday,1,0,Weekend,3464,1804,48.2,0,1,0,1,0,2
+2025-08-02,7664,115,Attiguppe,Purple,Saturday,1,0,Weekend,2536,1273,49.7,0,1,0,1,0,2
+2025-08-02,4327,116,Deepanjali Nagar,Purple,Saturday,1,0,Weekend,1169,749,44.3,0,1,0,1,0,2
+2025-08-02,4381,117,Mysuru Road,Purple,Saturday,1,0,Weekend,1380,801,49.8,0,1,0,1,0,2
+2025-08-02,2286,118,Nayandahalli,Purple,Saturday,1,0,Weekend,415,561,42.7,0,1,0,1,0,2
+2025-08-02,5176,119,Rajarajeshwari Nagar,Purple,Saturday,1,0,Weekend,1160,1152,44.7,0,1,0,1,0,2
+2025-08-02,3748,120,Jnanabharathi,Purple,Saturday,1,0,Weekend,1175,595,47.2,0,1,0,1,0,2
+2025-08-02,3847,121,Pattangere,Purple,Saturday,1,0,Weekend,1029,737,45.9,0,1,0,1,0,2
+2025-08-02,6846,122,Kengeri Bus Terminal,Purple,Saturday,1,0,Weekend,1653,1405,44.7,0,1,0,1,0,2
+2025-08-02,5226,123,Kengeri,Purple,Saturday,1,0,Weekend,1274,1072,44.9,0,1,0,1,0,2
+2025-08-02,7028,124,Challaghatta,Purple,Saturday,1,0,Weekend,1148,1514,37.9,0,1,0,1,0,2
+2025-08-02,24491,125,Benniganahalli,Purple,Saturday,1,0,Weekend,6031,4904,44.6,0,1,0,1,0,2
+2025-08-02,16376,126,Krishnarajapura,Purple,Saturday,1,0,Weekend,3816,3063,42.0,0,1,0,1,0,2
+2025-08-02,9130,127,Singayyanapalya,Purple,Saturday,1,0,Weekend,1249,2460,40.6,0,1,0,1,0,2
+2025-08-02,5657,128,Garudacharpalya,Purple,Saturday,1,0,Weekend,915,1512,42.9,0,1,0,1,0,2
+2025-08-02,7267,129,Hoodi,Purple,Saturday,1,0,Weekend,1184,1820,41.3,0,1,0,1,0,2
+2025-08-02,6591,130,Seetharampalya,Purple,Saturday,1,0,Weekend,1021,1634,40.3,0,1,0,1,0,2
+2025-08-02,5523,131,Kundalahalli,Purple,Saturday,1,0,Weekend,861,1250,38.2,0,1,0,1,0,2
+2025-08-02,5371,132,Nallur Halli,Purple,Saturday,1,0,Weekend,707,1433,39.8,0,1,0,1,0,2
+2025-08-02,2409,133,Sri Sathya Sai Hospital,Purple,Saturday,1,0,Weekend,266,708,40.4,0,1,0,1,0,2
+2025-08-02,4392,134,Pattandur Agrahara,Purple,Saturday,1,0,Weekend,438,1358,40.9,0,1,0,1,0,2
+2025-08-02,10745,135,Kadugodi Tree Park,Purple,Saturday,1,0,Weekend,2195,2249,41.4,0,1,0,1,0,2
+2025-08-02,2167,136,Hopefarm Channasandra,Purple,Saturday,1,0,Weekend,423,452,40.4,0,1,0,1,0,2
+2025-08-02,7527,137,Whitefield (Kadugodi),Purple,Saturday,1,0,Weekend,1878,1364,43.1,0,1,0,1,0,2
+2025-08-02,11719,21,Nagasandra,Green,Saturday,1,0,Weekend,2481,3146,48.0,0,0,1,0,0,2
+2025-08-02,11093,22,Dasarahalli,Green,Saturday,1,0,Weekend,3388,1887,47.6,0,0,1,0,0,2
+2025-08-02,7858,23,Jalahalli,Green,Saturday,1,0,Weekend,1630,1813,43.8,0,0,1,0,0,2
+2025-08-02,1925,24,Peenya Industry,Green,Saturday,1,0,Weekend,461,524,51.2,0,0,1,0,0,2
+2025-08-02,3564,25,Peenya,Green,Saturday,1,0,Weekend,842,839,47.2,0,0,1,0,0,2
+2025-08-02,7205,26,Yeshwanthpur Industry,Green,Saturday,1,0,Weekend,1406,1742,43.7,0,0,1,0,0,2
+2025-08-02,13724,27,Yeshwanthpur,Green,Saturday,1,0,Weekend,2920,2237,37.6,0,0,1,0,0,2
+2025-08-02,12759,28,Sandal Soap Factory,Green,Saturday,1,0,Weekend,1119,3716,37.9,0,0,1,0,0,2
+2025-08-02,10502,29,Mahalakshmi,Green,Saturday,1,0,Weekend,2262,2360,44.0,0,0,1,0,0,2
+2025-08-02,10883,210,Rajajinagar,Green,Saturday,1,0,Weekend,2570,2341,45.1,0,0,1,0,0,2
+2025-08-02,5597,211,Kuvempu Road,Green,Saturday,1,0,Weekend,1643,1113,49.2,0,0,1,0,0,2
+2025-08-02,5882,212,Srirampura,Green,Saturday,1,0,Weekend,1709,1179,49.1,0,0,1,0,0,2
+2025-08-02,19627,213,Mantri Square Sampige Road,Green,Saturday,1,0,Weekend,2115,6273,42.7,1,0,1,0,0,2
+2025-08-02,19877,215,Chickpete,Green,Saturday,1,0,Weekend,917,7061,40.1,0,0,1,0,0,2
+2025-08-02,9682,216,KR Market,Green,Saturday,1,0,Weekend,1215,2709,40.5,0,0,1,0,0,2
+2025-08-02,12780,217,National College,Green,Saturday,1,0,Weekend,1919,3006,38.5,0,0,1,0,0,2
+2025-08-02,6220,218,Lalbagh,Green,Saturday,1,0,Weekend,644,2226,46.1,0,0,1,0,0,2
+2025-08-02,8219,219,South End Circle,Green,Saturday,1,0,Weekend,896,2316,39.1,0,0,1,0,0,2
+2025-08-02,15761,220,Jayanagar,Green,Saturday,1,0,Weekend,1598,4537,38.9,0,0,1,0,0,2
+2025-08-02,8287,221,RV Road,Green,Saturday,1,0,Weekend,1183,2213,41.0,0,0,1,0,0,2
+2025-08-02,14084,222,Banashankari,Green,Saturday,1,0,Weekend,2824,3084,41.9,0,0,1,0,0,2
+2025-08-02,10029,223,JP Nagar,Green,Saturday,1,0,Weekend,2387,2168,45.4,0,0,1,0,0,2
+2025-08-02,9513,224,Puttenahalli,Green,Saturday,1,0,Weekend,2635,1829,46.9,0,0,1,0,0,2
+2025-08-02,13876,225,Konanakunte Cross,Green,Saturday,1,0,Weekend,2569,3144,41.2,0,0,1,0,0,2
+2025-08-02,4958,226,Doddakallasandra,Green,Saturday,1,0,Weekend,1282,972,45.5,0,0,1,0,0,2
+2025-08-02,5440,227,Vajarahalli,Green,Saturday,1,0,Weekend,1284,1082,43.5,0,0,1,0,0,2
+2025-08-02,2854,228,Thalghattapura,Green,Saturday,1,0,Weekend,798,570,47.9,0,0,1,0,0,2
+2025-08-02,6932,229,Silk Institute,Green,Saturday,1,0,Weekend,1692,1646,48.2,0,0,1,0,0,2
+2025-08-02,1283,230,Manjunatha Nagar,Green,Saturday,1,0,Weekend,344,325,52.1,0,0,1,0,0,2
+2025-08-02,4164,231,Chikkabidarakallu,Green,Saturday,1,0,Weekend,1312,793,50.6,0,0,1,0,0,2
+2025-08-02,7388,232,Madavara,Green,Saturday,1,0,Weekend,1743,1690,46.5,0,0,1,0,0,2
+2025-08-03,8140,11,Baiyappanahalli,Purple,Sunday,1,0,Weekend,1697,1750,42.3,0,1,0,1,0,2
+2025-08-03,4710,12,SV Road,Purple,Sunday,1,0,Weekend,729,935,35.3,0,1,0,1,0,2
+2025-08-03,14129,13,Indiranagar,Purple,Sunday,1,0,Weekend,1527,3290,34.1,0,1,0,1,0,2
+2025-08-03,6050,14,Halasuru,Purple,Sunday,1,0,Weekend,1016,1301,38.3,0,1,0,1,0,2
+2025-08-03,3937,15,Trinity,Purple,Sunday,1,0,Weekend,367,1016,35.1,0,1,0,1,0,2
+2025-08-03,19354,16,MG Road,Purple,Sunday,1,0,Weekend,584,6144,34.8,0,1,0,1,0,2
+2025-08-03,9603,17,Cubbon Park,Purple,Sunday,1,0,Weekend,658,3223,40.4,0,1,0,1,0,2
+2025-08-03,4956,18,Vidhana Soudha,Purple,Sunday,1,0,Weekend,497,1613,42.6,0,1,0,1,0,2
+2025-08-03,3942,19,Sir.M. Visveshwaraya,Purple,Sunday,1,0,Weekend,359,1254,40.9,0,1,0,1,0,2
+2025-08-03,36664,110,Kempegowda,Purple,Sunday,1,0,Weekend,5977,7883,37.8,0,1,0,1,0,2
+2025-08-03,10824,111,Bangalore City Station,Purple,Sunday,1,0,Weekend,1578,2595,38.6,0,1,0,1,0,2
+2025-08-03,4780,112,Magadi Road,Purple,Sunday,1,0,Weekend,924,910,38.4,0,1,0,1,0,2
+2025-08-03,5252,113,Hosahalli,Purple,Sunday,1,0,Weekend,995,966,37.3,0,1,0,1,0,2
+2025-08-03,7462,114,Vijayanagar,Purple,Sunday,1,0,Weekend,1166,1616,37.3,0,1,0,1,0,2
+2025-08-03,5237,115,Attiguppe,Purple,Sunday,1,0,Weekend,965,1045,38.4,0,1,0,1,0,2
+2025-08-03,3243,116,Deepanjali Nagar,Purple,Sunday,1,0,Weekend,556,722,39.4,0,1,0,1,0,2
+2025-08-03,3224,117,Mysuru Road,Purple,Sunday,1,0,Weekend,485,725,37.5,0,1,0,1,0,2
+2025-08-03,1932,118,Nayandahalli,Purple,Sunday,1,0,Weekend,171,570,38.4,1,1,0,1,0,2
+2025-08-03,4446,119,Rajarajeshwari Nagar,Purple,Sunday,1,0,Weekend,650,969,36.4,0,1,0,1,0,2
+2025-08-03,2663,120,Jnanabharathi,Purple,Sunday,1,0,Weekend,414,518,35.0,0,1,0,1,0,2
+2025-08-03,2574,121,Pattangere,Purple,Sunday,1,0,Weekend,385,531,35.6,0,1,0,1,0,2
+2025-08-03,6566,122,Kengeri Bus Terminal,Purple,Sunday,1,0,Weekend,1016,1502,38.3,0,1,0,1,0,2
+2025-08-03,5467,123,Kengeri,Purple,Sunday,1,0,Weekend,620,1641,41.4,0,1,0,1,0,2
+2025-08-03,6041,124,Challaghatta,Purple,Sunday,1,0,Weekend,955,1224,36.1,0,1,0,1,0,2
+2025-08-03,20560,125,Benniganahalli,Purple,Sunday,1,0,Weekend,3872,4048,38.5,0,1,0,1,0,2
+2025-08-03,12912,126,Krishnarajapura,Purple,Sunday,1,0,Weekend,2285,2349,35.9,0,1,0,1,0,2
+2025-08-03,7714,127,Singayyanapalya,Purple,Sunday,1,0,Weekend,753,2224,38.6,0,1,0,1,0,2
+2025-08-03,4221,128,Garudacharpalya,Purple,Sunday,1,0,Weekend,591,1148,41.2,0,1,0,1,0,2
+2025-08-03,5591,129,Hoodi,Purple,Sunday,1,0,Weekend,844,1337,39.0,0,1,0,1,0,2
+2025-08-03,4452,130,Seetharampalya,Purple,Sunday,1,0,Weekend,675,989,37.4,0,1,0,1,0,2
+2025-08-03,3982,131,Kundalahalli,Purple,Sunday,1,0,Weekend,692,838,38.4,0,1,0,1,0,2
+2025-08-03,3415,132,Nallur Halli,Purple,Sunday,1,0,Weekend,675,661,39.1,0,1,0,1,0,2
+2025-08-03,1303,133,Sri Sathya Sai Hospital,Purple,Sunday,1,0,Weekend,215,319,41.0,0,1,0,1,0,2
+2025-08-03,2939,134,Pattandur Agrahara,Purple,Sunday,1,0,Weekend,310,734,35.5,0,1,0,1,0,2
+2025-08-03,8261,135,Kadugodi Tree Park,Purple,Sunday,1,0,Weekend,1461,1723,38.5,0,1,0,1,0,2
+2025-08-03,1594,136,Hopefarm Channasandra,Purple,Sunday,1,0,Weekend,305,314,38.8,0,1,0,1,0,2
+2025-08-03,6153,137,Whitefield (Kadugodi),Purple,Sunday,1,0,Weekend,1161,1188,38.2,0,1,0,1,0,2
+2025-08-03,9491,21,Nagasandra,Green,Sunday,1,0,Weekend,1141,2548,38.9,0,0,1,0,0,2
+2025-08-03,9564,22,Dasarahalli,Green,Sunday,1,0,Weekend,1873,1629,36.6,0,0,1,0,0,2
+2025-08-03,7493,23,Jalahalli,Green,Sunday,1,0,Weekend,1278,1526,37.4,0,0,1,0,0,2
+2025-08-03,1106,24,Peenya Industry,Green,Sunday,1,0,Weekend,163,270,39.2,0,0,1,0,0,2
+2025-08-03,2519,25,Peenya,Green,Sunday,1,0,Weekend,353,539,35.4,0,0,1,0,0,2
+2025-08-03,6106,26,Yeshwanthpur Industry,Green,Sunday,1,0,Weekend,910,1345,36.9,0,0,1,0,0,2
+2025-08-03,12856,27,Yeshwanthpur,Green,Sunday,1,0,Weekend,2301,1928,32.9,0,0,1,0,0,2
+2025-08-03,12239,28,Sandal Soap Factory,Green,Sunday,1,0,Weekend,768,3546,35.2,0,0,1,0,0,2
+2025-08-03,9718,29,Mahalakshmi,Green,Sunday,1,0,Weekend,1035,2249,33.8,0,0,1,0,0,2
+2025-08-03,7716,210,Rajajinagar,Green,Sunday,1,0,Weekend,1167,1612,36.0,0,0,1,0,0,2
+2025-08-03,3897,211,Kuvempu Road,Green,Sunday,1,0,Weekend,729,800,39.2,0,0,1,0,0,2
+2025-08-03,4124,212,Srirampura,Green,Sunday,1,0,Weekend,770,863,39.6,0,0,1,0,0,2
+2025-08-03,16384,213,Mantri Square Sampige Road,Green,Sunday,1,0,Weekend,1145,5226,38.9,0,0,1,0,0,2
+2025-08-03,24453,215,Chickpete,Green,Sunday,1,0,Weekend,1900,7265,37.5,0,0,1,0,0,2
+2025-08-03,6898,216,KR Market,Green,Sunday,1,0,Weekend,819,1725,36.9,0,0,1,0,0,2
+2025-08-03,7913,217,National College,Green,Sunday,1,0,Weekend,1036,1689,34.4,0,0,1,0,0,2
+2025-08-03,4969,218,Lalbagh,Green,Sunday,1,0,Weekend,491,1590,41.9,0,0,1,0,0,2
+2025-08-03,4707,219,South End Circle,Green,Sunday,1,0,Weekend,489,1481,41.9,0,0,1,0,0,2
+2025-08-03,11324,220,Jayanagar,Green,Sunday,1,0,Weekend,977,3201,36.9,0,0,1,0,0,2
+2025-08-03,5405,221,RV Road,Green,Sunday,1,0,Weekend,663,1256,35.5,0,0,1,0,0,2
+2025-08-03,11149,222,Banashankari,Green,Sunday,1,0,Weekend,1826,2250,36.6,0,0,1,0,0,2
+2025-08-03,7909,223,JP Nagar,Green,Sunday,1,0,Weekend,1213,1754,37.5,0,0,1,0,0,2
+2025-08-03,6462,224,Puttenahalli,Green,Sunday,1,0,Weekend,1092,1205,35.5,0,0,1,0,0,2
+2025-08-03,12354,225,Konanakunte Cross,Green,Sunday,1,0,Weekend,1427,3179,37.3,0,0,1,0,0,2
+2025-08-03,3915,226,Doddakallasandra,Green,Sunday,1,0,Weekend,662,840,38.4,0,0,1,0,0,2
+2025-08-03,3921,227,Vajarahalli,Green,Sunday,1,0,Weekend,692,849,39.3,0,0,1,0,0,2
+2025-08-03,2332,228,Thalghattapura,Green,Sunday,1,0,Weekend,416,471,38.0,0,0,1,0,0,2
+2025-08-03,5998,229,Silk Institute,Green,Sunday,1,0,Weekend,1019,1382,40.0,0,0,1,0,0,2
+2025-08-03,1085,230,Manjunatha Nagar,Green,Sunday,1,0,Weekend,174,240,38.2,0,0,1,0,0,2
+2025-08-03,3077,231,Chikkabidarakallu,Green,Sunday,1,0,Weekend,545,610,37.5,0,0,1,0,0,2
+2025-08-03,7368,232,Madavara,Green,Sunday,1,0,Weekend,1163,1639,38.0,0,0,1,0,0,2
+2025-08-03,1,32,Jayadeva Hospital,Yellow,Sunday,1,0,Weekend,0,1,100.0,1,2,0,0,1,2
+2025-08-04,15063,11,Baiyappanahalli,Purple,Monday,0,0,Weekday,6959,2680,64.0,0,1,0,1,0,1
+2025-08-04,10063,12,SV Road,Purple,Monday,0,0,Weekday,2319,3411,56.9,0,1,0,1,0,1
+2025-08-04,23570,13,Indiranagar,Purple,Monday,0,0,Weekday,4870,8624,57.3,0,1,0,1,0,1
+2025-08-04,9734,14,Halasuru,Purple,Monday,0,0,Weekday,3721,1914,57.9,0,1,0,1,0,1
+2025-08-04,15024,15,Trinity,Purple,Monday,0,0,Weekday,919,9003,66.0,0,1,0,1,0,1
+2025-08-04,20701,16,MG Road,Purple,Monday,0,0,Weekday,1229,9396,51.3,0,1,0,1,0,1
+2025-08-04,14978,17,Cubbon Park,Purple,Monday,0,0,Weekday,1362,7523,59.3,0,1,0,1,0,1
+2025-08-04,13302,18,Vidhana Soudha,Purple,Monday,0,0,Weekday,988,6590,57.0,0,1,0,1,0,1
+2025-08-04,15076,19,Sir.M. Visveshwaraya,Purple,Monday,0,0,Weekday,1069,6057,47.3,0,1,0,1,0,1
+2025-08-04,35722,110,Kempegowda,Purple,Monday,0,0,Weekday,7425,7412,41.5,0,1,0,1,0,1
+2025-08-04,14708,111,Bangalore City Station,Purple,Monday,0,0,Weekday,5112,1954,48.0,0,1,0,1,0,1
+2025-08-04,7985,112,Magadi Road,Purple,Monday,0,0,Weekday,3702,954,58.3,0,1,0,1,0,1
+2025-08-04,10958,113,Hosahalli,Purple,Monday,0,0,Weekday,5459,1271,61.4,0,1,0,1,0,1
+2025-08-04,12643,114,Vijayanagar,Purple,Monday,0,0,Weekday,6118,1464,60.0,0,1,0,1,0,1
+2025-08-04,9329,115,Attiguppe,Purple,Monday,0,0,Weekday,4697,908,60.1,0,1,0,1,0,1
+2025-08-04,4784,116,Deepanjali Nagar,Purple,Monday,0,0,Weekday,2032,585,54.7,0,1,0,1,0,1
+2025-08-04,7276,117,Mysuru Road,Purple,Monday,0,0,Weekday,3618,841,61.3,0,1,0,1,0,1
+2025-08-04,2358,118,Nayandahalli,Purple,Monday,0,0,Weekday,754,447,50.9,0,1,0,1,0,1
+2025-08-04,6285,119,Rajarajeshwari Nagar,Purple,Monday,0,0,Weekday,2573,917,55.5,0,1,0,1,0,1
+2025-08-04,4713,120,Jnanabharathi,Purple,Monday,0,0,Weekday,2172,522,57.2,0,1,0,1,0,1
+2025-08-04,6615,121,Pattangere,Purple,Monday,0,0,Weekday,1631,1329,44.7,0,1,0,1,0,1
+2025-08-04,7922,122,Kengeri Bus Terminal,Purple,Monday,0,0,Weekday,2781,1147,49.6,0,1,0,1,0,1
+2025-08-04,7356,123,Kengeri,Purple,Monday,0,0,Weekday,3067,977,55.0,0,1,0,1,0,1
+2025-08-04,6330,124,Challaghatta,Purple,Monday,0,0,Weekday,1850,1308,49.9,0,1,0,1,0,1
+2025-08-04,29055,125,Benniganahalli,Purple,Monday,0,0,Weekday,11095,4767,54.6,0,1,0,1,0,1
+2025-08-04,20656,126,Krishnarajapura,Purple,Monday,0,0,Weekday,6667,4028,51.8,0,1,0,1,0,1
+2025-08-04,7989,127,Singayyanapalya,Purple,Monday,0,0,Weekday,2088,2333,55.3,0,1,0,1,0,1
+2025-08-04,8177,128,Garudacharpalya,Purple,Monday,0,0,Weekday,1381,3447,59.0,0,1,0,1,0,1
+2025-08-04,7085,129,Hoodi,Purple,Monday,0,0,Weekday,2214,1955,58.8,0,1,0,1,0,1
+2025-08-04,9582,130,Seetharampalya,Purple,Monday,0,0,Weekday,1526,3915,56.8,0,1,0,1,0,1
+2025-08-04,8960,131,Kundalahalli,Purple,Monday,0,0,Weekday,929,3802,52.8,0,1,0,1,0,1
+2025-08-04,8712,132,Nallur Halli,Purple,Monday,0,0,Weekday,972,3789,54.6,0,1,0,1,0,1
+2025-08-04,10939,133,Sri Sathya Sai Hospital,Purple,Monday,0,0,Weekday,393,5280,51.9,0,1,0,1,0,1
+2025-08-04,13293,134,Pattandur Agrahara,Purple,Monday,0,0,Weekday,656,6103,50.8,0,1,0,1,0,1
+2025-08-04,12022,135,Kadugodi Tree Park,Purple,Monday,0,0,Weekday,5808,1421,60.1,0,1,0,1,0,1
+2025-08-04,2802,136,Hopefarm Channasandra,Purple,Monday,0,0,Weekday,1455,421,67.0,0,1,0,1,0,1
+2025-08-04,9516,137,Whitefield (Kadugodi),Purple,Monday,0,0,Weekday,4522,939,57.4,0,1,0,1,0,1
+2025-08-04,10947,21,Nagasandra,Green,Monday,0,0,Weekday,4407,1801,56.7,0,0,1,0,0,1
+2025-08-04,11900,22,Dasarahalli,Green,Monday,0,0,Weekday,4993,1501,54.6,0,0,1,0,0,1
+2025-08-04,8052,23,Jalahalli,Green,Monday,0,0,Weekday,2599,1688,53.2,0,0,1,0,0,1
+2025-08-04,2609,24,Peenya Industry,Green,Monday,0,0,Weekday,916,805,66.0,0,0,1,0,0,1
+2025-08-04,4476,25,Peenya,Green,Monday,0,0,Weekday,1844,1099,65.8,0,0,1,0,0,1
+2025-08-04,8778,26,Yeshwanthpur Industry,Green,Monday,0,0,Weekday,2346,2321,53.2,0,0,1,0,0,1
+2025-08-04,16517,27,Yeshwanthpur,Green,Monday,0,0,Weekday,4554,2344,41.8,0,0,1,0,0,1
+2025-08-04,10558,28,Sandal Soap Factory,Green,Monday,0,0,Weekday,1777,3795,52.8,0,0,1,0,0,1
+2025-08-04,8903,29,Mahalakshmi,Green,Monday,0,0,Weekday,3176,1708,54.9,0,0,1,0,0,1
+2025-08-04,11331,210,Rajajinagar,Green,Monday,0,0,Weekday,3869,2278,54.2,0,0,1,0,0,1
+2025-08-04,5592,211,Kuvempu Road,Green,Monday,0,0,Weekday,2432,822,58.2,0,0,1,0,0,1
+2025-08-04,6284,212,Srirampura,Green,Monday,0,0,Weekday,2456,1128,57.0,0,0,1,0,0,1
+2025-08-04,15858,213,Mantri Square Sampige Road,Green,Monday,0,0,Weekday,2901,5005,49.9,0,0,1,0,0,1
+2025-08-04,14577,215,Chickpete,Green,Monday,0,0,Weekday,930,4691,38.6,0,0,1,0,0,1
+2025-08-04,9834,216,KR Market,Green,Monday,0,0,Weekday,1338,2874,42.8,0,0,1,0,0,1
+2025-08-04,12505,217,National College,Green,Monday,0,0,Weekday,2704,2949,45.2,0,0,1,0,0,1
+2025-08-04,6269,218,Lalbagh,Green,Monday,0,0,Weekday,848,2609,55.1,0,0,1,0,0,1
+2025-08-04,8739,219,South End Circle,Green,Monday,0,0,Weekday,1126,3150,48.9,0,0,1,0,0,1
+2025-08-04,13995,220,Jayanagar,Green,Monday,0,0,Weekday,2345,4557,49.3,0,0,1,0,0,1
+2025-08-04,8573,221,RV Road,Green,Monday,0,0,Weekday,2016,2600,53.8,0,0,1,0,0,1
+2025-08-04,13575,222,Banashankari,Green,Monday,0,0,Weekday,3609,3466,52.1,0,0,1,0,0,1
+2025-08-04,10602,223,JP Nagar,Green,Monday,0,0,Weekday,3929,2235,58.1,0,0,1,0,0,1
+2025-08-04,10454,224,Puttenahalli,Green,Monday,0,0,Weekday,4548,1760,60.3,0,0,1,0,0,1
+2025-08-04,11877,225,Konanakunte Cross,Green,Monday,0,0,Weekday,4172,1894,51.1,0,0,1,0,0,1
+2025-08-04,5346,226,Doddakallasandra,Green,Monday,0,0,Weekday,2305,815,58.4,0,0,1,0,0,1
+2025-08-04,5424,227,Vajarahalli,Green,Monday,0,0,Weekday,2007,784,51.5,0,0,1,0,0,1
+2025-08-04,3193,228,Thalghattapura,Green,Monday,0,0,Weekday,1344,425,55.4,0,0,1,0,0,1
+2025-08-04,7054,229,Silk Institute,Green,Monday,0,0,Weekday,2460,1252,52.6,0,0,1,0,0,1
+2025-08-04,1386,230,Manjunatha Nagar,Green,Monday,0,0,Weekday,575,182,54.6,0,0,1,0,0,1
+2025-08-04,4329,231,Chikkabidarakallu,Green,Monday,0,0,Weekday,1987,468,56.7,0,0,1,0,0,1
+2025-08-04,7597,232,Madavara,Green,Monday,0,0,Weekday,2925,1068,52.6,0,0,1,0,0,1
+2025-08-05,15184,11,Baiyappanahalli,Purple,Tuesday,0,0,Weekday,7028,2952,65.7,0,1,0,1,0,1
+2025-08-05,10861,12,SV Road,Purple,Tuesday,0,0,Weekday,2361,3898,57.6,0,1,0,1,0,1
+2025-08-05,24456,13,Indiranagar,Purple,Tuesday,0,0,Weekday,5056,9385,59.0,0,1,0,1,0,1
+2025-08-05,10552,14,Halasuru,Purple,Tuesday,0,0,Weekday,4010,2123,58.1,0,1,0,1,0,1
+2025-08-05,15107,15,Trinity,Purple,Tuesday,0,0,Weekday,974,8996,66.0,0,1,0,1,0,1
+2025-08-05,21283,16,MG Road,Purple,Tuesday,0,0,Weekday,1215,9650,51.1,0,1,0,1,0,1
+2025-08-05,15751,17,Cubbon Park,Purple,Tuesday,0,0,Weekday,1485,8052,60.5,0,1,0,1,0,1
+2025-08-05,12681,18,Vidhana Soudha,Purple,Tuesday,0,0,Weekday,918,6449,58.1,0,1,0,1,0,1
+2025-08-05,14532,19,Sir.M. Visveshwaraya,Purple,Tuesday,0,0,Weekday,1004,5848,47.2,0,1,0,1,0,1
+2025-08-05,27697,110,Kempegowda,Purple,Tuesday,0,0,Weekday,5888,6099,43.3,0,1,0,1,0,1
+2025-08-05,12710,111,Bangalore City Station,Purple,Tuesday,0,0,Weekday,4419,1823,49.1,0,1,0,1,0,1
+2025-08-05,7841,112,Magadi Road,Purple,Tuesday,0,0,Weekday,3724,946,59.6,0,1,0,1,0,1
+2025-08-05,10971,113,Hosahalli,Purple,Tuesday,0,0,Weekday,5594,1254,62.4,0,1,0,1,0,1
+2025-08-05,12629,114,Vijayanagar,Purple,Tuesday,0,0,Weekday,6452,1348,61.8,0,1,0,1,0,1
+2025-08-05,9500,115,Attiguppe,Purple,Tuesday,0,0,Weekday,4935,970,62.2,0,1,0,1,0,1
+2025-08-05,4681,116,Deepanjali Nagar,Purple,Tuesday,0,0,Weekday,2038,568,55.7,0,1,0,1,0,1
+2025-08-05,7584,117,Mysuru Road,Purple,Tuesday,0,0,Weekday,3877,851,62.3,0,1,0,1,0,1
+2025-08-05,2270,118,Nayandahalli,Purple,Tuesday,0,0,Weekday,788,457,54.8,0,1,0,1,0,1
+2025-08-05,6389,119,Rajarajeshwari Nagar,Purple,Tuesday,0,0,Weekday,2716,940,57.2,0,1,0,1,0,1
+2025-08-05,4468,120,Jnanabharathi,Purple,Tuesday,0,0,Weekday,2214,480,60.3,0,1,0,1,0,1
+2025-08-05,7207,121,Pattangere,Purple,Tuesday,0,0,Weekday,1823,1695,48.8,0,1,0,1,0,1
+2025-08-05,6147,122,Kengeri Bus Terminal,Purple,Tuesday,0,0,Weekday,2379,839,52.4,0,1,0,1,0,1
+2025-08-05,4651,123,Kengeri,Purple,Tuesday,0,0,Weekday,2040,715,59.2,0,1,0,1,0,1
+2025-08-05,5601,124,Challaghatta,Purple,Tuesday,0,0,Weekday,1713,1238,52.7,0,1,0,1,0,1
+2025-08-05,25681,125,Benniganahalli,Purple,Tuesday,0,0,Weekday,10139,4839,58.3,0,1,0,1,0,1
+2025-08-05,20092,126,Krishnarajapura,Purple,Tuesday,0,0,Weekday,7056,4055,55.3,0,1,0,1,0,1
+2025-08-05,8753,127,Singayyanapalya,Purple,Tuesday,0,0,Weekday,2344,2549,55.9,0,1,0,1,0,1
+2025-08-05,8926,128,Garudacharpalya,Purple,Tuesday,0,0,Weekday,1464,3917,60.3,0,1,0,1,0,1
+2025-08-05,7392,129,Hoodi,Purple,Tuesday,0,0,Weekday,2294,2179,60.5,0,1,0,1,0,1
+2025-08-05,10619,130,Seetharampalya,Purple,Tuesday,0,0,Weekday,1641,4516,58.0,0,1,0,1,0,1
+2025-08-05,9675,131,Kundalahalli,Purple,Tuesday,0,0,Weekday,906,4278,53.6,0,1,0,1,0,1
+2025-08-05,10217,132,Nallur Halli,Purple,Tuesday,0,0,Weekday,1077,4538,55.0,0,1,0,1,0,1
+2025-08-05,12446,133,Sri Sathya Sai Hospital,Purple,Tuesday,0,0,Weekday,449,6324,54.4,0,1,0,1,0,1
+2025-08-05,14721,134,Pattandur Agrahara,Purple,Tuesday,0,0,Weekday,781,6795,51.5,0,1,0,1,0,1
+2025-08-05,13050,135,Kadugodi Tree Park,Purple,Tuesday,0,0,Weekday,6498,1584,61.9,0,1,0,1,0,1
+2025-08-05,2773,136,Hopefarm Channasandra,Purple,Tuesday,0,0,Weekday,1530,411,70.0,0,1,0,1,0,1
+2025-08-05,9492,137,Whitefield (Kadugodi),Purple,Tuesday,0,0,Weekday,4645,1058,60.1,0,1,0,1,0,1
+2025-08-05,9272,21,Nagasandra,Green,Tuesday,0,0,Weekday,4074,1437,59.4,0,0,1,0,0,1
+2025-08-05,10786,22,Dasarahalli,Green,Tuesday,0,0,Weekday,4740,1352,56.5,0,0,1,0,0,1
+2025-08-05,7042,23,Jalahalli,Green,Tuesday,0,0,Weekday,2305,1595,55.4,0,0,1,0,0,1
+2025-08-05,2546,24,Peenya Industry,Green,Tuesday,0,0,Weekday,853,802,65.0,0,0,1,0,0,1
+2025-08-05,4226,25,Peenya,Green,Tuesday,0,0,Weekday,1702,1124,66.9,0,0,1,0,0,1
+2025-08-05,6830,26,Yeshwanthpur Industry,Green,Tuesday,0,0,Weekday,1744,2202,57.8,0,0,1,0,0,1
+2025-08-05,13124,27,Yeshwanthpur,Green,Tuesday,0,0,Weekday,3706,2102,44.3,0,0,1,0,0,1
+2025-08-05,10400,28,Sandal Soap Factory,Green,Tuesday,0,0,Weekday,1678,3844,53.1,0,0,1,0,0,1
+2025-08-05,9042,29,Mahalakshmi,Green,Tuesday,0,0,Weekday,3308,1829,56.8,0,0,1,0,0,1
+2025-08-05,11441,210,Rajajinagar,Green,Tuesday,0,0,Weekday,4018,2304,55.3,0,0,1,0,0,1
+2025-08-05,5624,211,Kuvempu Road,Green,Tuesday,0,0,Weekday,2510,811,59.1,0,0,1,0,0,1
+2025-08-05,6234,212,Srirampura,Green,Tuesday,0,0,Weekday,2561,1089,58.5,0,0,1,0,0,1
+2025-08-05,15818,213,Mantri Square Sampige Road,Green,Tuesday,0,0,Weekday,2991,4871,49.7,0,0,1,0,0,1
+2025-08-05,14951,215,Chickpete,Green,Tuesday,0,0,Weekday,1023,4572,37.4,0,0,1,0,0,1
+2025-08-05,9484,216,KR Market,Green,Tuesday,0,0,Weekday,1346,2587,41.5,0,0,1,0,0,1
+2025-08-05,12284,217,National College,Green,Tuesday,0,0,Weekday,2869,2950,47.4,0,0,1,0,0,1
+2025-08-05,6139,218,Lalbagh,Green,Tuesday,0,0,Weekday,849,2578,55.8,0,0,1,0,0,1
+2025-08-05,8911,219,South End Circle,Green,Tuesday,0,0,Weekday,1161,3298,50.0,0,0,1,0,0,1
+2025-08-05,13551,220,Jayanagar,Green,Tuesday,0,0,Weekday,2397,4409,50.2,0,0,1,0,0,1
+2025-08-05,8634,221,RV Road,Green,Tuesday,0,0,Weekday,2085,2700,55.4,0,0,1,0,0,1
+2025-08-05,12731,222,Banashankari,Green,Tuesday,0,0,Weekday,3423,3304,52.8,0,0,1,0,0,1
+2025-08-05,10479,223,JP Nagar,Green,Tuesday,0,0,Weekday,4016,2304,60.3,0,0,1,0,0,1
+2025-08-05,10350,224,Puttenahalli,Green,Tuesday,0,0,Weekday,4639,1639,60.7,0,0,1,0,0,1
+2025-08-05,11562,225,Konanakunte Cross,Green,Tuesday,0,0,Weekday,4106,1928,52.2,0,0,1,0,0,1
+2025-08-05,5297,226,Doddakallasandra,Green,Tuesday,0,0,Weekday,2370,767,59.2,0,0,1,0,0,1
+2025-08-05,5531,227,Vajarahalli,Green,Tuesday,0,0,Weekday,2207,796,54.3,0,0,1,0,0,1
+2025-08-05,3043,228,Thalghattapura,Green,Tuesday,0,0,Weekday,1325,426,57.5,0,0,1,0,0,1
+2025-08-05,6286,229,Silk Institute,Green,Tuesday,0,0,Weekday,2174,1285,55.0,0,0,1,0,0,1
+2025-08-05,1170,230,Manjunatha Nagar,Green,Tuesday,0,0,Weekday,487,161,55.4,0,0,1,0,0,1
+2025-08-05,4126,231,Chikkabidarakallu,Green,Tuesday,0,0,Weekday,2035,430,59.7,0,0,1,0,0,1
+2025-08-05,6480,232,Madavara,Green,Tuesday,0,0,Weekday,2595,1060,56.4,0,0,1,0,0,1
+2025-08-06,15434,11,Baiyappanahalli,Purple,Wednesday,0,0,Weekday,6961,2990,64.5,0,1,0,1,0,1
+2025-08-06,11164,12,SV Road,Purple,Wednesday,0,0,Weekday,2334,4028,57.0,0,1,0,1,0,1
+2025-08-06,25514,13,Indiranagar,Purple,Wednesday,0,0,Weekday,5179,9507,57.6,0,1,0,1,0,1
+2025-08-06,10484,14,Halasuru,Purple,Wednesday,0,0,Weekday,4015,2105,58.4,0,1,0,1,0,1
+2025-08-06,15678,15,Trinity,Purple,Wednesday,0,0,Weekday,1095,9124,65.2,0,1,0,1,0,1
+2025-08-06,22757,16,MG Road,Purple,Wednesday,0,0,Weekday,1248,9972,49.3,0,1,0,1,0,1
+2025-08-06,16195,17,Cubbon Park,Purple,Wednesday,0,0,Weekday,1527,8234,60.3,0,1,0,1,0,1
+2025-08-06,13454,18,Vidhana Soudha,Purple,Wednesday,0,0,Weekday,951,6941,58.7,0,1,0,1,0,1
+2025-08-06,14953,19,Sir.M. Visveshwaraya,Purple,Wednesday,0,0,Weekday,1043,6211,48.5,0,1,0,1,0,1
+2025-08-06,29861,110,Kempegowda,Purple,Wednesday,0,0,Weekday,5869,6917,42.8,0,1,0,1,0,1
+2025-08-06,11787,111,Bangalore City Station,Purple,Wednesday,0,0,Weekday,4220,1759,50.7,0,1,0,1,0,1
+2025-08-06,8164,112,Magadi Road,Purple,Wednesday,0,0,Weekday,3872,1017,59.9,0,1,0,1,0,1
+2025-08-06,11756,113,Hosahalli,Purple,Wednesday,0,0,Weekday,5900,1449,62.5,0,1,0,1,0,1
+2025-08-06,13362,114,Vijayanagar,Purple,Wednesday,0,0,Weekday,6551,1459,59.9,0,1,0,1,0,1
+2025-08-06,9883,115,Attiguppe,Purple,Wednesday,0,0,Weekday,5013,982,60.7,0,1,0,1,0,1
+2025-08-06,4686,116,Deepanjali Nagar,Purple,Wednesday,0,0,Weekday,1985,651,56.3,0,1,0,1,0,1
+2025-08-06,7968,117,Mysuru Road,Purple,Wednesday,0,0,Weekday,4047,880,61.8,0,1,0,1,0,1
+2025-08-06,2189,118,Nayandahalli,Purple,Wednesday,0,0,Weekday,708,412,51.2,0,1,0,1,0,1
+2025-08-06,6687,119,Rajarajeshwari Nagar,Purple,Wednesday,0,0,Weekday,2817,873,55.2,0,1,0,1,0,1
+2025-08-06,4960,120,Jnanabharathi,Purple,Wednesday,0,0,Weekday,2371,514,58.2,0,1,0,1,0,1
+2025-08-06,7093,121,Pattangere,Purple,Wednesday,0,0,Weekday,1741,1559,46.5,0,1,0,1,0,1
+2025-08-06,7191,122,Kengeri Bus Terminal,Purple,Wednesday,0,0,Weekday,2565,1060,50.4,0,1,0,1,0,1
+2025-08-06,5713,123,Kengeri,Purple,Wednesday,0,0,Weekday,2451,896,58.6,0,1,0,1,0,1
+2025-08-06,5893,124,Challaghatta,Purple,Wednesday,0,0,Weekday,1644,1330,50.5,0,1,0,1,0,1
+2025-08-06,28252,125,Benniganahalli,Purple,Wednesday,0,0,Weekday,10757,5337,57.0,0,1,0,1,0,1
+2025-08-06,21190,126,Krishnarajapura,Purple,Wednesday,0,0,Weekday,7017,4882,56.2,0,1,0,1,0,1
+2025-08-06,8994,127,Singayyanapalya,Purple,Wednesday,0,0,Weekday,2365,2601,55.2,0,1,0,1,0,1
+2025-08-06,9423,128,Garudacharpalya,Purple,Wednesday,0,0,Weekday,1547,4043,59.3,0,1,0,1,0,1
+2025-08-06,7918,129,Hoodi,Purple,Wednesday,0,0,Weekday,2430,2252,59.1,0,1,0,1,0,1
+2025-08-06,11358,130,Seetharampalya,Purple,Wednesday,0,0,Weekday,1630,4675,55.5,0,1,0,1,0,1
+2025-08-06,10842,131,Kundalahalli,Purple,Wednesday,0,0,Weekday,985,4793,53.3,0,1,0,1,0,1
+2025-08-06,11218,132,Nallur Halli,Purple,Wednesday,0,0,Weekday,1151,4834,53.4,0,1,0,1,0,1
+2025-08-06,13098,133,Sri Sathya Sai Hospital,Purple,Wednesday,0,0,Weekday,529,6424,53.1,0,1,0,1,0,1
+2025-08-06,15776,134,Pattandur Agrahara,Purple,Wednesday,0,0,Weekday,816,7350,51.8,0,1,0,1,0,1
+2025-08-06,14012,135,Kadugodi Tree Park,Purple,Wednesday,0,0,Weekday,6627,1762,59.9,0,1,0,1,0,1
+2025-08-06,3037,136,Hopefarm Channasandra,Purple,Wednesday,0,0,Weekday,1595,496,68.9,0,1,0,1,0,1
+2025-08-06,9541,137,Whitefield (Kadugodi),Purple,Wednesday,0,0,Weekday,4641,1077,59.9,0,1,0,1,0,1
+2025-08-06,10905,21,Nagasandra,Green,Wednesday,0,0,Weekday,4548,1867,58.8,0,0,1,0,0,1
+2025-08-06,12021,22,Dasarahalli,Green,Wednesday,0,0,Weekday,4974,1617,54.8,0,0,1,0,0,1
+2025-08-06,7889,23,Jalahalli,Green,Wednesday,0,0,Weekday,2570,1862,56.2,0,0,1,0,0,1
+2025-08-06,2622,24,Peenya Industry,Green,Wednesday,0,0,Weekday,824,819,62.7,0,0,1,0,0,1
+2025-08-06,4311,25,Peenya,Green,Wednesday,0,0,Weekday,1716,1120,65.8,0,0,1,0,0,1
+2025-08-06,7041,26,Yeshwanthpur Industry,Green,Wednesday,0,0,Weekday,1563,2222,53.8,0,0,1,0,0,1
+2025-08-06,11423,27,Yeshwanthpur,Green,Wednesday,0,0,Weekday,2752,2055,42.1,0,0,1,0,0,1
+2025-08-06,10831,28,Sandal Soap Factory,Green,Wednesday,0,0,Weekday,1660,4044,52.7,0,0,1,0,0,1
+2025-08-06,9199,29,Mahalakshmi,Green,Wednesday,0,0,Weekday,3298,1748,54.9,0,0,1,0,0,1
+2025-08-06,11880,210,Rajajinagar,Green,Wednesday,0,0,Weekday,4060,2532,55.5,0,0,1,0,0,1
+2025-08-06,6100,211,Kuvempu Road,Green,Wednesday,0,0,Weekday,2628,866,57.3,0,0,1,0,0,1
+2025-08-06,6572,212,Srirampura,Green,Wednesday,0,0,Weekday,2545,1215,57.2,0,0,1,0,0,1
+2025-08-06,17013,213,Mantri Square Sampige Road,Green,Wednesday,0,0,Weekday,3029,5290,48.9,0,0,1,0,0,1
+2025-08-06,18945,215,Chickpete,Green,Wednesday,0,0,Weekday,1303,5757,37.3,0,0,1,0,0,1
+2025-08-06,12893,216,KR Market,Green,Wednesday,0,0,Weekday,1694,3732,42.1,0,0,1,0,0,1
+2025-08-06,12984,217,National College,Green,Wednesday,0,0,Weekday,2979,3186,47.5,0,0,1,0,0,1
+2025-08-06,6378,218,Lalbagh,Green,Wednesday,0,0,Weekday,837,2724,55.8,0,0,1,0,0,1
+2025-08-06,9016,219,South End Circle,Green,Wednesday,0,0,Weekday,1209,3198,48.9,0,0,1,0,0,1
+2025-08-06,14802,220,Jayanagar,Green,Wednesday,0,0,Weekday,2469,4715,48.5,0,0,1,0,0,1
+2025-08-06,9203,221,RV Road,Green,Wednesday,0,0,Weekday,2096,2778,53.0,0,0,1,0,0,1
+2025-08-06,14140,222,Banashankari,Green,Wednesday,0,0,Weekday,3696,3810,53.1,0,0,1,0,0,1
+2025-08-06,11455,223,JP Nagar,Green,Wednesday,0,0,Weekday,4152,2613,59.1,0,0,1,0,0,1
+2025-08-06,10888,224,Puttenahalli,Green,Wednesday,0,0,Weekday,4813,1678,59.6,0,0,1,0,0,1
+2025-08-06,12507,225,Konanakunte Cross,Green,Wednesday,0,0,Weekday,4357,2222,52.6,0,0,1,0,0,1
+2025-08-06,5553,226,Doddakallasandra,Green,Wednesday,0,0,Weekday,2394,849,58.4,0,0,1,0,0,1
+2025-08-06,5787,227,Vajarahalli,Green,Wednesday,0,0,Weekday,2108,927,52.4,0,0,1,0,0,1
+2025-08-06,3235,228,Thalghattapura,Green,Wednesday,0,0,Weekday,1391,446,56.8,0,0,1,0,0,1
+2025-08-06,7044,229,Silk Institute,Green,Wednesday,0,0,Weekday,2303,1449,53.3,0,0,1,0,0,1
+2025-08-06,1137,230,Manjunatha Nagar,Green,Wednesday,0,0,Weekday,445,191,55.9,0,0,1,0,0,1
+2025-08-06,4354,231,Chikkabidarakallu,Green,Wednesday,0,0,Weekday,2111,494,59.8,0,0,1,0,0,1
+2025-08-06,6875,232,Madavara,Green,Wednesday,0,0,Weekday,2631,1183,55.5,0,0,1,0,0,1
+2025-08-06,18,31,Ragigudda,Yellow,Wednesday,0,0,Weekday,0,0,0.0,0,2,0,0,1,1
+2025-08-06,2,36,Hongasandra,Yellow,Wednesday,0,0,Weekday,0,0,0.0,1,2,0,0,1,1
+2025-08-07,15266,11,Baiyappanahalli,Purple,Thursday,0,0,Weekday,6689,2954,63.2,0,1,0,1,0,1
+2025-08-07,10594,12,SV Road,Purple,Thursday,0,0,Weekday,2194,3671,55.4,0,1,0,1,0,1
+2025-08-07,25416,13,Indiranagar,Purple,Thursday,0,0,Weekday,5069,9525,57.4,0,1,0,1,0,1
+2025-08-07,10239,14,Halasuru,Purple,Thursday,0,0,Weekday,3740,2099,57.0,0,1,0,1,0,1
+2025-08-07,14983,15,Trinity,Purple,Thursday,0,0,Weekday,1030,8508,63.7,0,1,0,1,0,1
+2025-08-07,21660,16,MG Road,Purple,Thursday,0,0,Weekday,1204,9360,48.8,0,1,0,1,0,1
+2025-08-07,15553,17,Cubbon Park,Purple,Thursday,0,0,Weekday,1450,7727,59.0,0,1,0,1,0,1
+2025-08-07,13108,18,Vidhana Soudha,Purple,Thursday,0,0,Weekday,856,6436,55.6,0,1,0,1,0,1
+2025-08-07,14039,19,Sir.M. Visveshwaraya,Purple,Thursday,0,0,Weekday,952,5377,45.1,0,1,0,1,0,1
+2025-08-07,29512,110,Kempegowda,Purple,Thursday,0,0,Weekday,5782,6656,42.1,0,1,0,1,0,1
+2025-08-07,11102,111,Bangalore City Station,Purple,Thursday,0,0,Weekday,3608,1682,47.6,0,1,0,1,0,1
+2025-08-07,8047,112,Magadi Road,Purple,Thursday,0,0,Weekday,3815,1092,61.0,0,1,0,1,0,1
+2025-08-07,11027,113,Hosahalli,Purple,Thursday,0,0,Weekday,5308,1449,61.3,0,1,0,1,0,1
+2025-08-07,12839,114,Vijayanagar,Purple,Thursday,0,0,Weekday,6129,1491,59.4,0,1,0,1,0,1
+2025-08-07,9428,115,Attiguppe,Purple,Thursday,0,0,Weekday,4582,1127,60.6,0,1,0,1,0,1
+2025-08-07,4522,116,Deepanjali Nagar,Purple,Thursday,0,0,Weekday,1899,626,55.8,0,1,0,1,0,1
+2025-08-07,7427,117,Mysuru Road,Purple,Thursday,0,0,Weekday,3628,911,61.1,0,1,0,1,0,1
+2025-08-07,2188,118,Nayandahalli,Purple,Thursday,0,0,Weekday,736,423,53.0,0,1,0,1,0,1
+2025-08-07,6169,119,Rajarajeshwari Nagar,Purple,Thursday,0,0,Weekday,2515,914,55.6,0,1,0,1,0,1
+2025-08-07,4690,120,Jnanabharathi,Purple,Thursday,0,0,Weekday,2019,549,54.8,0,1,0,1,0,1
+2025-08-07,7020,121,Pattangere,Purple,Thursday,0,0,Weekday,1615,1899,50.1,0,1,0,1,0,1
+2025-08-07,7349,122,Kengeri Bus Terminal,Purple,Thursday,0,0,Weekday,2457,1245,50.4,0,1,0,1,0,1
+2025-08-07,5468,123,Kengeri,Purple,Thursday,0,0,Weekday,2136,989,57.2,0,1,0,1,0,1
+2025-08-07,6661,124,Challaghatta,Purple,Thursday,0,0,Weekday,1735,1758,52.4,0,1,0,1,0,1
+2025-08-07,28833,125,Benniganahalli,Purple,Thursday,0,0,Weekday,10377,5871,56.4,0,1,0,1,0,1
+2025-08-07,21124,126,Krishnarajapura,Purple,Thursday,0,0,Weekday,6540,4891,54.1,0,1,0,1,0,1
+2025-08-07,8717,127,Singayyanapalya,Purple,Thursday,0,0,Weekday,2208,2558,54.7,0,1,0,1,0,1
+2025-08-07,9030,128,Garudacharpalya,Purple,Thursday,0,0,Weekday,1487,3833,58.9,0,1,0,1,0,1
+2025-08-07,8029,129,Hoodi,Purple,Thursday,0,0,Weekday,2279,2267,56.6,0,1,0,1,0,1
+2025-08-07,10907,130,Seetharampalya,Purple,Thursday,0,0,Weekday,1523,4445,54.7,0,1,0,1,0,1
+2025-08-07,10191,131,Kundalahalli,Purple,Thursday,0,0,Weekday,938,4292,51.3,0,1,0,1,0,1
+2025-08-07,10295,132,Nallur Halli,Purple,Thursday,0,0,Weekday,1010,4354,52.1,0,1,0,1,0,1
+2025-08-07,12171,133,Sri Sathya Sai Hospital,Purple,Thursday,0,0,Weekday,469,5813,51.6,0,1,0,1,0,1
+2025-08-07,15028,134,Pattandur Agrahara,Purple,Thursday,0,0,Weekday,798,6658,49.6,0,1,0,1,0,1
+2025-08-07,14477,135,Kadugodi Tree Park,Purple,Thursday,0,0,Weekday,6469,2098,59.2,0,1,0,1,0,1
+2025-08-07,3341,136,Hopefarm Channasandra,Purple,Thursday,0,0,Weekday,1648,579,66.7,0,1,0,1,0,1
+2025-08-07,9993,137,Whitefield (Kadugodi),Purple,Thursday,0,0,Weekday,4491,1294,57.9,0,1,0,1,0,1
+2025-08-07,10025,21,Nagasandra,Green,Thursday,0,0,Weekday,3900,1892,57.8,0,0,1,0,0,1
+2025-08-07,12092,22,Dasarahalli,Green,Thursday,0,0,Weekday,4538,2196,55.7,0,0,1,0,0,1
+2025-08-07,7892,23,Jalahalli,Green,Thursday,0,0,Weekday,2287,2083,55.4,0,0,1,0,0,1
+2025-08-07,2523,24,Peenya Industry,Green,Thursday,0,0,Weekday,817,804,64.2,0,0,1,0,0,1
+2025-08-07,4352,25,Peenya,Green,Thursday,0,0,Weekday,1635,1199,65.1,0,0,1,0,0,1
+2025-08-07,7445,26,Yeshwanthpur Industry,Green,Thursday,0,0,Weekday,1690,2291,53.5,0,0,1,0,0,1
+2025-08-07,12745,27,Yeshwanthpur,Green,Thursday,0,0,Weekday,3554,2339,46.2,0,0,1,0,0,1
+2025-08-07,10485,28,Sandal Soap Factory,Green,Thursday,0,0,Weekday,1588,3840,51.8,0,0,1,0,0,1
+2025-08-07,8792,29,Mahalakshmi,Green,Thursday,0,0,Weekday,3124,1794,55.9,0,0,1,0,0,1
+2025-08-07,11436,210,Rajajinagar,Green,Thursday,0,0,Weekday,3693,2541,54.5,0,0,1,0,0,1
+2025-08-07,5719,211,Kuvempu Road,Green,Thursday,0,0,Weekday,2451,915,58.9,0,0,1,0,0,1
+2025-08-07,6190,212,Srirampura,Green,Thursday,0,0,Weekday,2377,1144,56.9,0,0,1,0,0,1
+2025-08-07,15624,213,Mantri Square Sampige Road,Green,Thursday,0,0,Weekday,2950,4747,49.3,0,0,1,0,0,1
+2025-08-07,15485,215,Chickpete,Green,Thursday,0,0,Weekday,1532,4389,38.2,0,0,1,0,0,1
+2025-08-07,12622,216,KR Market,Green,Thursday,0,0,Weekday,2148,3205,42.4,0,0,1,0,0,1
+2025-08-07,12188,217,National College,Green,Thursday,0,0,Weekday,2784,2983,47.3,0,0,1,0,0,1
+2025-08-07,6719,218,Lalbagh,Green,Thursday,0,0,Weekday,863,2836,55.1,0,0,1,0,0,1
+2025-08-07,9151,219,South End Circle,Green,Thursday,0,0,Weekday,1161,3250,48.2,0,0,1,0,0,1
+2025-08-07,14627,220,Jayanagar,Green,Thursday,0,0,Weekday,2340,4663,47.9,0,0,1,0,0,1
+2025-08-07,9317,221,RV Road,Green,Thursday,0,0,Weekday,2013,2943,53.2,0,0,1,0,0,1
+2025-08-07,14649,222,Banashankari,Green,Thursday,0,0,Weekday,3560,4114,52.4,0,0,1,0,0,1
+2025-08-07,11417,223,JP Nagar,Green,Thursday,0,0,Weekday,3909,2685,57.8,0,0,1,0,0,1
+2025-08-07,10269,224,Puttenahalli,Green,Thursday,0,0,Weekday,4339,1770,59.5,0,0,1,0,0,1
+2025-08-07,12178,225,Konanakunte Cross,Green,Thursday,0,0,Weekday,4054,2341,52.5,0,0,1,0,0,1
+2025-08-07,5487,226,Doddakallasandra,Green,Thursday,0,0,Weekday,2313,904,58.6,0,0,1,0,0,1
+2025-08-07,5570,227,Vajarahalli,Green,Thursday,0,0,Weekday,1925,918,51.0,0,0,1,0,0,1
+2025-08-07,2967,228,Thalghattapura,Green,Thursday,0,0,Weekday,1256,426,56.7,0,0,1,0,0,1
+2025-08-07,7271,229,Silk Institute,Green,Thursday,0,0,Weekday,2228,1629,53.0,0,0,1,0,0,1
+2025-08-07,1242,230,Manjunatha Nagar,Green,Thursday,0,0,Weekday,456,221,54.5,0,0,1,0,0,1
+2025-08-07,4183,231,Chikkabidarakallu,Green,Thursday,0,0,Weekday,1833,551,57.0,0,0,1,0,0,1
+2025-08-07,7124,232,Madavara,Green,Thursday,0,0,Weekday,2474,1429,54.8,0,0,1,0,0,1
+2025-08-07,14,312,Infosys Foundation Konappana Agrahara,Yellow,Thursday,0,0,Weekday,0,0,0.0,1,2,0,0,1,1
+2025-08-08,10838,11,Baiyappanahalli,Purple,Friday,0,0,Weekday,4101,2125,57.4,0,1,0,1,0,1
+2025-08-08,7389,12,SV Road,Purple,Friday,0,0,Weekday,1592,2215,51.5,0,1,0,1,0,1
+2025-08-08,19833,13,Indiranagar,Purple,Friday,0,0,Weekday,3580,7126,54.0,0,1,0,1,0,1
+2025-08-08,8517,14,Halasuru,Purple,Friday,0,0,Weekday,2797,1769,53.6,0,1,0,1,0,1
+2025-08-08,11655,15,Trinity,Purple,Friday,0,0,Weekday,723,6396,61.1,0,1,0,1,0,1
+2025-08-08,17818,16,MG Road,Purple,Friday,0,0,Weekday,1011,7401,47.2,0,1,0,1,0,1
+2025-08-08,11596,17,Cubbon Park,Purple,Friday,0,0,Weekday,943,5603,56.5,0,1,0,1,0,1
+2025-08-08,8428,18,Vidhana Soudha,Purple,Friday,0,0,Weekday,501,3610,48.8,0,1,0,1,0,1
+2025-08-08,6688,19,Sir.M. Visveshwaraya,Purple,Friday,0,0,Weekday,551,2472,45.2,0,1,0,1,0,1
+2025-08-08,26954,110,Kempegowda,Purple,Friday,0,0,Weekday,4943,6000,40.6,0,1,0,1,0,1
+2025-08-08,9056,111,Bangalore City Station,Purple,Friday,0,0,Weekday,2667,1515,46.2,0,1,0,1,0,1
+2025-08-08,5974,112,Magadi Road,Purple,Friday,0,0,Weekday,2391,954,56.0,0,1,0,1,0,1
+2025-08-08,7562,113,Hosahalli,Purple,Friday,0,0,Weekday,3122,1032,54.9,0,1,0,1,0,1
+2025-08-08,9362,114,Vijayanagar,Purple,Friday,0,0,Weekday,3809,1336,55.0,0,1,0,1,0,1
+2025-08-08,6797,115,Attiguppe,Purple,Friday,0,0,Weekday,2839,932,55.5,0,1,0,1,0,1
+2025-08-08,3566,116,Deepanjali Nagar,Purple,Friday,0,0,Weekday,1186,565,49.1,0,1,0,1,0,1
+2025-08-08,5150,117,Mysuru Road,Purple,Friday,0,0,Weekday,1969,827,54.3,0,1,0,1,0,1
+2025-08-08,1756,118,Nayandahalli,Purple,Friday,0,0,Weekday,423,420,48.0,1,1,0,1,0,1
+2025-08-08,4810,119,Rajarajeshwari Nagar,Purple,Friday,0,0,Weekday,1437,905,48.7,0,1,0,1,0,1
+2025-08-08,3138,120,Jnanabharathi,Purple,Friday,0,0,Weekday,1135,495,51.9,0,1,0,1,0,1
+2025-08-08,5228,121,Pattangere,Purple,Friday,0,0,Weekday,1053,1132,41.8,0,1,0,1,0,1
+2025-08-08,5282,122,Kengeri Bus Terminal,Purple,Friday,0,0,Weekday,1504,982,47.1,0,1,0,1,0,1
+2025-08-08,4136,123,Kengeri,Purple,Friday,0,0,Weekday,1192,813,48.5,0,1,0,1,0,1
+2025-08-08,5344,124,Challaghatta,Purple,Friday,0,0,Weekday,1102,1370,46.3,0,1,0,1,0,1
+2025-08-08,21758,125,Benniganahalli,Purple,Friday,0,0,Weekday,6701,4892,53.3,0,1,0,1,0,1
+2025-08-08,16878,126,Krishnarajapura,Purple,Friday,0,0,Weekday,4746,3702,50.1,0,1,0,1,0,1
+2025-08-08,7500,127,Singayyanapalya,Purple,Friday,0,0,Weekday,1710,2162,51.6,0,1,0,1,0,1
+2025-08-08,7249,128,Garudacharpalya,Purple,Friday,0,0,Weekday,1143,2780,54.1,0,1,0,1,0,1
+2025-08-08,6901,129,Hoodi,Purple,Friday,0,0,Weekday,1581,1976,51.5,0,1,0,1,0,1
+2025-08-08,8411,130,Seetharampalya,Purple,Friday,0,0,Weekday,1179,3134,51.3,0,1,0,1,0,1
+2025-08-08,7693,131,Kundalahalli,Purple,Friday,0,0,Weekday,758,2946,48.1,0,1,0,1,0,1
+2025-08-08,7417,132,Nallur Halli,Purple,Friday,0,0,Weekday,745,2903,49.2,0,1,0,1,0,1
+2025-08-08,8511,133,Sri Sathya Sai Hospital,Purple,Friday,0,0,Weekday,429,3692,48.4,0,1,0,1,0,1
+2025-08-08,11142,134,Pattandur Agrahara,Purple,Friday,0,0,Weekday,663,4484,46.2,0,1,0,1,0,1
+2025-08-08,12436,135,Kadugodi Tree Park,Purple,Friday,0,0,Weekday,4692,2063,54.3,0,1,0,1,0,1
+2025-08-08,2373,136,Hopefarm Channasandra,Purple,Friday,0,0,Weekday,915,495,59.4,0,1,0,1,0,1
+2025-08-08,7679,137,Whitefield (Kadugodi),Purple,Friday,0,0,Weekday,3020,1096,53.6,0,1,0,1,0,1
+2025-08-08,8398,21,Nagasandra,Green,Friday,0,0,Weekday,2468,1884,51.8,0,0,1,0,0,1
+2025-08-08,9077,22,Dasarahalli,Green,Friday,0,0,Weekday,3058,1562,50.9,0,0,1,0,0,1
+2025-08-08,6607,23,Jalahalli,Green,Friday,0,0,Weekday,1676,1566,49.1,0,0,1,0,0,1
+2025-08-08,1830,24,Peenya Industry,Green,Friday,0,0,Weekday,480,586,58.3,0,0,1,0,0,1
+2025-08-08,3188,25,Peenya,Green,Friday,0,0,Weekday,1021,884,59.8,0,0,1,0,0,1
+2025-08-08,6260,26,Yeshwanthpur Industry,Green,Friday,0,0,Weekday,1220,1847,49.0,0,0,1,0,0,1
+2025-08-08,10143,27,Yeshwanthpur,Green,Friday,0,0,Weekday,2140,1861,39.4,0,0,1,0,0,1
+2025-08-08,9271,28,Sandal Soap Factory,Green,Friday,0,0,Weekday,1079,3199,46.1,0,0,1,0,0,1
+2025-08-08,7565,29,Mahalakshmi,Green,Friday,0,0,Weekday,1995,1757,49.6,0,0,1,0,0,1
+2025-08-08,8408,210,Rajajinagar,Green,Friday,0,0,Weekday,2384,1940,51.4,0,0,1,0,0,1
+2025-08-08,4531,211,Kuvempu Road,Green,Friday,0,0,Weekday,1628,795,53.5,0,0,1,0,0,1
+2025-08-08,4738,212,Srirampura,Green,Friday,0,0,Weekday,1637,829,52.0,0,0,1,0,0,1
+2025-08-08,12323,213,Mantri Square Sampige Road,Green,Friday,0,0,Weekday,2146,3891,49.0,1,0,1,0,0,1
+2025-08-08,8988,215,Chickpete,Green,Friday,0,0,Weekday,672,2859,39.3,0,0,1,0,0,1
+2025-08-08,7583,216,KR Market,Green,Friday,0,0,Weekday,1138,2054,42.1,0,0,1,0,0,1
+2025-08-08,7736,217,National College,Green,Friday,0,0,Weekday,1725,1974,47.8,0,0,1,0,0,1
+2025-08-08,6623,218,Lalbagh,Green,Friday,0,0,Weekday,640,2611,49.1,0,0,1,0,0,1
+2025-08-08,6216,219,South End Circle,Green,Friday,0,0,Weekday,788,2247,48.8,0,0,1,0,0,1
+2025-08-08,10500,220,Jayanagar,Green,Friday,0,0,Weekday,1485,3528,47.7,0,0,1,0,0,1
+2025-08-08,6482,221,RV Road,Green,Friday,0,0,Weekday,1298,2178,53.6,0,0,1,0,0,1
+2025-08-08,13427,222,Banashankari,Green,Friday,0,0,Weekday,2927,3663,49.1,0,0,1,0,0,1
+2025-08-08,8960,223,JP Nagar,Green,Friday,0,0,Weekday,2520,2230,53.0,0,0,1,0,0,1
+2025-08-08,7937,224,Puttenahalli,Green,Friday,0,0,Weekday,2699,1673,55.1,0,0,1,0,0,1
+2025-08-08,10271,225,Konanakunte Cross,Green,Friday,0,0,Weekday,2461,2400,47.3,0,0,1,0,0,1
+2025-08-08,4215,226,Doddakallasandra,Green,Friday,0,0,Weekday,1460,800,53.6,0,0,1,0,0,1
+2025-08-08,4067,227,Vajarahalli,Green,Friday,0,0,Weekday,1285,830,52.0,0,0,1,0,0,1
+2025-08-08,2172,228,Thalghattapura,Green,Friday,0,0,Weekday,730,394,51.7,0,0,1,0,0,1
+2025-08-08,5287,229,Silk Institute,Green,Friday,0,0,Weekday,1430,1180,49.4,1,0,1,0,0,1
+2025-08-08,989,230,Manjunatha Nagar,Green,Friday,0,0,Weekday,293,183,48.1,0,0,1,0,0,1
+2025-08-08,3442,231,Chikkabidarakallu,Green,Friday,0,0,Weekday,1264,554,52.8,0,0,1,0,0,1
+2025-08-08,5449,232,Madavara,Green,Friday,0,0,Weekday,1542,1097,48.4,1,0,1,0,0,1
+2025-08-08,34,31,Ragigudda,Yellow,Friday,0,0,Weekday,3,22,73.5,0,2,0,0,1,1
+2025-08-08,1,37,Kudlu Gate,Yellow,Friday,0,0,Weekday,0,0,0.0,1,2,0,0,1,1
+2025-08-09,10724,11,Baiyappanahalli,Purple,Saturday,1,0,Weekend,2647,1763,41.1,0,1,0,1,0,2
+2025-08-09,6222,12,SV Road,Purple,Saturday,1,0,Weekend,1163,1299,39.6,0,1,0,1,0,2
+2025-08-09,18446,13,Indiranagar,Purple,Saturday,1,0,Weekend,2195,5204,40.1,0,1,0,1,0,2
+2025-08-09,7734,14,Halasuru,Purple,Saturday,1,0,Weekend,1792,1400,41.3,0,1,0,1,0,2
+2025-08-09,5750,15,Trinity,Purple,Saturday,1,0,Weekend,467,1878,40.8,0,1,0,1,0,2
+2025-08-09,19754,16,MG Road,Purple,Saturday,1,0,Weekend,828,6759,38.4,0,1,0,1,0,2
+2025-08-09,9778,17,Cubbon Park,Purple,Saturday,1,0,Weekend,785,3317,42.0,0,1,0,1,0,2
+2025-08-09,5116,18,Vidhana Soudha,Purple,Saturday,1,0,Weekend,433,1652,40.8,0,1,0,1,0,2
+2025-08-09,4910,19,Sir.M. Visveshwaraya,Purple,Saturday,1,0,Weekend,391,1549,39.5,0,1,0,1,0,2
+2025-08-09,32387,110,Kempegowda,Purple,Saturday,1,0,Weekend,5155,6805,36.9,0,1,0,1,0,2
+2025-08-09,10296,111,Bangalore City Station,Purple,Saturday,1,0,Weekend,2188,2016,40.8,0,1,0,1,0,2
+2025-08-09,6473,112,Magadi Road,Purple,Saturday,1,0,Weekend,1874,1054,45.2,0,1,0,1,0,2
+2025-08-09,7045,113,Hosahalli,Purple,Saturday,1,0,Weekend,1742,1329,43.6,0,1,0,1,0,2
+2025-08-09,8922,114,Vijayanagar,Purple,Saturday,1,0,Weekend,2003,1659,41.0,0,1,0,1,0,2
+2025-08-09,6494,115,Attiguppe,Purple,Saturday,1,0,Weekend,1273,1201,38.1,0,1,0,1,0,2
+2025-08-09,3964,116,Deepanjali Nagar,Purple,Saturday,1,0,Weekend,865,702,39.5,0,1,0,1,0,2
+2025-08-09,3967,117,Mysuru Road,Purple,Saturday,1,0,Weekend,895,770,42.0,0,1,0,1,0,2
+2025-08-09,2280,118,Nayandahalli,Purple,Saturday,1,0,Weekend,352,667,44.7,0,1,0,1,0,2
+2025-08-09,4863,119,Rajarajeshwari Nagar,Purple,Saturday,1,0,Weekend,768,1137,39.2,0,1,0,1,0,2
+2025-08-09,3081,120,Jnanabharathi,Purple,Saturday,1,0,Weekend,659,533,38.7,0,1,0,1,0,2
+2025-08-09,3915,121,Pattangere,Purple,Saturday,1,0,Weekend,725,751,37.7,0,1,0,1,0,2
+2025-08-09,6322,122,Kengeri Bus Terminal,Purple,Saturday,1,0,Weekend,1189,1318,39.7,0,1,0,1,0,2
+2025-08-09,4416,123,Kengeri,Purple,Saturday,1,0,Weekend,795,1056,41.9,0,1,0,1,0,2
+2025-08-09,6519,124,Challaghatta,Purple,Saturday,1,0,Weekend,905,1655,39.3,0,1,0,1,0,2
+2025-08-09,23890,125,Benniganahalli,Purple,Saturday,1,0,Weekend,4995,4729,40.7,0,1,0,1,0,2
+2025-08-09,15760,126,Krishnarajapura,Purple,Saturday,1,0,Weekend,3178,2761,37.7,0,1,0,1,0,2
+2025-08-09,9231,127,Singayyanapalya,Purple,Saturday,1,0,Weekend,1093,2355,37.4,0,1,0,1,0,2
+2025-08-09,5470,128,Garudacharpalya,Purple,Saturday,1,0,Weekend,945,1423,43.3,0,1,0,1,0,2
+2025-08-09,6718,129,Hoodi,Purple,Saturday,1,0,Weekend,1026,1686,40.4,0,1,0,1,0,2
+2025-08-09,6121,130,Seetharampalya,Purple,Saturday,1,0,Weekend,834,1501,38.1,0,1,0,1,0,2
+2025-08-09,5504,131,Kundalahalli,Purple,Saturday,1,0,Weekend,680,1420,38.2,0,1,0,1,0,2
+2025-08-09,5948,132,Nallur Halli,Purple,Saturday,1,0,Weekend,639,1625,38.1,0,1,0,1,0,2
+2025-08-09,2394,133,Sri Sathya Sai Hospital,Purple,Saturday,1,0,Weekend,270,637,37.9,0,1,0,1,0,2
+2025-08-09,4121,134,Pattandur Agrahara,Purple,Saturday,1,0,Weekend,437,1136,38.2,0,1,0,1,0,2
+2025-08-09,10255,135,Kadugodi Tree Park,Purple,Saturday,1,0,Weekend,1884,1997,37.8,0,1,0,1,0,2
+2025-08-09,2345,136,Hopefarm Channasandra,Purple,Saturday,1,0,Weekend,409,533,40.2,0,1,0,1,0,2
+2025-08-09,7626,137,Whitefield (Kadugodi),Purple,Saturday,1,0,Weekend,1791,1420,42.1,0,1,0,1,0,2
+2025-08-09,11033,21,Nagasandra,Green,Saturday,1,0,Weekend,1873,2833,42.7,0,0,1,0,0,2
+2025-08-09,11132,22,Dasarahalli,Green,Saturday,1,0,Weekend,2678,2309,44.8,0,0,1,0,0,2
+2025-08-09,7944,23,Jalahalli,Green,Saturday,1,0,Weekend,1539,1856,42.7,0,0,1,0,0,2
+2025-08-09,1727,24,Peenya Industry,Green,Saturday,1,0,Weekend,323,494,47.3,0,0,1,0,0,2
+2025-08-09,3227,25,Peenya,Green,Saturday,1,0,Weekend,569,768,41.4,0,0,1,0,0,2
+2025-08-09,6928,26,Yeshwanthpur Industry,Green,Saturday,1,0,Weekend,1149,1916,44.2,0,0,1,0,0,2
+2025-08-09,13303,27,Yeshwanthpur,Green,Saturday,1,0,Weekend,2909,2604,41.4,0,0,1,0,0,2
+2025-08-09,12079,28,Sandal Soap Factory,Green,Saturday,1,0,Weekend,984,3582,37.8,0,0,1,0,0,2
+2025-08-09,10726,29,Mahalakshmi,Green,Saturday,1,0,Weekend,1650,2781,41.3,0,0,1,0,0,2
+2025-08-09,9619,210,Rajajinagar,Green,Saturday,1,0,Weekend,1906,2072,41.4,0,0,1,0,0,2
+2025-08-09,4746,211,Kuvempu Road,Green,Saturday,1,0,Weekend,1224,881,44.4,0,0,1,0,0,2
+2025-08-09,5206,212,Srirampura,Green,Saturday,1,0,Weekend,1250,1039,44.0,0,0,1,0,0,2
+2025-08-09,16580,213,Mantri Square Sampige Road,Green,Saturday,1,0,Weekend,1653,4994,40.1,0,0,1,0,0,2
+2025-08-09,15366,215,Chickpete,Green,Saturday,1,0,Weekend,722,5793,42.4,0,0,1,0,0,2
+2025-08-09,7797,216,KR Market,Green,Saturday,1,0,Weekend,1019,1976,38.4,0,0,1,0,0,2
+2025-08-09,9841,217,National College,Green,Saturday,1,0,Weekend,1442,2407,39.1,0,0,1,0,0,2
+2025-08-09,10322,218,Lalbagh,Green,Saturday,1,0,Weekend,641,3892,43.9,0,0,1,0,0,2
+2025-08-09,6470,219,South End Circle,Green,Saturday,1,0,Weekend,660,1780,37.7,0,0,1,0,0,2
+2025-08-09,13380,220,Jayanagar,Green,Saturday,1,0,Weekend,1274,3876,38.5,0,0,1,0,0,2
+2025-08-09,7100,221,RV Road,Green,Saturday,1,0,Weekend,946,1788,38.5,0,0,1,0,0,2
+2025-08-09,13561,222,Banashankari,Green,Saturday,1,0,Weekend,2352,2996,39.4,0,0,1,0,0,2
+2025-08-09,9464,223,JP Nagar,Green,Saturday,1,0,Weekend,1890,2008,41.2,0,0,1,0,0,2
+2025-08-09,8315,224,Puttenahalli,Green,Saturday,1,0,Weekend,1855,1758,43.5,0,0,1,0,0,2
+2025-08-09,14615,225,Konanakunte Cross,Green,Saturday,1,0,Weekend,2108,3630,39.3,0,0,1,0,0,2
+2025-08-09,4382,226,Doddakallasandra,Green,Saturday,1,0,Weekend,750,1081,41.8,0,0,1,0,0,2
+2025-08-09,4941,227,Vajarahalli,Green,Saturday,1,0,Weekend,903,1107,40.7,0,0,1,0,0,2
+2025-08-09,2576,228,Thalghattapura,Green,Saturday,1,0,Weekend,574,603,45.7,0,0,1,0,0,2
+2025-08-09,6819,229,Silk Institute,Green,Saturday,1,0,Weekend,1254,1780,44.5,0,0,1,0,0,2
+2025-08-09,1297,230,Manjunatha Nagar,Green,Saturday,1,0,Weekend,285,363,50.0,0,0,1,0,0,2
+2025-08-09,3867,231,Chikkabidarakallu,Green,Saturday,1,0,Weekend,868,777,42.5,0,0,1,0,0,2
+2025-08-09,6692,232,Madavara,Green,Saturday,1,0,Weekend,1519,1446,44.3,0,0,1,0,0,2
+2025-08-09,95,31,Ragigudda,Yellow,Saturday,1,0,Weekend,17,0,17.9,0,2,0,0,1,2
+2025-08-09,2,32,Jayadeva Hospital,Yellow,Saturday,1,0,Weekend,0,0,0.0,1,2,0,0,1,2
+2025-08-09,2,312,Infosys Foundation Konappana Agrahara,Yellow,Saturday,1,0,Weekend,0,0,0.0,1,2,0,0,1,2
+2025-08-09,11,313,Huskur Road,Yellow,Saturday,1,0,Weekend,0,0,0.0,1,2,0,0,1,2
+2025-08-10,8472,11,Baiyappanahalli,Purple,Sunday,1,0,Weekend,1772,1921,43.6,0,1,0,1,0,2
+2025-08-10,4789,12,SV Road,Purple,Sunday,1,0,Weekend,836,910,36.5,0,1,0,1,0,2
+2025-08-10,13433,13,Indiranagar,Purple,Sunday,1,0,Weekend,1517,3423,36.8,0,1,0,1,0,2
+2025-08-10,5232,14,Halasuru,Purple,Sunday,1,0,Weekend,901,1109,38.4,0,1,0,1,0,2
+2025-08-10,3694,15,Trinity,Purple,Sunday,1,0,Weekend,337,995,36.1,0,1,0,1,0,2
+2025-08-10,16154,16,MG Road,Purple,Sunday,1,0,Weekend,572,5209,35.8,1,1,0,1,0,2
+2025-08-10,7311,17,Cubbon Park,Purple,Sunday,1,0,Weekend,549,1945,34.1,0,1,0,1,0,2
+2025-08-10,4598,18,Vidhana Soudha,Purple,Sunday,1,0,Weekend,432,1351,38.8,0,1,0,1,0,2
+2025-08-10,3090,19,Sir.M. Visveshwaraya,Purple,Sunday,1,0,Weekend,311,795,35.8,0,1,0,1,0,2
+2025-08-10,40266,110,Kempegowda,Purple,Sunday,1,0,Weekend,5682,8482,35.2,0,1,0,1,0,2
+2025-08-10,12272,111,Bangalore City Station,Purple,Sunday,1,0,Weekend,1130,3322,36.3,0,1,0,1,0,2
+2025-08-10,5238,112,Magadi Road,Purple,Sunday,1,0,Weekend,1285,915,42.0,0,1,0,1,0,2
+2025-08-10,4988,113,Hosahalli,Purple,Sunday,1,0,Weekend,978,950,38.7,0,1,0,1,0,2
+2025-08-10,6976,114,Vijayanagar,Purple,Sunday,1,0,Weekend,1134,1469,37.3,0,1,0,1,0,2
+2025-08-10,4803,115,Attiguppe,Purple,Sunday,1,0,Weekend,966,990,40.7,0,1,0,1,0,2
+2025-08-10,3470,116,Deepanjali Nagar,Purple,Sunday,1,0,Weekend,701,680,39.8,0,1,0,1,0,2
+2025-08-10,3086,117,Mysuru Road,Purple,Sunday,1,0,Weekend,501,668,37.9,0,1,0,1,0,2
+2025-08-10,2278,118,Nayandahalli,Purple,Sunday,1,0,Weekend,284,609,39.2,0,1,0,1,0,2
+2025-08-10,4443,119,Rajarajeshwari Nagar,Purple,Sunday,1,0,Weekend,521,1102,36.5,0,1,0,1,0,2
+2025-08-10,2752,120,Jnanabharathi,Purple,Sunday,1,0,Weekend,515,612,41.0,0,1,0,1,0,2
+2025-08-10,2337,121,Pattangere,Purple,Sunday,1,0,Weekend,372,557,39.8,0,1,0,1,0,2
+2025-08-10,7831,122,Kengeri Bus Terminal,Purple,Sunday,1,0,Weekend,1704,1537,41.4,0,1,0,1,0,2
+2025-08-10,5698,123,Kengeri,Purple,Sunday,1,0,Weekend,668,1633,40.4,0,1,0,1,0,2
+2025-08-10,6383,124,Challaghatta,Purple,Sunday,1,0,Weekend,1066,1734,43.9,0,1,0,1,0,2
+2025-08-10,20406,125,Benniganahalli,Purple,Sunday,1,0,Weekend,3693,4730,41.3,0,1,0,1,0,2
+2025-08-10,12567,126,Krishnarajapura,Purple,Sunday,1,0,Weekend,2215,2376,36.5,0,1,0,1,0,2
+2025-08-10,6673,127,Singayyanapalya,Purple,Sunday,1,0,Weekend,785,2031,42.2,0,1,0,1,0,2
+2025-08-10,3878,128,Garudacharpalya,Purple,Sunday,1,0,Weekend,628,930,40.2,0,1,0,1,0,2
+2025-08-10,5289,129,Hoodi,Purple,Sunday,1,0,Weekend,761,1340,39.7,0,1,0,1,0,2
+2025-08-10,4203,130,Seetharampalya,Purple,Sunday,1,0,Weekend,662,1034,40.4,0,1,0,1,0,2
+2025-08-10,3496,131,Kundalahalli,Purple,Sunday,1,0,Weekend,491,871,39.0,0,1,0,1,0,2
+2025-08-10,3520,132,Nallur Halli,Purple,Sunday,1,0,Weekend,456,979,40.8,0,1,0,1,0,2
+2025-08-10,1327,133,Sri Sathya Sai Hospital,Purple,Sunday,1,0,Weekend,211,318,39.9,0,1,0,1,0,2
+2025-08-10,2577,134,Pattandur Agrahara,Purple,Sunday,1,0,Weekend,311,768,41.9,0,1,0,1,0,2
+2025-08-10,7675,135,Kadugodi Tree Park,Purple,Sunday,1,0,Weekend,1265,1571,37.0,0,1,0,1,0,2
+2025-08-10,1645,136,Hopefarm Channasandra,Purple,Sunday,1,0,Weekend,247,367,37.3,0,1,0,1,0,2
+2025-08-10,6159,137,Whitefield (Kadugodi),Purple,Sunday,1,0,Weekend,1166,1339,40.7,0,1,0,1,0,2
+2025-08-10,9944,21,Nagasandra,Green,Sunday,1,0,Weekend,1198,2628,38.5,0,0,1,0,0,2
+2025-08-10,9639,22,Dasarahalli,Green,Sunday,1,0,Weekend,1741,1844,37.2,0,0,1,0,0,2
+2025-08-10,7549,23,Jalahalli,Green,Sunday,1,0,Weekend,1327,1547,38.1,0,0,1,0,0,2
+2025-08-10,1097,24,Peenya Industry,Green,Sunday,1,0,Weekend,215,210,38.7,0,0,1,0,0,2
+2025-08-10,2369,25,Peenya,Green,Sunday,1,0,Weekend,355,504,36.3,0,0,1,0,0,2
+2025-08-10,6705,26,Yeshwanthpur Industry,Green,Sunday,1,0,Weekend,967,1473,36.4,0,0,1,0,0,2
+2025-08-10,15365,27,Yeshwanthpur,Green,Sunday,1,0,Weekend,1987,2295,27.9,0,0,1,0,0,2
+2025-08-10,11298,28,Sandal Soap Factory,Green,Sunday,1,0,Weekend,768,3504,37.8,0,0,1,0,0,2
+2025-08-10,8985,29,Mahalakshmi,Green,Sunday,1,0,Weekend,990,1997,33.2,0,0,1,0,0,2
+2025-08-10,6992,210,Rajajinagar,Green,Sunday,1,0,Weekend,1210,1460,38.2,0,0,1,0,0,2
+2025-08-10,3548,211,Kuvempu Road,Green,Sunday,1,0,Weekend,665,716,38.9,0,0,1,0,0,2
+2025-08-10,3883,212,Srirampura,Green,Sunday,1,0,Weekend,756,825,40.7,0,0,1,0,0,2
+2025-08-10,16148,213,Mantri Square Sampige Road,Green,Sunday,1,0,Weekend,1340,4692,37.4,0,0,1,0,0,2
+2025-08-10,19490,215,Chickpete,Green,Sunday,1,0,Weekend,1969,4873,35.1,0,0,1,0,0,2
+2025-08-10,6349,216,KR Market,Green,Sunday,1,0,Weekend,824,1429,35.5,0,0,1,0,0,2
+2025-08-10,7452,217,National College,Green,Sunday,1,0,Weekend,1083,1596,36.0,0,0,1,0,0,2
+2025-08-10,7598,218,Lalbagh,Green,Sunday,1,0,Weekend,231,2242,32.5,0,0,1,0,0,2
+2025-08-10,3976,219,South End Circle,Green,Sunday,1,0,Weekend,236,1365,40.3,0,0,1,0,0,2
+2025-08-10,8270,220,Jayanagar,Green,Sunday,1,0,Weekend,477,2581,37.0,1,0,1,0,0,2
+2025-08-10,3763,221,RV Road,Green,Sunday,1,0,Weekend,230,1238,39.0,1,0,1,0,0,2
+2025-08-10,10743,222,Banashankari,Green,Sunday,1,0,Weekend,1689,2370,37.8,0,0,1,0,0,2
+2025-08-10,7105,223,JP Nagar,Green,Sunday,1,0,Weekend,1062,1621,37.8,0,0,1,0,0,2
+2025-08-10,6257,224,Puttenahalli,Green,Sunday,1,0,Weekend,1092,1345,38.9,0,0,1,0,0,2
+2025-08-10,11732,225,Konanakunte Cross,Green,Sunday,1,0,Weekend,1477,2994,38.1,0,0,1,0,0,2
+2025-08-10,3430,226,Doddakallasandra,Green,Sunday,1,0,Weekend,558,737,37.8,0,0,1,0,0,2
+2025-08-10,3732,227,Vajarahalli,Green,Sunday,1,0,Weekend,677,849,40.9,0,0,1,0,0,2
+2025-08-10,2314,228,Thalghattapura,Green,Sunday,1,0,Weekend,416,515,40.2,0,0,1,0,0,2
+2025-08-10,5912,229,Silk Institute,Green,Sunday,1,0,Weekend,1139,1370,42.4,1,0,1,0,0,2
+2025-08-10,1040,230,Manjunatha Nagar,Green,Sunday,1,0,Weekend,199,177,36.2,0,0,1,0,0,2
+2025-08-10,2996,231,Chikkabidarakallu,Green,Sunday,1,0,Weekend,511,609,37.4,0,0,1,0,0,2
+2025-08-10,7487,232,Madavara,Green,Sunday,1,0,Weekend,1218,1590,37.5,0,0,1,0,0,2
+2025-08-10,28,31,Ragigudda,Yellow,Sunday,1,0,Weekend,25,0,89.3,0,2,0,0,1,2
+2025-08-11,15624,11,Baiyappanahalli,Purple,Monday,0,0,Weekday,7167,2889,64.4,0,1,0,1,0,1
+2025-08-11,10344,12,SV Road,Purple,Monday,0,0,Weekday,2413,3445,56.6,0,1,0,1,0,1
+2025-08-11,24653,13,Indiranagar,Purple,Monday,0,0,Weekday,5048,9213,57.8,0,1,0,1,0,1
+2025-08-11,9959,14,Halasuru,Purple,Monday,0,0,Weekday,3675,1992,56.9,0,1,0,1,0,1
+2025-08-11,14877,15,Trinity,Purple,Monday,0,0,Weekday,1004,9057,67.6,0,1,0,1,0,1
+2025-08-11,21402,16,MG Road,Purple,Monday,0,0,Weekday,1199,9377,49.4,0,1,0,1,0,1
+2025-08-11,15462,17,Cubbon Park,Purple,Monday,0,0,Weekday,1426,7764,59.4,0,1,0,1,0,1
+2025-08-11,14563,18,Vidhana Soudha,Purple,Monday,0,0,Weekday,1045,7289,57.2,0,1,0,1,0,1
+2025-08-11,15503,19,Sir.M. Visveshwaraya,Purple,Monday,0,0,Weekday,1083,6082,46.2,0,1,0,1,0,1
+2025-08-11,39695,110,Kempegowda,Purple,Monday,0,0,Weekday,8019,8017,40.4,0,1,0,1,0,1
+2025-08-11,16402,111,Bangalore City Station,Purple,Monday,0,0,Weekday,5443,2114,46.1,1,1,0,1,0,1
+2025-08-11,8487,112,Magadi Road,Purple,Monday,0,0,Weekday,3976,1077,59.5,0,1,0,1,0,1
+2025-08-11,11328,113,Hosahalli,Purple,Monday,0,0,Weekday,5568,1363,61.2,0,1,0,1,0,1
+2025-08-11,12807,114,Vijayanagar,Purple,Monday,0,0,Weekday,6011,1448,58.2,0,1,0,1,0,1
+2025-08-11,9376,115,Attiguppe,Purple,Monday,0,0,Weekday,4744,951,60.7,0,1,0,1,0,1
+2025-08-11,4986,116,Deepanjali Nagar,Purple,Monday,0,0,Weekday,2075,620,54.1,0,1,0,1,0,1
+2025-08-11,7427,117,Mysuru Road,Purple,Monday,0,0,Weekday,3730,806,61.1,0,1,0,1,0,1
+2025-08-11,2359,118,Nayandahalli,Purple,Monday,0,0,Weekday,814,444,53.3,0,1,0,1,0,1
+2025-08-11,6398,119,Rajarajeshwari Nagar,Purple,Monday,0,0,Weekday,2714,908,56.6,0,1,0,1,0,1
+2025-08-11,4935,120,Jnanabharathi,Purple,Monday,0,0,Weekday,2207,509,55.0,0,1,0,1,0,1
+2025-08-11,7062,121,Pattangere,Purple,Monday,0,0,Weekday,1759,1520,46.4,0,1,0,1,0,1
+2025-08-11,8205,122,Kengeri Bus Terminal,Purple,Monday,0,0,Weekday,2916,1066,48.5,0,1,0,1,0,1
+2025-08-11,7797,123,Kengeri,Purple,Monday,0,0,Weekday,3298,943,54.4,1,1,0,1,0,1
+2025-08-11,6500,124,Challaghatta,Purple,Monday,0,0,Weekday,1899,1369,50.3,0,1,0,1,0,1
+2025-08-11,29794,125,Benniganahalli,Purple,Monday,0,0,Weekday,10684,5198,53.3,0,1,0,1,0,1
+2025-08-11,21404,126,Krishnarajapura,Purple,Monday,0,0,Weekday,6772,4138,51.0,0,1,0,1,0,1
+2025-08-11,8373,127,Singayyanapalya,Purple,Monday,0,0,Weekday,2217,2511,56.5,0,1,0,1,0,1
+2025-08-11,8554,128,Garudacharpalya,Purple,Monday,0,0,Weekday,1493,3679,60.5,0,1,0,1,0,1
+2025-08-11,7343,129,Hoodi,Purple,Monday,0,0,Weekday,2200,2163,59.4,0,1,0,1,0,1
+2025-08-11,10056,130,Seetharampalya,Purple,Monday,0,0,Weekday,1438,4284,56.9,0,1,0,1,0,1
+2025-08-11,9141,131,Kundalahalli,Purple,Monday,0,0,Weekday,868,4031,53.6,0,1,0,1,0,1
+2025-08-11,9450,132,Nallur Halli,Purple,Monday,0,0,Weekday,1065,4079,54.4,0,1,0,1,0,1
+2025-08-11,11301,133,Sri Sathya Sai Hospital,Purple,Monday,0,0,Weekday,522,5651,54.6,0,1,0,1,0,1
+2025-08-11,13561,134,Pattandur Agrahara,Purple,Monday,0,0,Weekday,712,6396,52.4,0,1,0,1,0,1
+2025-08-11,12420,135,Kadugodi Tree Park,Purple,Monday,0,0,Weekday,5877,1642,60.5,0,1,0,1,0,1
+2025-08-11,2936,136,Hopefarm Channasandra,Purple,Monday,0,0,Weekday,1464,428,64.4,0,1,0,1,0,1
+2025-08-11,10324,137,Whitefield (Kadugodi),Purple,Monday,0,0,Weekday,4687,1188,56.9,0,1,0,1,0,1
+2025-08-11,12244,21,Nagasandra,Green,Monday,0,0,Weekday,5298,1827,58.2,0,0,1,0,0,1
+2025-08-11,12787,22,Dasarahalli,Green,Monday,0,0,Weekday,5564,1498,55.2,0,0,1,0,0,1
+2025-08-11,9331,23,Jalahalli,Green,Monday,0,0,Weekday,3183,1857,54.0,0,0,1,0,0,1
+2025-08-11,2698,24,Peenya Industry,Green,Monday,0,0,Weekday,920,794,63.5,0,0,1,0,0,1
+2025-08-11,5052,25,Peenya,Green,Monday,0,0,Weekday,1996,1137,62.0,0,0,1,0,0,1
+2025-08-11,9603,26,Yeshwanthpur Industry,Green,Monday,0,0,Weekday,2607,2454,52.7,1,0,1,0,0,1
+2025-08-11,18277,27,Yeshwanthpur,Green,Monday,0,0,Weekday,5409,2376,42.6,0,0,1,0,0,1
+2025-08-11,11172,28,Sandal Soap Factory,Green,Monday,0,0,Weekday,1739,4137,52.6,0,0,1,0,0,1
+2025-08-11,9435,29,Mahalakshmi,Green,Monday,0,0,Weekday,3316,1849,54.7,0,0,1,0,0,1
+2025-08-11,11779,210,Rajajinagar,Green,Monday,0,0,Weekday,3959,2381,53.8,0,0,1,0,0,1
+2025-08-11,5917,211,Kuvempu Road,Green,Monday,0,0,Weekday,2617,897,59.4,0,0,1,0,0,1
+2025-08-11,6338,212,Srirampura,Green,Monday,0,0,Weekday,2568,1133,58.4,0,0,1,0,0,1
+2025-08-11,16507,213,Mantri Square Sampige Road,Green,Monday,0,0,Weekday,3065,5134,49.7,0,0,1,0,0,1
+2025-08-11,12200,215,Chickpete,Green,Monday,0,0,Weekday,953,3957,40.2,0,0,1,0,0,1
+2025-08-11,10087,216,KR Market,Green,Monday,0,0,Weekday,1437,2749,41.5,0,0,1,0,0,1
+2025-08-11,13306,217,National College,Green,Monday,0,0,Weekday,2811,3025,43.9,0,0,1,0,0,1
+2025-08-11,8486,218,Lalbagh,Green,Monday,0,0,Weekday,937,3546,52.8,0,0,1,0,0,1
+2025-08-11,9340,219,South End Circle,Green,Monday,0,0,Weekday,1298,3214,48.3,0,0,1,0,0,1
+2025-08-11,14283,220,Jayanagar,Green,Monday,0,0,Weekday,2281,4479,47.3,0,0,1,0,0,1
+2025-08-11,11017,221,RV Road,Green,Monday,0,0,Weekday,2366,3070,49.3,0,0,1,0,0,1
+2025-08-11,12069,222,Banashankari,Green,Monday,0,0,Weekday,3432,2832,51.9,0,0,1,0,0,1
+2025-08-11,10768,223,JP Nagar,Green,Monday,0,0,Weekday,4038,2358,59.4,0,0,1,0,0,1
+2025-08-11,10598,224,Puttenahalli,Green,Monday,0,0,Weekday,4714,1740,60.9,0,0,1,0,0,1
+2025-08-11,12554,225,Konanakunte Cross,Green,Monday,0,0,Weekday,4551,2068,52.7,0,0,1,0,0,1
+2025-08-11,5404,226,Doddakallasandra,Green,Monday,0,0,Weekday,2471,803,60.6,0,0,1,0,0,1
+2025-08-11,5698,227,Vajarahalli,Green,Monday,0,0,Weekday,2239,815,53.6,0,0,1,0,0,1
+2025-08-11,3238,228,Thalghattapura,Green,Monday,0,0,Weekday,1354,395,54.0,0,0,1,0,0,1
+2025-08-11,7761,229,Silk Institute,Green,Monday,0,0,Weekday,2708,1366,52.5,0,0,1,0,0,1
+2025-08-11,1629,230,Manjunatha Nagar,Green,Monday,0,0,Weekday,719,163,54.1,1,0,1,0,0,1
+2025-08-11,4651,231,Chikkabidarakallu,Green,Monday,0,0,Weekday,2202,461,57.3,0,0,1,0,0,1
+2025-08-11,8851,232,Madavara,Green,Monday,0,0,Weekday,3650,1194,54.7,1,0,1,0,0,1
+2025-08-11,3587,31,Ragigudda,Yellow,Monday,0,0,Weekday,386,969,37.8,0,2,0,0,1,1
+2025-08-11,4845,32,Jayadeva Hospital,Yellow,Monday,0,0,Weekday,620,1826,50.5,0,2,0,0,1,1
+2025-08-11,3154,33,BTM Layout,Yellow,Monday,0,0,Weekday,740,737,46.8,0,2,0,0,1,1
+2025-08-11,5074,34,Central Silk Board,Yellow,Monday,0,0,Weekday,720,1885,51.3,0,2,0,0,1,1
+2025-08-11,4017,35,Bommanahalli,Yellow,Monday,0,0,Weekday,797,1202,49.8,0,2,0,0,1,1
+2025-08-11,2726,36,Hongasandra,Yellow,Monday,0,0,Weekday,353,1009,50.0,0,2,0,0,1,1
+2025-08-11,3737,37,Kudlu Gate,Yellow,Monday,0,0,Weekday,678,1176,49.6,0,2,0,0,1,1
+2025-08-11,1218,38,Singasandra,Yellow,Monday,0,0,Weekday,217,366,47.9,0,2,0,0,1,1
+2025-08-11,3302,39,Hosa Road,Yellow,Monday,0,0,Weekday,897,769,50.5,0,2,0,0,1,1
+2025-08-11,679,310,Beratena Agrahara,Yellow,Monday,0,0,Weekday,105,250,52.3,0,2,0,0,1,1
+2025-08-11,3208,311,Electronic City,Yellow,Monday,0,0,Weekday,425,982,43.9,0,2,0,0,1,1
+2025-08-11,5847,312,Infosys Foundation Konappana Agrahara,Yellow,Monday,0,0,Weekday,874,2003,49.2,0,2,0,0,1,1
+2025-08-11,1724,313,Huskur Road,Yellow,Monday,0,0,Weekday,271,542,47.2,0,2,0,0,1,1
+2025-08-11,1393,314,Biocon Hebbagodi,Yellow,Monday,0,0,Weekday,237,449,49.2,0,2,0,0,1,1
+2025-08-11,6667,315,Delta Electronics Bommasandra,Yellow,Monday,0,0,Weekday,1207,2034,48.6,0,2,0,0,1,1
+2025-08-12,15422,11,Baiyappanahalli,Purple,Tuesday,0,0,Weekday,7000,3023,65.0,0,1,0,1,0,1
+2025-08-12,10797,12,SV Road,Purple,Tuesday,0,0,Weekday,2321,3861,57.3,0,1,0,1,0,1
+2025-08-12,25246,13,Indiranagar,Purple,Tuesday,0,0,Weekday,5189,9468,58.1,0,1,0,1,0,1
+2025-08-12,10592,14,Halasuru,Purple,Tuesday,0,0,Weekday,3881,2113,56.6,0,1,0,1,0,1
+2025-08-12,15659,15,Trinity,Purple,Tuesday,0,0,Weekday,1053,9149,65.2,0,1,0,1,0,1
+2025-08-12,21979,16,MG Road,Purple,Tuesday,0,0,Weekday,1560,9689,51.2,0,1,0,1,0,1
+2025-08-12,16388,17,Cubbon Park,Purple,Tuesday,0,0,Weekday,1579,8263,60.1,0,1,0,1,0,1
+2025-08-12,14254,18,Vidhana Soudha,Purple,Tuesday,0,0,Weekday,1005,7085,56.8,0,1,0,1,0,1
+2025-08-12,15017,19,Sir.M. Visveshwaraya,Purple,Tuesday,0,0,Weekday,1051,5988,46.9,0,1,0,1,0,1
+2025-08-12,32994,110,Kempegowda,Purple,Tuesday,0,0,Weekday,6653,7258,42.2,0,1,0,1,0,1
+2025-08-12,12684,111,Bangalore City Station,Purple,Tuesday,0,0,Weekday,4339,1683,47.5,0,1,0,1,0,1
+2025-08-12,8417,112,Magadi Road,Purple,Tuesday,0,0,Weekday,4078,1036,60.8,0,1,0,1,0,1
+2025-08-12,11621,113,Hosahalli,Purple,Tuesday,0,0,Weekday,5931,1336,62.5,0,1,0,1,0,1
+2025-08-12,13075,114,Vijayanagar,Purple,Tuesday,0,0,Weekday,6573,1405,61.0,0,1,0,1,0,1
+2025-08-12,9728,115,Attiguppe,Purple,Tuesday,0,0,Weekday,5165,926,62.6,0,1,0,1,0,1
+2025-08-12,4784,116,Deepanjali Nagar,Purple,Tuesday,0,0,Weekday,2014,620,55.1,0,1,0,1,0,1
+2025-08-12,7691,117,Mysuru Road,Purple,Tuesday,0,0,Weekday,3993,817,62.5,0,1,0,1,0,1
+2025-08-12,2227,118,Nayandahalli,Purple,Tuesday,0,0,Weekday,719,441,52.1,0,1,0,1,0,1
+2025-08-12,6401,119,Rajarajeshwari Nagar,Purple,Tuesday,0,0,Weekday,2874,765,56.9,0,1,0,1,0,1
+2025-08-12,4921,120,Jnanabharathi,Purple,Tuesday,0,0,Weekday,2409,527,59.7,0,1,0,1,0,1
+2025-08-12,7076,121,Pattangere,Purple,Tuesday,0,0,Weekday,1894,1892,53.5,0,1,0,1,0,1
+2025-08-12,7137,122,Kengeri Bus Terminal,Purple,Tuesday,0,0,Weekday,2669,929,50.4,0,1,0,1,0,1
+2025-08-12,6164,123,Kengeri,Purple,Tuesday,0,0,Weekday,2809,918,60.5,0,1,0,1,0,1
+2025-08-12,5940,124,Challaghatta,Purple,Tuesday,0,0,Weekday,1665,1374,51.2,0,1,0,1,0,1
+2025-08-12,28031,125,Benniganahalli,Purple,Tuesday,0,0,Weekday,10525,5185,56.0,0,1,0,1,0,1
+2025-08-12,21174,126,Krishnarajapura,Purple,Tuesday,0,0,Weekday,7171,4492,55.1,0,1,0,1,0,1
+2025-08-12,8545,127,Singayyanapalya,Purple,Tuesday,0,0,Weekday,2316,2465,56.0,0,1,0,1,0,1
+2025-08-12,9030,128,Garudacharpalya,Purple,Tuesday,0,0,Weekday,1500,3881,59.6,0,1,0,1,0,1
+2025-08-12,7698,129,Hoodi,Purple,Tuesday,0,0,Weekday,2316,2187,58.5,0,1,0,1,0,1
+2025-08-12,11253,130,Seetharampalya,Purple,Tuesday,0,0,Weekday,1601,4815,57.0,0,1,0,1,0,1
+2025-08-12,10622,131,Kundalahalli,Purple,Tuesday,0,0,Weekday,881,4671,52.3,0,1,0,1,0,1
+2025-08-12,10651,132,Nallur Halli,Purple,Tuesday,0,0,Weekday,1022,4669,53.4,0,1,0,1,0,1
+2025-08-12,12655,133,Sri Sathya Sai Hospital,Purple,Tuesday,0,0,Weekday,531,6086,52.3,0,1,0,1,0,1
+2025-08-12,15698,134,Pattandur Agrahara,Purple,Tuesday,0,0,Weekday,809,7312,51.7,0,1,0,1,0,1
+2025-08-12,13774,135,Kadugodi Tree Park,Purple,Tuesday,0,0,Weekday,6412,1941,60.6,0,1,0,1,0,1
+2025-08-12,3226,136,Hopefarm Channasandra,Purple,Tuesday,0,0,Weekday,1548,648,68.1,0,1,0,1,0,1
+2025-08-12,9987,137,Whitefield (Kadugodi),Purple,Tuesday,0,0,Weekday,4783,1147,59.4,0,1,0,1,0,1
+2025-08-12,10413,21,Nagasandra,Green,Tuesday,0,0,Weekday,4437,1734,59.3,0,0,1,0,0,1
+2025-08-12,11392,22,Dasarahalli,Green,Tuesday,0,0,Weekday,4985,1613,57.9,0,0,1,0,0,1
+2025-08-12,7783,23,Jalahalli,Green,Tuesday,0,0,Weekday,2540,1755,55.2,0,0,1,0,0,1
+2025-08-12,2674,24,Peenya Industry,Green,Tuesday,0,0,Weekday,880,849,64.7,0,0,1,0,0,1
+2025-08-12,4387,25,Peenya,Green,Tuesday,0,0,Weekday,1730,1191,66.6,0,0,1,0,0,1
+2025-08-12,8082,26,Yeshwanthpur Industry,Green,Tuesday,0,0,Weekday,2017,2376,54.4,0,0,1,0,0,1
+2025-08-12,13084,27,Yeshwanthpur,Green,Tuesday,0,0,Weekday,3991,1933,45.3,0,0,1,0,0,1
+2025-08-12,11122,28,Sandal Soap Factory,Green,Tuesday,0,0,Weekday,1853,4017,52.8,0,0,1,0,0,1
+2025-08-12,9299,29,Mahalakshmi,Green,Tuesday,0,0,Weekday,3405,1909,57.1,0,0,1,0,0,1
+2025-08-12,11766,210,Rajajinagar,Green,Tuesday,0,0,Weekday,4186,2335,55.4,0,0,1,0,0,1
+2025-08-12,6004,211,Kuvempu Road,Green,Tuesday,0,0,Weekday,2729,839,59.4,0,0,1,0,0,1
+2025-08-12,6381,212,Srirampura,Green,Tuesday,0,0,Weekday,2669,1057,58.4,0,0,1,0,0,1
+2025-08-12,16346,213,Mantri Square Sampige Road,Green,Tuesday,0,0,Weekday,3086,4980,49.3,0,0,1,0,0,1
+2025-08-12,12705,215,Chickpete,Green,Tuesday,0,0,Weekday,971,4058,39.6,0,0,1,0,0,1
+2025-08-12,9805,216,KR Market,Green,Tuesday,0,0,Weekday,1431,2727,42.4,0,0,1,0,0,1
+2025-08-12,13400,217,National College,Green,Tuesday,0,0,Weekday,3122,3030,45.9,0,0,1,0,0,1
+2025-08-12,8787,218,Lalbagh,Green,Tuesday,0,0,Weekday,920,3836,54.1,0,0,1,0,0,1
+2025-08-12,9526,219,South End Circle,Green,Tuesday,0,0,Weekday,1238,3182,46.4,0,0,1,0,0,1
+2025-08-12,14350,220,Jayanagar,Green,Tuesday,0,0,Weekday,2303,4190,45.2,0,0,1,0,0,1
+2025-08-12,10261,221,RV Road,Green,Tuesday,0,0,Weekday,2320,2934,51.2,0,0,1,0,0,1
+2025-08-12,11965,222,Banashankari,Green,Tuesday,0,0,Weekday,3331,2807,51.3,0,0,1,0,0,1
+2025-08-12,10865,223,JP Nagar,Green,Tuesday,0,0,Weekday,4143,2274,59.1,0,0,1,0,0,1
+2025-08-12,10552,224,Puttenahalli,Green,Tuesday,0,0,Weekday,4790,1584,60.4,0,0,1,0,0,1
+2025-08-12,11958,225,Konanakunte Cross,Green,Tuesday,0,0,Weekday,4420,1964,53.4,0,0,1,0,0,1
+2025-08-12,5511,226,Doddakallasandra,Green,Tuesday,0,0,Weekday,2557,792,60.8,0,0,1,0,0,1
+2025-08-12,5616,227,Vajarahalli,Green,Tuesday,0,0,Weekday,2326,805,55.8,0,0,1,0,0,1
+2025-08-12,3030,228,Thalghattapura,Green,Tuesday,0,0,Weekday,1363,410,58.5,0,0,1,0,0,1
+2025-08-12,7027,229,Silk Institute,Green,Tuesday,0,0,Weekday,2439,1289,53.1,0,0,1,0,0,1
+2025-08-12,1248,230,Manjunatha Nagar,Green,Tuesday,0,0,Weekday,512,161,53.9,0,0,1,0,0,1
+2025-08-12,4126,231,Chikkabidarakallu,Green,Tuesday,0,0,Weekday,2040,449,60.3,0,0,1,0,0,1
+2025-08-12,6654,232,Madavara,Green,Tuesday,0,0,Weekday,2689,1171,58.0,0,0,1,0,0,1
+2025-08-12,3412,31,Ragigudda,Yellow,Tuesday,0,0,Weekday,463,867,39.0,0,2,0,0,1,1
+2025-08-12,5252,32,Jayadeva Hospital,Yellow,Tuesday,0,0,Weekday,705,2001,51.5,0,2,0,0,1,1
+2025-08-12,3562,33,BTM Layout,Yellow,Tuesday,0,0,Weekday,1052,802,52.0,0,2,0,0,1,1
+2025-08-12,5153,34,Central Silk Board,Yellow,Tuesday,0,0,Weekday,883,1846,53.0,0,2,0,0,1,1
+2025-08-12,4190,35,Bommanahalli,Yellow,Tuesday,0,0,Weekday,1039,1166,52.6,0,2,0,0,1,1
+2025-08-12,3007,36,Hongasandra,Yellow,Tuesday,0,0,Weekday,468,1074,51.3,0,2,0,0,1,1
+2025-08-12,3740,37,Kudlu Gate,Yellow,Tuesday,0,0,Weekday,792,1227,54.0,0,2,0,0,1,1
+2025-08-12,1334,38,Singasandra,Yellow,Tuesday,0,0,Weekday,371,308,50.9,0,2,0,0,1,1
+2025-08-12,3283,39,Hosa Road,Yellow,Tuesday,0,0,Weekday,1094,639,52.8,0,2,0,0,1,1
+2025-08-12,665,310,Beratena Agrahara,Yellow,Tuesday,0,0,Weekday,133,254,58.2,0,2,0,0,1,1
+2025-08-12,3333,311,Electronic City,Yellow,Tuesday,0,0,Weekday,575,931,45.2,0,2,0,0,1,1
+2025-08-12,6618,312,Infosys Foundation Konappana Agrahara,Yellow,Tuesday,0,0,Weekday,1020,2316,50.4,0,2,0,0,1,1
+2025-08-12,1957,313,Huskur Road,Yellow,Tuesday,0,0,Weekday,411,640,53.7,0,2,0,0,1,1
+2025-08-12,1412,314,Biocon Hebbagodi,Yellow,Tuesday,0,0,Weekday,293,413,50.0,0,2,0,0,1,1
+2025-08-12,6425,315,Delta Electronics Bommasandra,Yellow,Tuesday,0,0,Weekday,1354,1868,50.1,0,2,0,0,1,1
+2025-08-13,15927,11,Baiyappanahalli,Purple,Wednesday,0,0,Weekday,6955,3290,64.3,0,1,0,1,0,1
+2025-08-13,11194,12,SV Road,Purple,Wednesday,0,0,Weekday,2338,3885,55.6,0,1,0,1,0,1
+2025-08-13,26590,13,Indiranagar,Purple,Wednesday,0,0,Weekday,5155,9626,55.6,0,1,0,1,0,1
+2025-08-13,10390,14,Halasuru,Purple,Wednesday,0,0,Weekday,3878,2161,58.1,0,1,0,1,0,1
+2025-08-13,16355,15,Trinity,Purple,Wednesday,0,0,Weekday,1112,9487,64.8,0,1,0,1,0,1
+2025-08-13,22941,16,MG Road,Purple,Wednesday,0,0,Weekday,1593,9955,50.3,0,1,0,1,0,1
+2025-08-13,16754,17,Cubbon Park,Purple,Wednesday,0,0,Weekday,1604,8516,60.4,0,1,0,1,0,1
+2025-08-13,15240,18,Vidhana Soudha,Purple,Wednesday,0,0,Weekday,968,7566,56.0,0,1,0,1,0,1
+2025-08-13,15538,19,Sir.M. Visveshwaraya,Purple,Wednesday,0,0,Weekday,1019,6273,46.9,0,1,0,1,0,1
+2025-08-13,31975,110,Kempegowda,Purple,Wednesday,0,0,Weekday,6158,7470,42.6,0,1,0,1,0,1
+2025-08-13,12004,111,Bangalore City Station,Purple,Wednesday,0,0,Weekday,4013,1884,49.1,0,1,0,1,0,1
+2025-08-13,8484,112,Magadi Road,Purple,Wednesday,0,0,Weekday,4130,1056,61.1,0,1,0,1,0,1
+2025-08-13,11728,113,Hosahalli,Purple,Wednesday,0,0,Weekday,5974,1279,61.8,0,1,0,1,0,1
+2025-08-13,13419,114,Vijayanagar,Purple,Wednesday,0,0,Weekday,6676,1495,60.9,0,1,0,1,0,1
+2025-08-13,9936,115,Attiguppe,Purple,Wednesday,0,0,Weekday,5237,986,62.6,0,1,0,1,0,1
+2025-08-13,4833,116,Deepanjali Nagar,Purple,Wednesday,0,0,Weekday,2012,573,53.5,0,1,0,1,0,1
+2025-08-13,8085,117,Mysuru Road,Purple,Wednesday,0,0,Weekday,4158,924,62.9,0,1,0,1,0,1
+2025-08-13,2300,118,Nayandahalli,Purple,Wednesday,0,0,Weekday,741,433,51.0,0,1,0,1,0,1
+2025-08-13,6813,119,Rajarajeshwari Nagar,Purple,Wednesday,0,0,Weekday,2931,953,57.0,0,1,0,1,0,1
+2025-08-13,5159,120,Jnanabharathi,Purple,Wednesday,0,0,Weekday,2484,554,58.9,0,1,0,1,0,1
+2025-08-13,7433,121,Pattangere,Purple,Wednesday,0,0,Weekday,1911,1624,47.6,0,1,0,1,0,1
+2025-08-13,7371,122,Kengeri Bus Terminal,Purple,Wednesday,0,0,Weekday,2735,1083,51.8,0,1,0,1,0,1
+2025-08-13,6009,123,Kengeri,Purple,Wednesday,0,0,Weekday,2682,960,60.6,0,1,0,1,0,1
+2025-08-13,6419,124,Challaghatta,Purple,Wednesday,0,0,Weekday,1688,1737,53.4,0,1,0,1,0,1
+2025-08-13,29381,125,Benniganahalli,Purple,Wednesday,0,0,Weekday,10516,5501,54.5,0,1,0,1,0,1
+2025-08-13,22467,126,Krishnarajapura,Purple,Wednesday,0,0,Weekday,6919,4977,52.9,0,1,0,1,0,1
+2025-08-13,8843,127,Singayyanapalya,Purple,Wednesday,0,0,Weekday,2269,2695,56.1,0,1,0,1,0,1
+2025-08-13,9582,128,Garudacharpalya,Purple,Wednesday,0,0,Weekday,1539,4178,59.7,0,1,0,1,0,1
+2025-08-13,8017,129,Hoodi,Purple,Wednesday,0,0,Weekday,2314,2399,58.8,0,1,0,1,0,1
+2025-08-13,11670,130,Seetharampalya,Purple,Wednesday,0,0,Weekday,1568,4790,54.5,0,1,0,1,0,1
+2025-08-13,11367,131,Kundalahalli,Purple,Wednesday,0,0,Weekday,944,4885,51.3,0,1,0,1,0,1
+2025-08-13,11252,132,Nallur Halli,Purple,Wednesday,0,0,Weekday,1055,4865,52.6,0,1,0,1,0,1
+2025-08-13,12745,133,Sri Sathya Sai Hospital,Purple,Wednesday,0,0,Weekday,536,6136,52.3,0,1,0,1,0,1
+2025-08-13,16738,134,Pattandur Agrahara,Purple,Wednesday,0,0,Weekday,791,7777,51.2,0,1,0,1,0,1
+2025-08-13,14408,135,Kadugodi Tree Park,Purple,Wednesday,0,0,Weekday,6382,2033,58.4,0,1,0,1,0,1
+2025-08-13,3113,136,Hopefarm Channasandra,Purple,Wednesday,0,0,Weekday,1485,539,65.0,0,1,0,1,0,1
+2025-08-13,10121,137,Whitefield (Kadugodi),Purple,Wednesday,0,0,Weekday,4692,1133,57.6,0,1,0,1,0,1
+2025-08-13,11938,21,Nagasandra,Green,Wednesday,0,0,Weekday,4772,2102,57.6,0,0,1,0,0,1
+2025-08-13,12325,22,Dasarahalli,Green,Wednesday,0,0,Weekday,5243,1768,56.9,0,0,1,0,0,1
+2025-08-13,8568,23,Jalahalli,Green,Wednesday,0,0,Weekday,2750,1870,53.9,0,0,1,0,0,1
+2025-08-13,2821,24,Peenya Industry,Green,Wednesday,0,0,Weekday,916,867,63.2,0,0,1,0,0,1
+2025-08-13,4581,25,Peenya,Green,Wednesday,0,0,Weekday,1794,1184,65.0,0,0,1,0,0,1
+2025-08-13,7133,26,Yeshwanthpur Industry,Green,Wednesday,0,0,Weekday,1611,2344,55.4,0,0,1,0,0,1
+2025-08-13,12104,27,Yeshwanthpur,Green,Wednesday,0,0,Weekday,3092,2186,43.6,0,0,1,0,0,1
+2025-08-13,11248,28,Sandal Soap Factory,Green,Wednesday,0,0,Weekday,1879,4131,53.4,0,0,1,0,0,1
+2025-08-13,9190,29,Mahalakshmi,Green,Wednesday,0,0,Weekday,3554,1726,57.5,0,0,1,0,0,1
+2025-08-13,12183,210,Rajajinagar,Green,Wednesday,0,0,Weekday,4263,2460,55.2,0,0,1,0,0,1
+2025-08-13,6190,211,Kuvempu Road,Green,Wednesday,0,0,Weekday,2756,892,58.9,0,0,1,0,0,1
+2025-08-13,6685,212,Srirampura,Green,Wednesday,0,0,Weekday,2657,1204,57.8,0,0,1,0,0,1
+2025-08-13,16919,213,Mantri Square Sampige Road,Green,Wednesday,0,0,Weekday,3155,5363,50.3,0,0,1,0,0,1
+2025-08-13,12850,215,Chickpete,Green,Wednesday,0,0,Weekday,955,4276,40.7,0,0,1,0,0,1
+2025-08-13,10181,216,KR Market,Green,Wednesday,0,0,Weekday,1419,2962,43.0,0,0,1,0,0,1
+2025-08-13,13656,217,National College,Green,Wednesday,0,0,Weekday,2918,3381,46.1,0,0,1,0,0,1
+2025-08-13,8768,218,Lalbagh,Green,Wednesday,0,0,Weekday,929,3687,52.6,0,0,1,0,0,1
+2025-08-13,9434,219,South End Circle,Green,Wednesday,0,0,Weekday,1236,3243,47.5,0,0,1,0,0,1
+2025-08-13,14591,220,Jayanagar,Green,Wednesday,0,0,Weekday,2337,4503,46.9,0,0,1,0,0,1
+2025-08-13,10240,221,RV Road,Green,Wednesday,0,0,Weekday,2193,3010,50.8,0,0,1,0,0,1
+2025-08-13,12081,222,Banashankari,Green,Wednesday,0,0,Weekday,3471,2888,52.6,0,0,1,0,0,1
+2025-08-13,11413,223,JP Nagar,Green,Wednesday,0,0,Weekday,4184,2548,59.0,0,0,1,0,0,1
+2025-08-13,10761,224,Puttenahalli,Green,Wednesday,0,0,Weekday,4803,1661,60.1,0,0,1,0,0,1
+2025-08-13,12583,225,Konanakunte Cross,Green,Wednesday,0,0,Weekday,4504,2182,53.1,0,0,1,0,0,1
+2025-08-13,5609,226,Doddakallasandra,Green,Wednesday,0,0,Weekday,2548,911,61.7,0,0,1,0,0,1
+2025-08-13,5858,227,Vajarahalli,Green,Wednesday,0,0,Weekday,2373,851,55.0,0,0,1,0,0,1
+2025-08-13,3256,228,Thalghattapura,Green,Wednesday,0,0,Weekday,1383,447,56.2,0,0,1,0,0,1
+2025-08-13,7281,229,Silk Institute,Green,Wednesday,0,0,Weekday,2436,1482,53.8,0,0,1,0,0,1
+2025-08-13,1159,230,Manjunatha Nagar,Green,Wednesday,0,0,Weekday,487,208,60.0,0,0,1,0,0,1
+2025-08-13,4519,231,Chikkabidarakallu,Green,Wednesday,0,0,Weekday,2208,537,60.7,0,0,1,0,0,1
+2025-08-13,7235,232,Madavara,Green,Wednesday,0,0,Weekday,2764,1335,56.7,0,0,1,0,0,1
+2025-08-13,2629,31,Ragigudda,Yellow,Wednesday,0,0,Weekday,421,775,45.5,0,2,0,0,1,1
+2025-08-13,5497,32,Jayadeva Hospital,Yellow,Wednesday,0,0,Weekday,764,2142,52.9,0,2,0,0,1,1
+2025-08-13,3848,33,BTM Layout,Yellow,Wednesday,0,0,Weekday,1142,857,51.9,0,2,0,0,1,1
+2025-08-13,5470,34,Central Silk Board,Yellow,Wednesday,0,0,Weekday,884,1983,52.4,0,2,0,0,1,1
+2025-08-13,4439,35,Bommanahalli,Yellow,Wednesday,0,0,Weekday,1077,1267,52.8,0,2,0,0,1,1
+2025-08-13,3146,36,Hongasandra,Yellow,Wednesday,0,0,Weekday,531,1100,51.8,0,2,0,0,1,1
+2025-08-13,3757,37,Kudlu Gate,Yellow,Wednesday,0,0,Weekday,817,1224,54.3,0,2,0,0,1,1
+2025-08-13,1303,38,Singasandra,Yellow,Wednesday,0,0,Weekday,345,286,48.4,0,2,0,0,1,1
+2025-08-13,3323,39,Hosa Road,Yellow,Wednesday,0,0,Weekday,1111,649,53.0,0,2,0,0,1,1
+2025-08-13,669,310,Beratena Agrahara,Yellow,Wednesday,0,0,Weekday,162,249,61.4,0,2,0,0,1,1
+2025-08-13,3477,311,Electronic City,Yellow,Wednesday,0,0,Weekday,579,981,44.9,0,2,0,0,1,1
+2025-08-13,6794,312,Infosys Foundation Konappana Agrahara,Yellow,Wednesday,0,0,Weekday,967,2288,47.9,0,2,0,0,1,1
+2025-08-13,2013,313,Huskur Road,Yellow,Wednesday,0,0,Weekday,441,625,53.0,0,2,0,0,1,1
+2025-08-13,1562,314,Biocon Hebbagodi,Yellow,Wednesday,0,0,Weekday,337,448,50.3,0,2,0,0,1,1
+2025-08-13,6342,315,Delta Electronics Bommasandra,Yellow,Wednesday,0,0,Weekday,1324,1915,51.1,0,2,0,0,1,1
+2025-08-14,15695,11,Baiyappanahalli,Purple,Thursday,0,0,Weekday,6291,3147,60.1,0,1,0,1,0,1
+2025-08-14,11055,12,SV Road,Purple,Thursday,0,0,Weekday,2081,3637,51.7,0,1,0,1,0,1
+2025-08-14,27095,13,Indiranagar,Purple,Thursday,0,0,Weekday,4662,9845,53.5,0,1,0,1,0,1
+2025-08-14,10951,14,Halasuru,Purple,Thursday,0,0,Weekday,3521,2374,53.8,0,1,0,1,0,1
+2025-08-14,15074,15,Trinity,Purple,Thursday,0,0,Weekday,1036,8394,62.6,0,1,0,1,0,1
+2025-08-14,23118,16,MG Road,Purple,Thursday,0,0,Weekday,1179,9643,46.8,0,1,0,1,0,1
+2025-08-14,15630,17,Cubbon Park,Purple,Thursday,0,0,Weekday,1353,7579,57.1,0,1,0,1,0,1
+2025-08-14,14347,18,Vidhana Soudha,Purple,Thursday,0,0,Weekday,963,7068,56.0,0,1,0,1,0,1
+2025-08-14,15175,19,Sir.M. Visveshwaraya,Purple,Thursday,0,0,Weekday,1073,5844,45.6,0,1,0,1,0,1
+2025-08-14,36718,110,Kempegowda,Purple,Thursday,0,0,Weekday,6429,8551,40.8,0,1,0,1,0,1
+2025-08-14,11845,111,Bangalore City Station,Purple,Thursday,0,0,Weekday,3592,1931,46.6,0,1,0,1,0,1
+2025-08-14,8841,112,Magadi Road,Purple,Thursday,0,0,Weekday,3961,1266,59.1,0,1,0,1,0,1
+2025-08-14,12015,113,Hosahalli,Purple,Thursday,0,0,Weekday,5441,1702,59.5,0,1,0,1,0,1
+2025-08-14,13678,114,Vijayanagar,Purple,Thursday,0,0,Weekday,6092,1790,57.6,0,1,0,1,0,1
+2025-08-14,9950,115,Attiguppe,Purple,Thursday,0,0,Weekday,4642,1216,58.9,0,1,0,1,0,1
+2025-08-14,5083,116,Deepanjali Nagar,Purple,Thursday,0,0,Weekday,1907,772,52.7,0,1,0,1,0,1
+2025-08-14,7991,117,Mysuru Road,Purple,Thursday,0,0,Weekday,3546,1150,58.8,0,1,0,1,0,1
+2025-08-14,2559,118,Nayandahalli,Purple,Thursday,0,0,Weekday,702,596,50.7,1,1,0,1,0,1
+2025-08-14,6727,119,Rajarajeshwari Nagar,Purple,Thursday,0,0,Weekday,2495,1085,53.2,0,1,0,1,0,1
+2025-08-14,5130,120,Jnanabharathi,Purple,Thursday,0,0,Weekday,2245,637,56.2,0,1,0,1,0,1
+2025-08-14,7698,121,Pattangere,Purple,Thursday,0,0,Weekday,1700,2118,49.6,0,1,0,1,0,1
+2025-08-14,7976,122,Kengeri Bus Terminal,Purple,Thursday,0,0,Weekday,2326,1497,47.9,0,1,0,1,0,1
+2025-08-14,5936,123,Kengeri,Purple,Thursday,0,0,Weekday,2187,1229,57.5,0,1,0,1,0,1
+2025-08-14,8250,124,Challaghatta,Purple,Thursday,0,0,Weekday,1655,2687,52.6,1,1,0,1,0,1
+2025-08-14,31994,125,Benniganahalli,Purple,Thursday,0,0,Weekday,9582,7049,52.0,0,1,0,1,0,1
+2025-08-14,23251,126,Krishnarajapura,Purple,Thursday,0,0,Weekday,6237,5437,50.2,0,1,0,1,0,1
+2025-08-14,9495,127,Singayyanapalya,Purple,Thursday,0,0,Weekday,2149,2758,51.7,0,1,0,1,0,1
+2025-08-14,9703,128,Garudacharpalya,Purple,Thursday,0,0,Weekday,1442,3765,53.7,0,1,0,1,0,1
+2025-08-14,8557,129,Hoodi,Purple,Thursday,0,0,Weekday,1988,2490,52.3,0,1,0,1,0,1
+2025-08-14,11506,130,Seetharampalya,Purple,Thursday,0,0,Weekday,1476,4401,51.1,0,1,0,1,0,1
+2025-08-14,10970,131,Kundalahalli,Purple,Thursday,0,0,Weekday,918,4221,46.8,0,1,0,1,0,1
+2025-08-14,10810,132,Nallur Halli,Purple,Thursday,0,0,Weekday,978,4304,48.9,0,1,0,1,0,1
+2025-08-14,11292,133,Sri Sathya Sai Hospital,Purple,Thursday,0,0,Weekday,562,4898,48.4,0,1,0,1,0,1
+2025-08-14,15293,134,Pattandur Agrahara,Purple,Thursday,0,0,Weekday,832,6333,46.9,0,1,0,1,0,1
+2025-08-14,15358,135,Kadugodi Tree Park,Purple,Thursday,0,0,Weekday,5454,2719,53.2,0,1,0,1,0,1
+2025-08-14,3230,136,Hopefarm Channasandra,Purple,Thursday,0,0,Weekday,1256,684,60.1,0,1,0,1,0,1
+2025-08-14,9774,137,Whitefield (Kadugodi),Purple,Thursday,0,0,Weekday,3922,1364,54.1,0,1,0,1,0,1
+2025-08-14,12247,21,Nagasandra,Green,Thursday,0,0,Weekday,4047,2730,55.3,0,0,1,0,0,1
+2025-08-14,13730,22,Dasarahalli,Green,Thursday,0,0,Weekday,4857,2499,53.6,0,0,1,0,0,1
+2025-08-14,9882,23,Jalahalli,Green,Thursday,0,0,Weekday,2521,2645,52.3,0,0,1,0,0,1
+2025-08-14,2792,24,Peenya Industry,Green,Thursday,0,0,Weekday,796,926,61.7,0,0,1,0,0,1
+2025-08-14,4814,25,Peenya,Green,Thursday,0,0,Weekday,1624,1321,61.2,0,0,1,0,0,1
+2025-08-14,8336,26,Yeshwanthpur Industry,Green,Thursday,0,0,Weekday,1807,2680,53.8,0,0,1,0,0,1
+2025-08-14,14276,27,Yeshwanthpur,Green,Thursday,0,0,Weekday,3568,2589,43.1,0,0,1,0,0,1
+2025-08-14,12235,28,Sandal Soap Factory,Green,Thursday,0,0,Weekday,1727,4146,48.0,0,0,1,0,0,1
+2025-08-14,9964,29,Mahalakshmi,Green,Thursday,0,0,Weekday,3328,2031,53.8,0,0,1,0,0,1
+2025-08-14,13072,210,Rajajinagar,Green,Thursday,0,0,Weekday,4218,2737,53.2,0,0,1,0,0,1
+2025-08-14,6408,211,Kuvempu Road,Green,Thursday,0,0,Weekday,2552,1015,55.7,0,0,1,0,0,1
+2025-08-14,6733,212,Srirampura,Green,Thursday,0,0,Weekday,2507,1268,56.1,0,0,1,0,0,1
+2025-08-14,18505,213,Mantri Square Sampige Road,Green,Thursday,0,0,Weekday,3238,5512,47.3,0,0,1,0,0,1
+2025-08-14,13844,215,Chickpete,Green,Thursday,0,0,Weekday,1096,4325,39.2,0,0,1,0,0,1
+2025-08-14,10897,216,KR Market,Green,Thursday,0,0,Weekday,1438,3115,41.8,0,0,1,0,0,1
+2025-08-14,14185,217,National College,Green,Thursday,0,0,Weekday,2813,3511,44.6,0,0,1,0,0,1
+2025-08-14,10117,218,Lalbagh,Green,Thursday,0,0,Weekday,891,4079,49.1,0,0,1,0,0,1
+2025-08-14,8993,219,South End Circle,Green,Thursday,0,0,Weekday,1218,3075,47.7,0,0,1,0,0,1
+2025-08-14,15834,220,Jayanagar,Green,Thursday,0,0,Weekday,2119,4741,43.3,0,0,1,0,0,1
+2025-08-14,11319,221,RV Road,Green,Thursday,0,0,Weekday,2111,3333,48.1,0,0,1,0,0,1
+2025-08-14,14152,222,Banashankari,Green,Thursday,0,0,Weekday,3206,3781,49.4,0,0,1,0,0,1
+2025-08-14,12492,223,JP Nagar,Green,Thursday,0,0,Weekday,3791,3053,54.8,0,0,1,0,0,1
+2025-08-14,11588,224,Puttenahalli,Green,Thursday,0,0,Weekday,4410,2068,55.9,0,0,1,0,0,1
+2025-08-14,14646,225,Konanakunte Cross,Green,Thursday,0,0,Weekday,4211,2869,48.3,0,0,1,0,0,1
+2025-08-14,5884,226,Doddakallasandra,Green,Thursday,0,0,Weekday,2285,1105,57.6,0,0,1,0,0,1
+2025-08-14,6095,227,Vajarahalli,Green,Thursday,0,0,Weekday,2150,1069,52.8,0,0,1,0,0,1
+2025-08-14,3240,228,Thalghattapura,Green,Thursday,0,0,Weekday,1258,469,53.3,0,0,1,0,0,1
+2025-08-14,8226,229,Silk Institute,Green,Thursday,0,0,Weekday,2337,1914,51.7,1,0,1,0,0,1
+2025-08-14,1514,230,Manjunatha Nagar,Green,Thursday,0,0,Weekday,458,289,49.3,0,0,1,0,0,1
+2025-08-14,4667,231,Chikkabidarakallu,Green,Thursday,0,0,Weekday,1997,717,58.2,0,0,1,0,0,1
+2025-08-14,7642,232,Madavara,Green,Thursday,0,0,Weekday,2552,1727,56.0,0,0,1,0,0,1
+2025-08-14,3578,31,Ragigudda,Yellow,Thursday,0,0,Weekday,440,952,38.9,0,2,0,0,1,1
+2025-08-14,5783,32,Jayadeva Hospital,Yellow,Thursday,0,0,Weekday,717,2036,47.6,0,2,0,0,1,1
+2025-08-14,4530,33,BTM Layout,Yellow,Thursday,0,0,Weekday,1021,1208,49.2,0,2,0,0,1,1
+2025-08-14,5916,34,Central Silk Board,Yellow,Thursday,0,0,Weekday,787,2120,49.1,1,2,0,0,1,1
+2025-08-14,5525,35,Bommanahalli,Yellow,Thursday,0,0,Weekday,1010,1654,48.2,0,2,0,0,1,1
+2025-08-14,3600,36,Hongasandra,Yellow,Thursday,0,0,Weekday,551,1205,48.8,1,2,0,0,1,1
+2025-08-14,4340,37,Kudlu Gate,Yellow,Thursday,0,0,Weekday,791,1445,51.5,0,2,0,0,1,1
+2025-08-14,1539,38,Singasandra,Yellow,Thursday,0,0,Weekday,354,427,50.7,0,2,0,0,1,1
+2025-08-14,3856,39,Hosa Road,Yellow,Thursday,0,0,Weekday,1012,1008,52.4,0,2,0,0,1,1
+2025-08-14,752,310,Beratena Agrahara,Yellow,Thursday,0,0,Weekday,134,250,51.1,0,2,0,0,1,1
+2025-08-14,4157,311,Electronic City,Yellow,Thursday,0,0,Weekday,566,1167,41.7,0,2,0,0,1,1
+2025-08-14,8329,312,Infosys Foundation Konappana Agrahara,Yellow,Thursday,0,0,Weekday,998,2829,45.9,0,2,0,0,1,1
+2025-08-14,2502,313,Huskur Road,Yellow,Thursday,0,0,Weekday,450,838,51.5,0,2,0,0,1,1
+2025-08-14,2175,314,Biocon Hebbagodi,Yellow,Thursday,0,0,Weekday,303,761,48.9,0,2,0,0,1,1
+2025-08-14,9003,315,Delta Electronics Bommasandra,Yellow,Thursday,0,0,Weekday,1220,2972,46.6,0,2,0,0,1,1
+2025-08-15,10502,11,Baiyappanahalli,Purple,Friday,0,1,Holiday,2223,1865,38.9,0,1,0,1,0,0
+2025-08-15,5559,12,SV Road,Purple,Friday,0,1,Holiday,1109,903,36.2,0,1,0,1,0,0
+2025-08-15,15465,13,Indiranagar,Purple,Friday,0,1,Holiday,1965,3697,36.6,0,1,0,1,0,0
+2025-08-15,6932,14,Halasuru,Purple,Friday,0,1,Holiday,1233,1331,37.0,0,1,0,1,0,0
+2025-08-15,4074,15,Trinity,Purple,Friday,0,1,Holiday,522,1077,39.2,0,1,0,1,0,0
+2025-08-15,20800,16,MG Road,Purple,Friday,0,1,Holiday,1139,6696,37.7,0,1,0,1,0,0
+2025-08-15,10695,17,Cubbon Park,Purple,Friday,0,1,Holiday,850,3731,42.8,0,1,0,1,0,0
+2025-08-15,15995,18,Vidhana Soudha,Purple,Friday,0,1,Holiday,1238,6371,47.6,0,1,0,1,0,0
+2025-08-15,5551,19,Sir.M. Visveshwaraya,Purple,Friday,0,1,Holiday,921,1598,45.4,0,1,0,1,0,0
+2025-08-15,46207,110,Kempegowda,Purple,Friday,0,1,Holiday,6786,9953,36.2,0,1,0,1,0,0
+2025-08-15,10665,111,Bangalore City Station,Purple,Friday,0,1,Holiday,1734,2135,36.3,0,1,0,1,0,0
+2025-08-15,6583,112,Magadi Road,Purple,Friday,0,1,Holiday,1437,1171,39.6,0,1,0,1,0,0
+2025-08-15,6483,113,Hosahalli,Purple,Friday,0,1,Holiday,1306,1107,37.2,0,1,0,1,0,0
+2025-08-15,8728,114,Vijayanagar,Purple,Friday,0,1,Holiday,1646,1434,35.3,0,1,0,1,0,0
+2025-08-15,5939,115,Attiguppe,Purple,Friday,0,1,Holiday,1091,1086,36.7,0,1,0,1,0,0
+2025-08-15,3797,116,Deepanjali Nagar,Purple,Friday,0,1,Holiday,676,659,35.2,0,1,0,1,0,0
+2025-08-15,3489,117,Mysuru Road,Purple,Friday,0,1,Holiday,621,615,35.4,0,1,0,1,0,0
+2025-08-15,2313,118,Nayandahalli,Purple,Friday,0,1,Holiday,300,570,37.6,0,1,0,1,0,0
+2025-08-15,4722,119,Rajarajeshwari Nagar,Purple,Friday,0,1,Holiday,607,1087,35.9,0,1,0,1,0,0
+2025-08-15,3325,120,Jnanabharathi,Purple,Friday,0,1,Holiday,559,569,33.9,0,1,0,1,0,0
+2025-08-15,3303,121,Pattangere,Purple,Friday,0,1,Holiday,677,549,37.1,0,1,0,1,0,0
+2025-08-15,7123,122,Kengeri Bus Terminal,Purple,Friday,0,1,Holiday,1230,1241,34.7,0,1,0,1,0,0
+2025-08-15,4500,123,Kengeri,Purple,Friday,0,1,Holiday,706,880,35.2,0,1,0,1,0,0
+2025-08-15,7210,124,Challaghatta,Purple,Friday,0,1,Holiday,1212,1294,34.8,0,1,0,1,0,0
+2025-08-15,24287,125,Benniganahalli,Purple,Friday,0,1,Holiday,5062,3989,37.3,0,1,0,1,0,0
+2025-08-15,15738,126,Krishnarajapura,Purple,Friday,0,1,Holiday,3070,2652,36.4,0,1,0,1,0,0
+2025-08-15,8445,127,Singayyanapalya,Purple,Friday,0,1,Holiday,855,2173,35.9,0,1,0,1,0,0
+2025-08-15,5349,128,Garudacharpalya,Purple,Friday,0,1,Holiday,805,1093,35.5,0,1,0,1,0,0
+2025-08-15,6323,129,Hoodi,Purple,Friday,0,1,Holiday,930,1359,36.2,0,1,0,1,0,0
+2025-08-15,5559,130,Seetharampalya,Purple,Friday,0,1,Holiday,858,1182,36.7,0,1,0,1,0,0
+2025-08-15,4706,131,Kundalahalli,Purple,Friday,0,1,Holiday,731,951,35.7,0,1,0,1,0,0
+2025-08-15,4177,132,Nallur Halli,Purple,Friday,0,1,Holiday,544,733,30.6,0,1,0,1,0,0
+2025-08-15,1514,133,Sri Sathya Sai Hospital,Purple,Friday,0,1,Holiday,210,328,35.5,0,1,0,1,0,0
+2025-08-15,3384,134,Pattandur Agrahara,Purple,Friday,0,1,Holiday,401,761,34.3,0,1,0,1,0,0
+2025-08-15,10196,135,Kadugodi Tree Park,Purple,Friday,0,1,Holiday,1808,1794,35.3,0,1,0,1,0,0
+2025-08-15,2193,136,Hopefarm Channasandra,Purple,Friday,0,1,Holiday,381,426,36.8,0,1,0,1,0,0
+2025-08-15,7335,137,Whitefield (Kadugodi),Purple,Friday,0,1,Holiday,1444,1265,36.9,0,1,0,1,0,0
+2025-08-15,11341,21,Nagasandra,Green,Friday,0,1,Holiday,1383,3056,39.1,0,0,1,0,0,0
+2025-08-15,11125,22,Dasarahalli,Green,Friday,0,1,Holiday,2234,1744,35.8,0,0,1,0,0,0
+2025-08-15,11037,23,Jalahalli,Green,Friday,0,1,Holiday,1934,1474,30.9,1,0,1,0,0,0
+2025-08-15,1599,24,Peenya Industry,Green,Friday,0,1,Holiday,286,254,33.8,0,0,1,0,0,0
+2025-08-15,2982,25,Peenya,Green,Friday,0,1,Holiday,454,590,35.0,0,0,1,0,0,0
+2025-08-15,7005,26,Yeshwanthpur Industry,Green,Friday,0,1,Holiday,1257,1246,35.7,0,0,1,0,0,0
+2025-08-15,12653,27,Yeshwanthpur,Green,Friday,0,1,Holiday,2245,2057,34.0,0,0,1,0,0,0
+2025-08-15,16791,28,Sandal Soap Factory,Green,Friday,0,1,Holiday,971,5112,36.2,1,0,1,0,0,0
+2025-08-15,17992,29,Mahalakshmi,Green,Friday,0,1,Holiday,1531,4408,33.0,1,0,1,0,0,0
+2025-08-15,9018,210,Rajajinagar,Green,Friday,0,1,Holiday,1533,1799,36.9,0,0,1,0,0,0
+2025-08-15,4707,211,Kuvempu Road,Green,Friday,0,1,Holiday,897,879,37.7,0,0,1,0,0,0
+2025-08-15,5161,212,Srirampura,Green,Friday,0,1,Holiday,969,960,37.4,0,0,1,0,0,0
+2025-08-15,17783,213,Mantri Square Sampige Road,Green,Friday,0,1,Holiday,1580,5278,38.6,0,0,1,0,0,0
+2025-08-15,19124,215,Chickpete,Green,Friday,0,1,Holiday,765,6795,39.5,0,0,1,0,0,0
+2025-08-15,8695,216,KR Market,Green,Friday,0,1,Holiday,1177,2043,37.0,0,0,1,0,0,0
+2025-08-15,9905,217,National College,Green,Friday,0,1,Holiday,1266,2395,37.0,0,0,1,0,0,0
+2025-08-15,10521,218,Lalbagh,Green,Friday,0,1,Holiday,807,3360,39.6,0,0,1,0,0,0
+2025-08-15,7389,219,South End Circle,Green,Friday,0,1,Holiday,668,2538,43.4,0,0,1,0,0,0
+2025-08-15,12182,220,Jayanagar,Green,Friday,0,1,Holiday,1215,3566,39.2,0,0,1,0,0,0
+2025-08-15,9542,221,RV Road,Green,Friday,0,1,Holiday,1007,2283,34.5,0,0,1,0,0,0
+2025-08-15,14382,222,Banashankari,Green,Friday,0,1,Holiday,2180,2561,33.0,0,0,1,0,0,0
+2025-08-15,8756,223,JP Nagar,Green,Friday,0,1,Holiday,1431,1952,38.6,0,0,1,0,0,0
+2025-08-15,8036,224,Puttenahalli,Green,Friday,0,1,Holiday,1461,1441,36.1,0,0,1,0,0,0
+2025-08-15,14295,225,Konanakunte Cross,Green,Friday,0,1,Holiday,1700,3441,36.0,0,0,1,0,0,0
+2025-08-15,4532,226,Doddakallasandra,Green,Friday,0,1,Holiday,570,1148,37.9,0,0,1,0,0,0
+2025-08-15,4543,227,Vajarahalli,Green,Friday,0,1,Holiday,775,883,36.5,0,0,1,0,0,0
+2025-08-15,2518,228,Thalghattapura,Green,Friday,0,1,Holiday,408,435,33.5,0,0,1,0,0,0
+2025-08-15,7404,229,Silk Institute,Green,Friday,0,1,Holiday,1548,1195,37.0,0,0,1,0,0,0
+2025-08-15,1057,230,Manjunatha Nagar,Green,Friday,0,1,Holiday,167,148,29.8,0,0,1,0,0,0
+2025-08-15,3325,231,Chikkabidarakallu,Green,Friday,0,1,Holiday,631,645,38.4,0,0,1,0,0,0
+2025-08-15,7350,232,Madavara,Green,Friday,0,1,Holiday,1457,1257,36.9,0,0,1,0,0,0
+2025-08-15,2885,31,Ragigudda,Yellow,Friday,0,1,Holiday,261,723,34.1,0,2,0,0,1,0
+2025-08-15,3849,32,Jayadeva Hospital,Yellow,Friday,0,1,Holiday,418,1183,41.6,0,2,0,0,1,0
+2025-08-15,4076,33,BTM Layout,Yellow,Friday,0,1,Holiday,558,1013,38.5,0,2,0,0,1,0
+2025-08-15,4783,34,Central Silk Board,Yellow,Friday,0,1,Holiday,702,1089,37.4,0,2,0,0,1,0
+2025-08-15,5088,35,Bommanahalli,Yellow,Friday,0,1,Holiday,755,1170,37.8,0,2,0,0,1,0
+2025-08-15,2896,36,Hongasandra,Yellow,Friday,0,1,Holiday,501,718,42.1,0,2,0,0,1,0
+2025-08-15,4350,37,Kudlu Gate,Yellow,Friday,0,1,Holiday,687,875,35.9,0,2,0,0,1,0
+2025-08-15,2156,38,Singasandra,Yellow,Friday,0,1,Holiday,265,400,30.8,1,2,0,0,1,0
+2025-08-15,5313,39,Hosa Road,Yellow,Friday,0,1,Holiday,920,998,36.1,0,2,0,0,1,0
+2025-08-15,730,310,Beratena Agrahara,Yellow,Friday,0,1,Holiday,94,168,35.9,0,2,0,0,1,0
+2025-08-15,4646,311,Electronic City,Yellow,Friday,0,1,Holiday,660,879,33.1,0,2,0,0,1,0
+2025-08-15,7785,312,Infosys Foundation Konappana Agrahara,Yellow,Friday,0,1,Holiday,1345,1409,35.4,0,2,0,0,1,0
+2025-08-15,3637,313,Huskur Road,Yellow,Friday,0,1,Holiday,523,758,35.2,0,2,0,0,1,0
+2025-08-15,3300,314,Biocon Hebbagodi,Yellow,Friday,0,1,Holiday,651,490,34.6,1,2,0,0,1,0
+2025-08-15,11144,315,Delta Electronics Bommasandra,Yellow,Friday,0,1,Holiday,2151,1867,36.1,1,2,0,0,1,0
+2025-08-16,10892,11,Baiyappanahalli,Purple,Saturday,1,0,Weekend,3347,1583,45.3,0,1,0,1,0,2
+2025-08-16,6104,12,SV Road,Purple,Saturday,1,0,Weekend,1143,1203,38.4,0,1,0,1,0,2
+2025-08-16,17836,13,Indiranagar,Purple,Saturday,1,0,Weekend,2348,4942,40.9,0,1,0,1,0,2
+2025-08-16,8254,14,Halasuru,Purple,Saturday,1,0,Weekend,1865,1866,45.2,0,1,0,1,0,2
+2025-08-16,6687,15,Trinity,Purple,Saturday,1,0,Weekend,521,2681,47.9,0,1,0,1,0,2
+2025-08-16,22131,16,MG Road,Purple,Saturday,1,0,Weekend,859,7510,37.8,0,1,0,1,0,2
+2025-08-16,10916,17,Cubbon Park,Purple,Saturday,1,0,Weekend,692,4435,47.0,0,1,0,1,0,2
+2025-08-16,10583,18,Vidhana Soudha,Purple,Saturday,1,0,Weekend,625,4720,50.5,0,1,0,1,0,2
+2025-08-16,11052,19,Sir.M. Visveshwaraya,Purple,Saturday,1,0,Weekend,627,4146,43.2,0,1,0,1,0,2
+2025-08-16,37302,110,Kempegowda,Purple,Saturday,1,0,Weekend,6248,8623,39.9,0,1,0,1,0,2
+2025-08-16,11420,111,Bangalore City Station,Purple,Saturday,1,0,Weekend,2536,2372,43.0,0,1,0,1,0,2
+2025-08-16,6538,112,Magadi Road,Purple,Saturday,1,0,Weekend,2210,1088,50.4,0,1,0,1,0,2
+2025-08-16,7268,113,Hosahalli,Purple,Saturday,1,0,Weekend,2438,1335,51.9,0,1,0,1,0,2
+2025-08-16,9534,114,Vijayanagar,Purple,Saturday,1,0,Weekend,2883,1621,47.2,0,1,0,1,0,2
+2025-08-16,6707,115,Attiguppe,Purple,Saturday,1,0,Weekend,2082,1116,47.7,0,1,0,1,0,2
+2025-08-16,3902,116,Deepanjali Nagar,Purple,Saturday,1,0,Weekend,1047,679,44.2,0,1,0,1,0,2
+2025-08-16,3817,117,Mysuru Road,Purple,Saturday,1,0,Weekend,1116,669,46.8,0,1,0,1,0,2
+2025-08-16,1933,118,Nayandahalli,Purple,Saturday,1,0,Weekend,434,476,47.1,1,1,0,1,0,2
+2025-08-16,4633,119,Rajarajeshwari Nagar,Purple,Saturday,1,0,Weekend,971,997,42.5,0,1,0,1,0,2
+2025-08-16,3408,120,Jnanabharathi,Purple,Saturday,1,0,Weekend,1013,534,45.4,0,1,0,1,0,2
+2025-08-16,3511,121,Pattangere,Purple,Saturday,1,0,Weekend,907,614,43.3,0,1,0,1,0,2
+2025-08-16,6310,122,Kengeri Bus Terminal,Purple,Saturday,1,0,Weekend,1472,1139,41.4,0,1,0,1,0,2
+2025-08-16,4984,123,Kengeri,Purple,Saturday,1,0,Weekend,1141,995,42.9,0,1,0,1,0,2
+2025-08-16,6885,124,Challaghatta,Purple,Saturday,1,0,Weekend,1285,1684,43.1,0,1,0,1,0,2
+2025-08-16,22718,125,Benniganahalli,Purple,Saturday,1,0,Weekend,5865,4124,44.0,0,1,0,1,0,2
+2025-08-16,15027,126,Krishnarajapura,Purple,Saturday,1,0,Weekend,3458,2438,39.2,0,1,0,1,0,2
+2025-08-16,7385,127,Singayyanapalya,Purple,Saturday,1,0,Weekend,1095,2132,43.7,0,1,0,1,0,2
+2025-08-16,4844,128,Garudacharpalya,Purple,Saturday,1,0,Weekend,873,1193,42.7,0,1,0,1,0,2
+2025-08-16,6063,129,Hoodi,Purple,Saturday,1,0,Weekend,1125,1348,40.8,0,1,0,1,0,2
+2025-08-16,5383,130,Seetharampalya,Purple,Saturday,1,0,Weekend,833,1319,40.0,0,1,0,1,0,2
+2025-08-16,4527,131,Kundalahalli,Purple,Saturday,1,0,Weekend,749,1031,39.3,0,1,0,1,0,2
+2025-08-16,5007,132,Nallur Halli,Purple,Saturday,1,0,Weekend,595,1204,35.9,0,1,0,1,0,2
+2025-08-16,2132,133,Sri Sathya Sai Hospital,Purple,Saturday,1,0,Weekend,240,625,40.6,0,1,0,1,0,2
+2025-08-16,3402,134,Pattandur Agrahara,Purple,Saturday,1,0,Weekend,403,1025,42.0,0,1,0,1,0,2
+2025-08-16,8924,135,Kadugodi Tree Park,Purple,Saturday,1,0,Weekend,1964,1796,42.1,0,1,0,1,0,2
+2025-08-16,1942,136,Hopefarm Channasandra,Purple,Saturday,1,0,Weekend,425,417,43.4,0,1,0,1,0,2
+2025-08-16,6905,137,Whitefield (Kadugodi),Purple,Saturday,1,0,Weekend,1906,1085,43.3,0,1,0,1,0,2
+2025-08-16,11676,21,Nagasandra,Green,Saturday,1,0,Weekend,2366,2923,45.3,0,0,1,0,0,2
+2025-08-16,11352,22,Dasarahalli,Green,Saturday,1,0,Weekend,3296,1870,45.5,0,0,1,0,0,2
+2025-08-16,8449,23,Jalahalli,Green,Saturday,1,0,Weekend,1849,1744,42.5,0,0,1,0,0,2
+2025-08-16,1848,24,Peenya Industry,Green,Saturday,1,0,Weekend,396,471,46.9,0,0,1,0,0,2
+2025-08-16,3248,25,Peenya,Green,Saturday,1,0,Weekend,722,770,45.9,0,0,1,0,0,2
+2025-08-16,7340,26,Yeshwanthpur Industry,Green,Saturday,1,0,Weekend,1425,1859,44.7,0,0,1,0,0,2
+2025-08-16,14969,27,Yeshwanthpur,Green,Saturday,1,0,Weekend,3043,2204,35.1,0,0,1,0,0,2
+2025-08-16,18016,28,Sandal Soap Factory,Green,Saturday,1,0,Weekend,1156,5289,35.8,1,0,1,0,0,2
+2025-08-16,24881,29,Mahalakshmi,Green,Saturday,1,0,Weekend,3585,3060,26.7,1,0,1,0,0,2
+2025-08-16,10481,210,Rajajinagar,Green,Saturday,1,0,Weekend,2244,2398,44.3,0,0,1,0,0,2
+2025-08-16,5155,211,Kuvempu Road,Green,Saturday,1,0,Weekend,1465,914,46.1,0,0,1,0,0,2
+2025-08-16,5639,212,Srirampura,Green,Saturday,1,0,Weekend,1393,1259,47.0,0,0,1,0,0,2
+2025-08-16,17558,213,Mantri Square Sampige Road,Green,Saturday,1,0,Weekend,1857,5674,42.9,0,0,1,0,0,2
+2025-08-16,17638,215,Chickpete,Green,Saturday,1,0,Weekend,805,6358,40.6,0,0,1,0,0,2
+2025-08-16,9601,216,KR Market,Green,Saturday,1,0,Weekend,1181,2780,41.3,0,0,1,0,0,2
+2025-08-16,11508,217,National College,Green,Saturday,1,0,Weekend,1621,2763,38.1,0,0,1,0,0,2
+2025-08-16,10008,218,Lalbagh,Green,Saturday,1,0,Weekend,778,3307,40.8,0,0,1,0,0,2
+2025-08-16,7119,219,South End Circle,Green,Saturday,1,0,Weekend,794,2179,41.8,0,0,1,0,0,2
+2025-08-16,13395,220,Jayanagar,Green,Saturday,1,0,Weekend,1361,4010,40.1,0,0,1,0,0,2
+2025-08-16,8864,221,RV Road,Green,Saturday,1,0,Weekend,1198,2366,40.2,0,0,1,0,0,2
+2025-08-16,11409,222,Banashankari,Green,Saturday,1,0,Weekend,2317,2328,40.7,0,0,1,0,0,2
+2025-08-16,8960,223,JP Nagar,Green,Saturday,1,0,Weekend,1918,1914,42.8,0,0,1,0,0,2
+2025-08-16,8236,224,Puttenahalli,Green,Saturday,1,0,Weekend,2244,1590,46.6,0,0,1,0,0,2
+2025-08-16,13724,225,Konanakunte Cross,Green,Saturday,1,0,Weekend,2358,3246,40.8,0,0,1,0,0,2
+2025-08-16,6020,226,Doddakallasandra,Green,Saturday,1,0,Weekend,1074,1290,39.3,0,0,1,0,0,2
+2025-08-16,4476,227,Vajarahalli,Green,Saturday,1,0,Weekend,1074,935,44.9,0,0,1,0,0,2
+2025-08-16,2446,228,Thalghattapura,Green,Saturday,1,0,Weekend,626,468,44.7,0,0,1,0,0,2
+2025-08-16,6914,229,Silk Institute,Green,Saturday,1,0,Weekend,1582,1535,45.1,0,0,1,0,0,2
+2025-08-16,1276,230,Manjunatha Nagar,Green,Saturday,1,0,Weekend,325,214,42.2,0,0,1,0,0,2
+2025-08-16,3891,231,Chikkabidarakallu,Green,Saturday,1,0,Weekend,1186,677,47.9,0,0,1,0,0,2
+2025-08-16,7039,232,Madavara,Green,Saturday,1,0,Weekend,1811,1351,44.9,0,0,1,0,0,2
+2025-08-16,2936,31,Ragigudda,Yellow,Saturday,1,0,Weekend,236,762,34.0,0,2,0,0,1,2
+2025-08-16,4002,32,Jayadeva Hospital,Yellow,Saturday,1,0,Weekend,412,1114,38.1,0,2,0,0,1,2
+2025-08-16,4461,33,BTM Layout,Yellow,Saturday,1,0,Weekend,678,1039,38.5,0,2,0,0,1,2
+2025-08-16,4768,34,Central Silk Board,Yellow,Saturday,1,0,Weekend,566,1143,35.8,0,2,0,0,1,2
+2025-08-16,4649,35,Bommanahalli,Yellow,Saturday,1,0,Weekend,724,1074,38.7,0,2,0,0,1,2
+2025-08-16,2967,36,Hongasandra,Yellow,Saturday,1,0,Weekend,403,707,37.4,0,2,0,0,1,2
+2025-08-16,3760,37,Kudlu Gate,Yellow,Saturday,1,0,Weekend,595,932,40.6,0,2,0,0,1,2
+2025-08-16,1596,38,Singasandra,Yellow,Saturday,1,0,Weekend,240,307,34.3,0,2,0,0,1,2
+2025-08-16,4541,39,Hosa Road,Yellow,Saturday,1,0,Weekend,820,842,36.6,0,2,0,0,1,2
+2025-08-16,641,310,Beratena Agrahara,Yellow,Saturday,1,0,Weekend,97,159,39.9,0,2,0,0,1,2
+2025-08-16,4165,311,Electronic City,Yellow,Saturday,1,0,Weekend,675,799,35.4,0,2,0,0,1,2
+2025-08-16,6523,312,Infosys Foundation Konappana Agrahara,Yellow,Saturday,1,0,Weekend,1171,1312,38.1,0,2,0,0,1,2
+2025-08-16,2714,313,Huskur Road,Yellow,Saturday,1,0,Weekend,413,609,37.7,0,2,0,0,1,2
+2025-08-16,1721,314,Biocon Hebbagodi,Yellow,Saturday,1,0,Weekend,333,362,40.4,0,2,0,0,1,2
+2025-08-16,7852,315,Delta Electronics Bommasandra,Yellow,Saturday,1,0,Weekend,1585,1588,40.4,0,2,0,0,1,2
+2025-08-17,8581,11,Baiyappanahalli,Purple,Sunday,1,0,Weekend,1615,1253,33.4,0,1,0,1,0,2
+2025-08-17,4712,12,SV Road,Purple,Sunday,1,0,Weekend,801,873,35.5,0,1,0,1,0,2
+2025-08-17,12633,13,Indiranagar,Purple,Sunday,1,0,Weekend,1360,3127,35.5,0,1,0,1,0,2
+2025-08-17,4993,14,Halasuru,Purple,Sunday,1,0,Weekend,890,1000,37.9,0,1,0,1,0,2
+2025-08-17,3326,15,Trinity,Purple,Sunday,1,0,Weekend,278,905,35.6,0,1,0,1,0,2
+2025-08-17,16152,16,MG Road,Purple,Sunday,1,0,Weekend,469,5793,38.8,1,1,0,1,0,2
+2025-08-17,7678,17,Cubbon Park,Purple,Sunday,1,0,Weekend,579,2687,42.5,0,1,0,1,0,2
+2025-08-17,5607,18,Vidhana Soudha,Purple,Sunday,1,0,Weekend,365,2066,43.4,0,1,0,1,0,2
+2025-08-17,3392,19,Sir.M. Visveshwaraya,Purple,Sunday,1,0,Weekend,286,966,36.9,0,1,0,1,0,2
+2025-08-17,41241,110,Kempegowda,Purple,Sunday,1,0,Weekend,6208,9390,37.8,0,1,0,1,0,2
+2025-08-17,13057,111,Bangalore City Station,Purple,Sunday,1,0,Weekend,1726,3642,41.1,0,1,0,1,0,2
+2025-08-17,4535,112,Magadi Road,Purple,Sunday,1,0,Weekend,905,870,39.1,0,1,0,1,0,2
+2025-08-17,5067,113,Hosahalli,Purple,Sunday,1,0,Weekend,815,864,33.1,0,1,0,1,0,2
+2025-08-17,6792,114,Vijayanagar,Purple,Sunday,1,0,Weekend,1123,1450,37.9,0,1,0,1,0,2
+2025-08-17,4537,115,Attiguppe,Purple,Sunday,1,0,Weekend,787,910,37.4,0,1,0,1,0,2
+2025-08-17,3220,116,Deepanjali Nagar,Purple,Sunday,1,0,Weekend,494,675,36.3,0,1,0,1,0,2
+2025-08-17,2964,117,Mysuru Road,Purple,Sunday,1,0,Weekend,494,626,37.8,0,1,0,1,0,2
+2025-08-17,1690,118,Nayandahalli,Purple,Sunday,1,0,Weekend,225,454,40.2,1,1,0,1,0,2
+2025-08-17,4150,119,Rajarajeshwari Nagar,Purple,Sunday,1,0,Weekend,471,989,35.2,0,1,0,1,0,2
+2025-08-17,2752,120,Jnanabharathi,Purple,Sunday,1,0,Weekend,536,525,38.6,0,1,0,1,0,2
+2025-08-17,2518,121,Pattangere,Purple,Sunday,1,0,Weekend,392,559,37.8,0,1,0,1,0,2
+2025-08-17,7054,122,Kengeri Bus Terminal,Purple,Sunday,1,0,Weekend,1089,1646,38.8,0,1,0,1,0,2
+2025-08-17,6726,123,Kengeri,Purple,Sunday,1,0,Weekend,630,1721,35.0,0,1,0,1,0,2
+2025-08-17,6161,124,Challaghatta,Purple,Sunday,1,0,Weekend,797,1509,37.4,0,1,0,1,0,2
+2025-08-17,19378,125,Benniganahalli,Purple,Sunday,1,0,Weekend,3493,3784,37.6,0,1,0,1,0,2
+2025-08-17,12331,126,Krishnarajapura,Purple,Sunday,1,0,Weekend,1881,1992,31.4,0,1,0,1,0,2
+2025-08-17,5681,127,Singayyanapalya,Purple,Sunday,1,0,Weekend,648,1551,38.7,1,1,0,1,0,2
+2025-08-17,3612,128,Garudacharpalya,Purple,Sunday,1,0,Weekend,585,703,35.7,0,1,0,1,0,2
+2025-08-17,4769,129,Hoodi,Purple,Sunday,1,0,Weekend,744,1091,38.5,0,1,0,1,0,2
+2025-08-17,3869,130,Seetharampalya,Purple,Sunday,1,0,Weekend,508,870,35.6,0,1,0,1,0,2
+2025-08-17,2892,131,Kundalahalli,Purple,Sunday,1,0,Weekend,433,584,35.2,0,1,0,1,0,2
+2025-08-17,2610,132,Nallur Halli,Purple,Sunday,1,0,Weekend,415,490,34.7,0,1,0,1,0,2
+2025-08-17,1044,133,Sri Sathya Sai Hospital,Purple,Sunday,1,0,Weekend,157,289,42.7,0,1,0,1,0,2
+2025-08-17,2121,134,Pattandur Agrahara,Purple,Sunday,1,0,Weekend,255,600,40.3,0,1,0,1,0,2
+2025-08-17,6767,135,Kadugodi Tree Park,Purple,Sunday,1,0,Weekend,1109,1377,36.7,0,1,0,1,0,2
+2025-08-17,1494,136,Hopefarm Channasandra,Purple,Sunday,1,0,Weekend,255,278,35.7,0,1,0,1,0,2
+2025-08-17,5800,137,Whitefield (Kadugodi),Purple,Sunday,1,0,Weekend,1046,1140,37.7,0,1,0,1,0,2
+2025-08-17,10764,21,Nagasandra,Green,Sunday,1,0,Weekend,1177,2874,37.6,0,0,1,0,0,2
+2025-08-17,9834,22,Dasarahalli,Green,Sunday,1,0,Weekend,1781,1859,37.0,0,0,1,0,0,2
+2025-08-17,7786,23,Jalahalli,Green,Sunday,1,0,Weekend,1324,1353,34.4,0,0,1,0,0,2
+2025-08-17,1073,24,Peenya Industry,Green,Sunday,1,0,Weekend,188,203,36.4,0,0,1,0,0,2
+2025-08-17,2366,25,Peenya,Green,Sunday,1,0,Weekend,363,505,36.7,0,0,1,0,0,2
+2025-08-17,6783,26,Yeshwanthpur Industry,Green,Sunday,1,0,Weekend,920,1463,35.1,0,0,1,0,0,2
+2025-08-17,16022,27,Yeshwanthpur,Green,Sunday,1,0,Weekend,2459,2469,30.8,0,0,1,0,0,2
+2025-08-17,12384,28,Sandal Soap Factory,Green,Sunday,1,0,Weekend,754,3759,36.4,0,0,1,0,0,2
+2025-08-17,12381,29,Mahalakshmi,Green,Sunday,1,0,Weekend,1208,2957,33.6,0,0,1,0,0,2
+2025-08-17,7636,210,Rajajinagar,Green,Sunday,1,0,Weekend,1239,1644,37.8,0,0,1,0,0,2
+2025-08-17,3648,211,Kuvempu Road,Green,Sunday,1,0,Weekend,695,701,38.3,0,0,1,0,0,2
+2025-08-17,4040,212,Srirampura,Green,Sunday,1,0,Weekend,790,873,41.2,0,0,1,0,0,2
+2025-08-17,15023,213,Mantri Square Sampige Road,Green,Sunday,1,0,Weekend,1079,4808,39.2,0,0,1,0,0,2
+2025-08-17,21547,215,Chickpete,Green,Sunday,1,0,Weekend,1976,6000,37.0,0,0,1,0,0,2
+2025-08-17,7196,216,KR Market,Green,Sunday,1,0,Weekend,829,1785,36.3,0,0,1,0,0,2
+2025-08-17,7164,217,National College,Green,Sunday,1,0,Weekend,852,1839,37.6,0,0,1,0,0,2
+2025-08-17,8774,218,Lalbagh,Green,Sunday,1,0,Weekend,549,2824,38.4,0,0,1,0,0,2
+2025-08-17,4401,219,South End Circle,Green,Sunday,1,0,Weekend,518,1051,35.7,0,0,1,0,0,2
+2025-08-17,10094,220,Jayanagar,Green,Sunday,1,0,Weekend,810,2982,37.6,0,0,1,0,0,2
+2025-08-17,7161,221,RV Road,Green,Sunday,1,0,Weekend,801,1727,35.3,0,0,1,0,0,2
+2025-08-17,8960,222,Banashankari,Green,Sunday,1,0,Weekend,1397,1991,37.8,0,0,1,0,0,2
+2025-08-17,6856,223,JP Nagar,Green,Sunday,1,0,Weekend,1050,1506,37.3,0,0,1,0,0,2
+2025-08-17,6198,224,Puttenahalli,Green,Sunday,1,0,Weekend,1145,1259,38.8,0,0,1,0,0,2
+2025-08-17,11702,225,Konanakunte Cross,Green,Sunday,1,0,Weekend,1324,3058,37.4,0,0,1,0,0,2
+2025-08-17,3974,226,Doddakallasandra,Green,Sunday,1,0,Weekend,568,970,38.7,0,0,1,0,0,2
+2025-08-17,3917,227,Vajarahalli,Green,Sunday,1,0,Weekend,671,906,40.3,0,0,1,0,0,2
+2025-08-17,1951,228,Thalghattapura,Green,Sunday,1,0,Weekend,343,397,37.9,0,0,1,0,0,2
+2025-08-17,6752,229,Silk Institute,Green,Sunday,1,0,Weekend,1089,1713,41.5,0,0,1,0,0,2
+2025-08-17,1192,230,Manjunatha Nagar,Green,Sunday,1,0,Weekend,204,257,38.7,0,0,1,0,0,2
+2025-08-17,3163,231,Chikkabidarakallu,Green,Sunday,1,0,Weekend,590,677,40.1,0,0,1,0,0,2
+2025-08-17,10405,232,Madavara,Green,Sunday,1,0,Weekend,1211,2262,33.4,1,0,1,0,0,2
+2025-08-17,1928,31,Ragigudda,Yellow,Sunday,1,0,Weekend,157,569,37.7,0,2,0,0,1,2
+2025-08-17,3061,32,Jayadeva Hospital,Yellow,Sunday,1,0,Weekend,302,858,37.9,0,2,0,0,1,2
+2025-08-17,3412,33,BTM Layout,Yellow,Sunday,1,0,Weekend,442,781,35.8,0,2,0,0,1,2
+2025-08-17,4054,34,Central Silk Board,Yellow,Sunday,1,0,Weekend,454,980,35.4,1,2,0,0,1,2
+2025-08-17,4076,35,Bommanahalli,Yellow,Sunday,1,0,Weekend,550,1005,38.2,0,2,0,0,1,2
+2025-08-17,2330,36,Hongasandra,Yellow,Sunday,1,0,Weekend,276,578,36.7,0,2,0,0,1,2
+2025-08-17,3285,37,Kudlu Gate,Yellow,Sunday,1,0,Weekend,515,712,37.4,0,2,0,0,1,2
+2025-08-17,1573,38,Singasandra,Yellow,Sunday,1,0,Weekend,175,379,35.2,0,2,0,0,1,2
+2025-08-17,4350,39,Hosa Road,Yellow,Sunday,1,0,Weekend,630,936,36.0,0,2,0,0,1,2
+2025-08-17,695,310,Beratena Agrahara,Yellow,Sunday,1,0,Weekend,116,165,40.4,0,2,0,0,1,2
+2025-08-17,3229,311,Electronic City,Yellow,Sunday,1,0,Weekend,458,736,37.0,0,2,0,0,1,2
+2025-08-17,5538,312,Infosys Foundation Konappana Agrahara,Yellow,Sunday,1,0,Weekend,826,1239,37.3,0,2,0,0,1,2
+2025-08-17,2761,313,Huskur Road,Yellow,Sunday,1,0,Weekend,377,669,37.9,0,2,0,0,1,2
+2025-08-17,1788,314,Biocon Hebbagodi,Yellow,Sunday,1,0,Weekend,331,392,40.4,0,2,0,0,1,2
+2025-08-17,7414,315,Delta Electronics Bommasandra,Yellow,Sunday,1,0,Weekend,1229,1517,37.0,0,2,0,0,1,2
+2025-08-18,15415,11,Baiyappanahalli,Purple,Monday,0,0,Weekday,6998,2821,63.7,0,1,0,1,0,1
+2025-08-18,10120,12,SV Road,Purple,Monday,0,0,Weekday,2284,3433,56.5,0,1,0,1,0,1
+2025-08-18,23118,13,Indiranagar,Purple,Monday,0,0,Weekday,4725,8795,58.5,0,1,0,1,0,1
+2025-08-18,9460,14,Halasuru,Purple,Monday,0,0,Weekday,3502,1905,57.2,0,1,0,1,0,1
+2025-08-18,14604,15,Trinity,Purple,Monday,0,0,Weekday,935,8861,67.1,0,1,0,1,0,1
+2025-08-18,20629,16,MG Road,Purple,Monday,0,0,Weekday,1219,9342,51.2,0,1,0,1,0,1
+2025-08-18,15478,17,Cubbon Park,Purple,Monday,0,0,Weekday,1429,7789,59.6,0,1,0,1,0,1
+2025-08-18,14474,18,Vidhana Soudha,Purple,Monday,0,0,Weekday,938,7228,56.4,0,1,0,1,0,1
+2025-08-18,15269,19,Sir.M. Visveshwaraya,Purple,Monday,0,0,Weekday,1020,6180,47.2,0,1,0,1,0,1
+2025-08-18,42229,110,Kempegowda,Purple,Monday,0,0,Weekday,8772,7960,39.6,0,1,0,1,0,1
+2025-08-18,16951,111,Bangalore City Station,Purple,Monday,0,0,Weekday,5582,2294,46.5,1,1,0,1,0,1
+2025-08-18,8259,112,Magadi Road,Purple,Monday,0,0,Weekday,3784,1101,59.1,0,1,0,1,0,1
+2025-08-18,11421,113,Hosahalli,Purple,Monday,0,0,Weekday,5487,1409,60.4,0,1,0,1,0,1
+2025-08-18,12634,114,Vijayanagar,Purple,Monday,0,0,Weekday,5958,1510,59.1,0,1,0,1,0,1
+2025-08-18,9501,115,Attiguppe,Purple,Monday,0,0,Weekday,4733,963,60.0,0,1,0,1,0,1
+2025-08-18,5388,116,Deepanjali Nagar,Purple,Monday,0,0,Weekday,2061,634,50.0,0,1,0,1,0,1
+2025-08-18,7422,117,Mysuru Road,Purple,Monday,0,0,Weekday,3717,912,62.4,0,1,0,1,0,1
+2025-08-18,2465,118,Nayandahalli,Purple,Monday,0,0,Weekday,799,436,50.1,0,1,0,1,0,1
+2025-08-18,6627,119,Rajarajeshwari Nagar,Purple,Monday,0,0,Weekday,2613,1052,55.3,0,1,0,1,0,1
+2025-08-18,5117,120,Jnanabharathi,Purple,Monday,0,0,Weekday,2317,588,56.8,0,1,0,1,0,1
+2025-08-18,6998,121,Pattangere,Purple,Monday,0,0,Weekday,1728,1632,48.0,0,1,0,1,0,1
+2025-08-18,8509,122,Kengeri Bus Terminal,Purple,Monday,0,0,Weekday,2782,1220,47.0,0,1,0,1,0,1
+2025-08-18,8242,123,Kengeri,Purple,Monday,0,0,Weekday,3257,1177,53.8,1,1,0,1,0,1
+2025-08-18,6217,124,Challaghatta,Purple,Monday,0,0,Weekday,1879,1270,50.7,0,1,0,1,0,1
+2025-08-18,29889,125,Benniganahalli,Purple,Monday,0,0,Weekday,10483,5014,51.8,0,1,0,1,0,1
+2025-08-18,21732,126,Krishnarajapura,Purple,Monday,0,0,Weekday,7223,4046,51.9,0,1,0,1,0,1
+2025-08-18,7684,127,Singayyanapalya,Purple,Monday,0,0,Weekday,2060,2173,55.1,0,1,0,1,0,1
+2025-08-18,8118,128,Garudacharpalya,Purple,Monday,0,0,Weekday,1396,3445,59.6,0,1,0,1,0,1
+2025-08-18,6917,129,Hoodi,Purple,Monday,0,0,Weekday,2117,1938,58.6,0,1,0,1,0,1
+2025-08-18,9297,130,Seetharampalya,Purple,Monday,0,0,Weekday,1466,3942,58.2,0,1,0,1,0,1
+2025-08-18,8520,131,Kundalahalli,Purple,Monday,0,0,Weekday,763,3695,52.3,0,1,0,1,0,1
+2025-08-18,8696,132,Nallur Halli,Purple,Monday,0,0,Weekday,941,3853,55.1,0,1,0,1,0,1
+2025-08-18,10829,133,Sri Sathya Sai Hospital,Purple,Monday,0,0,Weekday,412,5485,54.5,0,1,0,1,0,1
+2025-08-18,13009,134,Pattandur Agrahara,Purple,Monday,0,0,Weekday,646,6080,51.7,0,1,0,1,0,1
+2025-08-18,11667,135,Kadugodi Tree Park,Purple,Monday,0,0,Weekday,5209,1589,58.3,0,1,0,1,0,1
+2025-08-18,2708,136,Hopefarm Channasandra,Purple,Monday,0,0,Weekday,1346,409,64.8,0,1,0,1,0,1
+2025-08-18,9880,137,Whitefield (Kadugodi),Purple,Monday,0,0,Weekday,4556,1087,57.1,0,1,0,1,0,1
+2025-08-18,12662,21,Nagasandra,Green,Monday,0,0,Weekday,5701,1868,59.8,0,0,1,0,0,1
+2025-08-18,13279,22,Dasarahalli,Green,Monday,0,0,Weekday,5954,1568,56.6,0,0,1,0,0,1
+2025-08-18,9368,23,Jalahalli,Green,Monday,0,0,Weekday,3304,1706,53.5,0,0,1,0,0,1
+2025-08-18,2646,24,Peenya Industry,Green,Monday,0,0,Weekday,889,806,64.1,0,0,1,0,0,1
+2025-08-18,4903,25,Peenya,Green,Monday,0,0,Weekday,1920,1159,62.8,0,0,1,0,0,1
+2025-08-18,10403,26,Yeshwanthpur Industry,Green,Monday,0,0,Weekday,2735,2485,50.2,1,0,1,0,0,1
+2025-08-18,21823,27,Yeshwanthpur,Green,Monday,0,0,Weekday,5697,2909,39.4,1,0,1,0,0,1
+2025-08-18,11320,28,Sandal Soap Factory,Green,Monday,0,0,Weekday,1847,3936,51.1,0,0,1,0,0,1
+2025-08-18,9299,29,Mahalakshmi,Green,Monday,0,0,Weekday,3284,1891,55.7,0,0,1,0,0,1
+2025-08-18,11921,210,Rajajinagar,Green,Monday,0,0,Weekday,4002,2454,54.2,0,0,1,0,0,1
+2025-08-18,5810,211,Kuvempu Road,Green,Monday,0,0,Weekday,2544,838,58.2,0,0,1,0,0,1
+2025-08-18,6354,212,Srirampura,Green,Monday,0,0,Weekday,2509,1191,58.2,0,0,1,0,0,1
+2025-08-18,16190,213,Mantri Square Sampige Road,Green,Monday,0,0,Weekday,3000,5109,50.1,0,0,1,0,0,1
+2025-08-18,11572,215,Chickpete,Green,Monday,0,0,Weekday,855,4035,42.3,0,0,1,0,0,1
+2025-08-18,10485,216,KR Market,Green,Monday,0,0,Weekday,1506,2883,41.9,0,0,1,0,0,1
+2025-08-18,13566,217,National College,Green,Monday,0,0,Weekday,2839,3396,46.0,0,0,1,0,0,1
+2025-08-18,7558,218,Lalbagh,Green,Monday,0,0,Weekday,929,3128,53.7,0,0,1,0,0,1
+2025-08-18,9456,219,South End Circle,Green,Monday,0,0,Weekday,1221,3426,49.1,0,0,1,0,0,1
+2025-08-18,13824,220,Jayanagar,Green,Monday,0,0,Weekday,2149,4362,47.1,0,0,1,0,0,1
+2025-08-18,9356,221,RV Road,Green,Monday,0,0,Weekday,2130,2711,51.7,0,0,1,0,0,1
+2025-08-18,11616,222,Banashankari,Green,Monday,0,0,Weekday,3241,2900,52.9,0,0,1,0,0,1
+2025-08-18,10216,223,JP Nagar,Green,Monday,0,0,Weekday,3729,2215,58.2,0,0,1,0,0,1
+2025-08-18,10269,224,Puttenahalli,Green,Monday,0,0,Weekday,4472,1668,59.8,0,0,1,0,0,1
+2025-08-18,11966,225,Konanakunte Cross,Green,Monday,0,0,Weekday,4161,2038,51.8,0,0,1,0,0,1
+2025-08-18,5428,226,Doddakallasandra,Green,Monday,0,0,Weekday,2297,885,58.6,0,0,1,0,0,1
+2025-08-18,5507,227,Vajarahalli,Green,Monday,0,0,Weekday,2094,794,52.4,0,0,1,0,0,1
+2025-08-18,3119,228,Thalghattapura,Green,Monday,0,0,Weekday,1252,479,55.5,0,0,1,0,0,1
+2025-08-18,7654,229,Silk Institute,Green,Monday,0,0,Weekday,2479,1405,50.7,0,0,1,0,0,1
+2025-08-18,1857,230,Manjunatha Nagar,Green,Monday,0,0,Weekday,822,270,58.8,1,0,1,0,0,1
+2025-08-18,4817,231,Chikkabidarakallu,Green,Monday,0,0,Weekday,2361,454,58.4,0,0,1,0,0,1
+2025-08-18,9213,232,Madavara,Green,Monday,0,0,Weekday,3780,1311,55.3,1,0,1,0,0,1
+2025-08-18,2271,31,Ragigudda,Yellow,Monday,0,0,Weekday,336,681,44.8,0,2,0,0,1,1
+2025-08-18,4461,32,Jayadeva Hospital,Yellow,Monday,0,0,Weekday,660,1595,50.5,0,2,0,0,1,1
+2025-08-18,3025,33,BTM Layout,Yellow,Monday,0,0,Weekday,966,612,52.2,0,2,0,0,1,1
+2025-08-18,4902,34,Central Silk Board,Yellow,Monday,0,0,Weekday,941,1625,52.3,0,2,0,0,1,1
+2025-08-18,4116,35,Bommanahalli,Yellow,Monday,0,0,Weekday,1207,1031,54.4,0,2,0,0,1,1
+2025-08-18,2669,36,Hongasandra,Yellow,Monday,0,0,Weekday,485,860,50.4,0,2,0,0,1,1
+2025-08-18,3207,37,Kudlu Gate,Yellow,Monday,0,0,Weekday,760,944,53.1,0,2,0,0,1,1
+2025-08-18,1246,38,Singasandra,Yellow,Monday,0,0,Weekday,354,291,51.8,0,2,0,0,1,1
+2025-08-18,3109,39,Hosa Road,Yellow,Monday,0,0,Weekday,1039,605,52.9,0,2,0,0,1,1
+2025-08-18,640,310,Beratena Agrahara,Yellow,Monday,0,0,Weekday,154,210,56.9,0,2,0,0,1,1
+2025-08-18,2761,311,Electronic City,Yellow,Monday,0,0,Weekday,599,674,46.1,0,2,0,0,1,1
+2025-08-18,5534,312,Infosys Foundation Konappana Agrahara,Yellow,Monday,0,0,Weekday,1167,1579,49.6,0,2,0,0,1,1
+2025-08-18,1954,313,Huskur Road,Yellow,Monday,0,0,Weekday,519,482,51.2,0,2,0,0,1,1
+2025-08-18,1461,314,Biocon Hebbagodi,Yellow,Monday,0,0,Weekday,418,331,51.3,0,2,0,0,1,1
+2025-08-18,5941,315,Delta Electronics Bommasandra,Yellow,Monday,0,0,Weekday,1366,1641,50.6,0,2,0,0,1,1

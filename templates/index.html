@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public Transportation Data Analysis</title>
+<style>
+  :root { --bg:#f5f7fa; --card:#fff; --ink:#1d2433; --muted:#667085; --accent:#2f5bea; --line:#e4e7ec; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:#16213e; color:#fff; padding:28px 5vw; }
+  header h1 { margin:0 0 4px; font-size:1.7rem; }
+  header p { margin:0; color:#b8c1d9; }
+  nav { display:flex; gap:6px; padding:10px 5vw; background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5; flex-wrap:wrap; }
+  nav a { color:var(--muted); text-decoration:none; padding:6px 12px; border-radius:6px; font-size:.9rem; }
+  nav a:hover { background:var(--bg); color:var(--ink); }
+  main { padding:24px 5vw 60px; max-width:1300px; margin:auto; }
+  section { margin-bottom:40px; }
+  h2 { font-size:1.2rem; margin:0 0 14px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:14px; }
+  .kpi, .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; }
+  .kpi b { display:block; font-size:1.6rem; }
+  .kpi span { color:var(--muted); font-size:.85rem; }
+  .insights li { margin:6px 0; }
+  .charts { display:grid; grid-template-columns:repeat(auto-fit,minmax(380px,1fr)); gap:16px; }
+  .charts img { width:100%; border-radius:6px; }
+  .charts figcaption { color:var(--muted); font-size:.85rem; margin-top:6px; }
+  figure { margin:0; }
+  table { border-collapse:collapse; width:100%; font-size:.85rem; }
+  th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { background:#f9fafb; color:var(--muted); font-weight:600; }
+  .scroll { overflow-x:auto; }
+  details { margin-bottom:10px; }
+  summary { cursor:pointer; font-weight:600; padding:8px 0; }
+  pre { background:#0f172a; color:#cbd5e1; padding:12px; border-radius:8px; overflow-x:auto; font-size:.8rem; }
+  select, button { padding:7px 12px; border:1px solid var(--line); border-radius:6px; background:#fff; font:inherit; }
+  button { cursor:pointer; } button:disabled { opacity:.4; cursor:default; }
+  .bar { display:flex; gap:10px; align-items:center; margin-bottom:10px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Public Transportation Data Analysis</h1>
+  <p>Namma Metro (BMRCL) station-wise hourly ridership, 1 to 18 August 2025: busiest stations, peak hours and day-by-day demand</p>
+</header>
+<nav>
+  <a href="#kpis">Overview</a><a href="#insights">Insights</a><a href="#charts">Charts</a>
+  <a href="#sql">SQL Queries</a><a href="#explorer">Data Explorer</a>
+</nav>
+<main>
+  <section id="kpis"><div class="kpis" id="kpiGrid"></div></section>
+  <section id="insights"><h2>Key insights</h2><div class="card"><ul class="insights" id="insightList"></ul></div></section>
+  <section id="charts"><h2>Visualizations</h2>
+    <div class="charts">
+      <div class="card"><figure><img src="/static/charts/hourly_profile.png" alt=""><figcaption>Riders peak in the morning (08:00 to 11:00) and evening (17:00 to 20:00) commute windows.</figcaption></figure></div>
+      <div class="card"><figure><img src="/static/charts/daytype_profile.png" alt=""><figcaption>Weekdays show two sharp peaks; weekends and the holiday are flatter.</figcaption></figure></div>
+      <div class="card"><figure><img src="/static/charts/top_stations.png" alt=""><figcaption>Kempegowda (Majestic) is far ahead of every other station.</figcaption></figure></div>
+      <div class="card"><figure><img src="/static/charts/daily_trend.png" alt=""><figcaption>Daily riders by line; the Yellow Line joins from 11 August.</figcaption></figure></div>
+      <div class="card"><figure><img src="/static/charts/heatmap_date_hour.png" alt=""><figcaption>Every weekday repeats the same two-peak pattern; 8 Aug and 15 Aug stand out as quieter Fridays.</figcaption></figure></div>
+      <div class="card"><figure><img src="/static/charts/line_distribution.png" alt=""><figcaption>Spread of daily riders per station on each line.</figcaption></figure></div>
+    </div>
+  </section>
+  <section id="sql"><h2>SQL queries and results</h2><div id="sqlList"></div></section>
+  <section id="explorer"><h2>Data explorer: daily riders per station</h2>
+    <div class="card">
+      <div class="bar"><label>Line <select id="routeSel"><option value="">All</option></select></label>
+        <button id="prev">Prev</button><span id="pageInfo"></span><button id="next">Next</button></div>
+      <div class="scroll"><table id="tripTable"></table></div>
+    </div>
+  </section>
+</main>
+<script>
+const fmt = n => Number(n).toLocaleString('en-IN');
+const esc = s => String(s ?? '').replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const j = u => fetch(u).then(r => r.json());
+
+function table(rows) {
+  if (!rows.length) return '<p>No rows.</p>';
+  const cols = Object.keys(rows[0]);
+  return '<table><tr>' + cols.map(c => `<th>${esc(c)}</th>`).join('') + '</tr>' +
+    rows.map(r => '<tr>' + cols.map(c => `<td>${esc(r[c])}</td>`).join('') + '</tr>').join('') + '</table>';
+}
+
+j('/api/kpis').then(k => {
+  const items = [['Total riders', fmt(k.riders)], ['Avg riders per day', fmt(k.avg_daily_riders)], ['Stations', k.stations],
+                 ['Days covered', k.days], ['Station-day records', fmt(k.station_days)]];
+  kpiGrid.innerHTML = items.map(([l, v]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+});
+j('/api/insights').then(a => insightList.innerHTML = a.map(t => `<li>${esc(t)}</li>`).join(''));
+j('/api/queries').then(qs => sqlList.innerHTML = qs.map((q, i) =>
+  `<details ${i === 0 ? 'open' : ''}><summary>${q.id}. ${esc(q.title)}</summary><pre>${esc(q.sql)}</pre><div class="scroll">${table(q.rows)}</div></details>`).join(''));
+
+let page = 1, route = '';
+async function loadTrips() {
+  const d = await j(`/api/records?page=${page}&line=${route}`);
+  tripTable.innerHTML = table(d.rows).replace(/^<table>|<\/table>$/g, '');
+  const pages = Math.ceil(d.total / d.page_size);
+  pageInfo.textContent = `Page ${d.page} of ${pages} (${fmt(d.total)} station-days)`;
+  prev.disabled = page <= 1; next.disabled = page >= pages;
+}
+j('/api/lines').then(rs => rs.forEach(r => routeSel.add(new Option(r, r))));
+routeSel.onchange = () => { route = routeSel.value; page = 1; loadTrips(); };
+prev.onclick = () => { page--; loadTrips(); };
+next.onclick = () => { page++; loadTrips(); };
+loadTrips();
+</script>
+</body>
+</html>

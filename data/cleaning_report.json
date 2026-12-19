@@ -1,0 +1,27 @@
+{
+  "raw_rows": 1355,
+  "raw_columns": 28,
+  "hour_columns": 24,
+  "duplicate_rows_removed": 0,
+  "missing_values": 0,
+  "negative_values": 0,
+  "total_mismatch_rows": 0,
+  "station_names_fixed": 18,
+  "stations": 83,
+  "stations_per_day_first": 68,
+  "stations_per_day_last": 83,
+  "yellow_line_first_date": "2025-08-03",
+  "morning_peak_hours": [
+    8,
+    9,
+    10
+  ],
+  "evening_peak_hours": [
+    17,
+    18,
+    19
+  ],
+  "outlier_station_days_flagged": 47,
+  "clean_station_days": 1355,
+  "clean_hourly_rows": 32520
+}
